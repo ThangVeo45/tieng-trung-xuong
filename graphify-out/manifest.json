@@ -1,0 +1,146 @@
+{
+  "AGENTS.md": {
+    "mtime": 1795101285.5158374,
+    "seen": 1795101382.3510773,
+    "ast_hash": "3fae8f19044360720883b19e9cc01b60",
+    "semantic_hash": ""
+  },
+  "knowledge/01-executive-directives.md": {
+    "mtime": 1795111696.0485053,
+    "seen": 1795111703.0787423,
+    "ast_hash": "14f7303f51e8e6a16bf0f3ec59ba4d06",
+    "semantic_hash": ""
+  },
+  "knowledge/02-curriculum-syllabus.md": {
+    "mtime": 1795101325.659928,
+    "seen": 1795101382.351088,
+    "ast_hash": "bdcdda5d92db8bbd9a941f54876c2e28",
+    "semantic_hash": ""
+  },
+  "knowledge/03-factory-dialogues-402.md": {
+    "mtime": 1795101348.572598,
+    "seen": 1795101382.35109,
+    "ast_hash": "7ada3ab39a1917e538fa68d37f210002",
+    "semantic_hash": ""
+  },
+  "knowledge/04-abbreviations-93.md": {
+    "mtime": 1795101367.0020218,
+    "seen": 1795101382.3510911,
+    "ast_hash": "86ec6e46913c2c5a11f89e9034732cfc",
+    "semantic_hash": ""
+  },
+  "web/data/factory_data.js": {
+    "mtime": 1795108863.181762,
+    "seen": 1795108910.0513391,
+    "ast_hash": "e45e66a34af6a80950e40cb8b40eed9c",
+    "semantic_hash": ""
+  },
+  "web/index.html": {
+    "mtime": 1795110951.778859,
+    "seen": 1795111004.2050629,
+    "ast_hash": "2e5881323c9313f02775ead70cd1b670",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795111664.9578123,
+    "seen": 1795111703.0787387,
+    "ast_hash": "a162c7689ad37f20bf3d76d13c587035",
+    "semantic_hash": ""
+  },
+  "scripts/extract_pdf_curriculum.py": {
+    "mtime": 1795106885.8726084,
+    "seen": 1795107142.3753998,
+    "ast_hash": "c9a84f9115990331a177657aa8bd3926",
+    "semantic_hash": ""
+  },
+  "web/data/sentences.json": {
+    "mtime": 1795108863.1788106,
+    "seen": 1795108910.0513406,
+    "ast_hash": "26622b0da6e3bfbba5d579137b0e29d2",
+    "semantic_hash": ""
+  },
+  "scripts/add_final_10.py": {
+    "mtime": 1795108784.6489186,
+    "seen": 1795108910.0513225,
+    "ast_hash": "711db9bd383e95432032377f114f001c",
+    "semantic_hash": ""
+  },
+  "scripts/build_full_factory_dataset.py": {
+    "mtime": 1795108306.1004727,
+    "seen": 1795108910.0513277,
+    "ast_hash": "7204c74196434fe6bdeecfd8cadf8121",
+    "semantic_hash": ""
+  },
+  "scripts/expand_factory_database.py": {
+    "mtime": 1795108607.9617357,
+    "seen": 1795108910.05133,
+    "ast_hash": "9f438e25ebb31dc13ce89db85f4c00ac",
+    "semantic_hash": ""
+  },
+  "scripts/expand_factory_database_part2.py": {
+    "mtime": 1795108666.98563,
+    "seen": 1795108910.0513322,
+    "ast_hash": "75913a41a33045e9a32589159a9901aa",
+    "semantic_hash": ""
+  },
+  "scripts/expand_factory_database_part3.py": {
+    "mtime": 1795108729.9594007,
+    "seen": 1795108910.0513334,
+    "ast_hash": "b0ffb72f3e7fd4c80a17586d5f009b57",
+    "semantic_hash": ""
+  },
+  "scripts/generate_pwa_icons.py": {
+    "mtime": 1795109835.277998,
+    "seen": 1795110376.0231764,
+    "ast_hash": "9873712287c0642ce6d4771118d050c3",
+    "semantic_hash": ""
+  },
+  "scripts/run_pwa_server.py": {
+    "mtime": 1795110336.679366,
+    "seen": 1795110376.023178,
+    "ast_hash": "09894ebf7dcc2c9b799b3c0ce59cb9f5",
+    "semantic_hash": ""
+  },
+  "web/manifest.json": {
+    "mtime": 1795109847.723882,
+    "seen": 1795110376.0231822,
+    "ast_hash": "9d28950ae58368284cd06a7e96f1636c",
+    "semantic_hash": ""
+  },
+  "web/sw.js": {
+    "mtime": 1795109860.2117524,
+    "seen": 1795110376.023183,
+    "ast_hash": "1f4be049f817dbfea6e76f4fd798aeaf",
+    "semantic_hash": ""
+  },
+  "web/assets/apple-touch-icon.png": {
+    "mtime": 1795109840.3408499,
+    "seen": 1795110376.0232775,
+    "ast_hash": "d7bdb9a70b69b1f94b23843f3491fe33",
+    "semantic_hash": ""
+  },
+  "web/assets/favicon.png": {
+    "mtime": 1795109840.341822,
+    "seen": 1795110376.0232785,
+    "ast_hash": "8b2dd145dd0eb141dd81782773c16ebc",
+    "semantic_hash": ""
+  },
+  "web/assets/icon-192.png": {
+    "mtime": 1795109840.3340259,
+    "seen": 1795110376.02328,
+    "ast_hash": "17ed627c78886a0c9ac65eeb1594dfaa",
+    "semantic_hash": ""
+  },
+  "web/assets/icon-512.png": {
+    "mtime": 1795109840.3389099,
+    "seen": 1795110376.023281,
+    "ast_hash": "c67c1ce598beca40d0fb8b5788271e64",
+    "semantic_hash": ""
+  },
+  "index.html": {
+    "mtime": 1795111654.2911632,
+    "seen": 1795111703.0787408,
+    "ast_hash": "b34658c8605d340ffed97e92cd71fcac",
+    "semantic_hash": ""
+  }
+}

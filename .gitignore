@@ -1,0 +1,10 @@
+# Large PDF files & extracted image samples
+tailieu/*.pdf
+tailieu/extracted_samples/
+
+# Graphify cache & system state
+graphify-out/cache/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db
