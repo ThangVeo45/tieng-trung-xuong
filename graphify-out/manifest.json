@@ -1,14 +1,14 @@
 {
   "AGENTS.md": {
-    "mtime": 1795101285.5158374,
-    "seen": 1795101382.3510773,
-    "ast_hash": "3fae8f19044360720883b19e9cc01b60",
+    "mtime": 1795112493.7932744,
+    "seen": 1795112512.7757154,
+    "ast_hash": "b65a2b2064e7587170d66beb17adafa5",
     "semantic_hash": ""
   },
   "knowledge/01-executive-directives.md": {
-    "mtime": 1795111696.0485053,
-    "seen": 1795111703.0787423,
-    "ast_hash": "14f7303f51e8e6a16bf0f3ec59ba4d06",
+    "mtime": 1795112500.3163092,
+    "seen": 1795112512.7757192,
+    "ast_hash": "e9b740958d0018fd61a94e50a4db8c27",
     "semantic_hash": ""
   },
   "knowledge/02-curriculum-syllabus.md": {
@@ -42,9 +42,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795111664.9578123,
-    "seen": 1795111703.0787387,
-    "ast_hash": "a162c7689ad37f20bf3d76d13c587035",
+    "mtime": 1795112483.287061,
+    "seen": 1795112512.7757165,
+    "ast_hash": "c1143b94f36e1a865614e3bb6132973b",
     "semantic_hash": ""
   },
   "scripts/extract_pdf_curriculum.py": {

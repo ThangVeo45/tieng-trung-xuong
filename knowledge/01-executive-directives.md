@@ -1,24 +1,24 @@
-# SỔ BỘ NHỚ CHỈ ĐẠO & GHI NHỚ LỖI CỦA GIÁM ĐỐC (EXECUTIVE DIRECTIVES & DEFECT MEMORY)
+# SỔ BỘ NHỚ CHỈ ĐẠO & GHI NHỚ LỖI CỦA BẠN (EXECUTIVE DIRECTIVES & DEFECT MEMORY)
 
 > **Dự án:** Web Học Tiếng Trung Công Xưởng (`hoctiengtrung`)  
-> **Người phê chuẩn:** Giám Đốc  
+> **Người phê chuẩn:** Bạn  
 > **Người tiếp nhận & chấp hành:** PM Quyết và toàn thể đội ngũ
 
 ---
 
-## 1. YÊU CẦU CỐT LÕI TỪ GIÁM ĐỐC (DIRECTIVES MANDATE)
+## 1. YÊU CẦU CỐT LÕI TỪ BẠN (DIRECTIVES MANDATE)
 1. **Nguyên tắc Ghi nhớ Thép (Zero Recurrence Policy):**
-   - Giám Đốc nghiêm khắc cảnh báo: *"nhất định phải nhớ nguyên tắc ghi nhớ yêu cầu. ghi nhớ lỗi khi bị phản ánh... đừng để trường hợp như hôm qua em xin rút kinh nghiệm nhưng lại đâu vào đấy."*
+   - Bạn nghiêm khắc cảnh báo: *"nhất định phải nhớ nguyên tắc ghi nhớ yêu cầu. ghi nhớ lỗi khi bị phản ánh... đừng để trường hợp như hôm qua em xin rút kinh nghiệm nhưng lại đâu vào đấy."*
    - Hành động chấp hành: Mọi yêu cầu và phản ánh lỗi phải được lưu vào cơ sở tri thức, được ánh xạ vào Knowledge Graph (`graphify`) để truy vấn liên tục, không bao giờ được phép "quên bài".
 2. **Quản lý hệ thống bằng Bản đồ Graphify:**
-   - Xây dựng bản đồ quan hệ (Knowledge Graph) liên kết: Yêu cầu của Giám Đốc ➔ Danh mục bài học giáo trình ➔ Module kỹ thuật Web App ➔ Quy chuẩn kiểm định QA.
+   - Xây dựng bản đồ quan hệ (Knowledge Graph) liên kết: Yêu cầu của Bạn ➔ Danh mục bài học giáo trình ➔ Module kỹ thuật Web App ➔ Quy chuẩn kiểm định QA.
 3. **Tận dụng tối đa các Repo & Tài nguyên cài sẵn:**
    - Không cài cắm bừa bãi, không tốn tài nguyên vô ích.
    - Tận dụng `node`, `vite`, `python`, `edge-tts`, `SpeechSynthesis API`, các component UI để xây dựng ứng dụng siêu tốc, load nhẹ, chạy offline/online mượt mà.
 4. **Tách biệt độc lập thư mục `hoctiengtrung`:**
    - Tuyệt đối không lẫn lộn với dự án sản xuất video YouTube `ai-company/`.
 5. **Mục tiêu sản phẩm Web Tiếng Trung Công Xưởng:**
-   - Dành cho Giám Đốc bận rộn, ít thời gian đọc sách giấy dày 700 trang.
+   - Dành cho Bạn bận rộn, ít thời gian đọc sách giấy dày 700 trang.
    - Tích hợp đồng thời: **Chữ Hán + Phiên âm Pinyin + Âm thanh phát âm bản xứ + Hình ảnh trực quan + Giải nghĩa tiếng Việt thực chiến**.
    - Có chế độ phản xạ nhanh, flashcard, và chế độ rảnh tay (Hands-free Podcast) để nghe thụ động.
 
@@ -26,14 +26,14 @@
 
 ## 2. SỔ NHẬT KÝ LỖI & BIỆN PHÁP PHÒNG NGỪA (DEFECT LEDGER)
 
-| Mã lỗi | Phản ánh của Giám Đốc | Nguyên nhân gốc rễ | Biện pháp ngăn chặn vĩnh viễn |
+| Mã lỗi | Phản ánh của Bạn | Nguyên nhân gốc rễ | Biện pháp ngăn chặn vĩnh viễn |
 | :--- | :--- | :--- | :--- |
-| **ERR-01** | Bắt Giám Đốc làm thao tác thủ công | Quên nguyên tắc Executive Hands-Off, tự ý chuyển việc cho Lãnh đạo | 100% tự động hóa; Giám Đốc chỉ cần mở trình duyệt là học được ngay; mọi build/run/test hệ thống tự lo. |
+| **ERR-01** | Bắt Bạn làm thao tác thủ công | Quên nguyên tắc Executive Hands-Off, tự ý chuyển việc cho Lãnh đạo | 100% tự động hóa; Bạn chỉ cần mở trình duyệt là học được ngay; mọi build/run/test hệ thống tự lo. |
 | **ERR-02** | "Nước đổ đầu vịt" - Rút kinh nghiệm suông rồi tái phạm | Không có hệ thống lưu vết cứng, dựa vào trí nhớ ngữ cảnh ngắn hạn | Thiết lập file `01-executive-directives.md` và chạy `graphify` quét AST/Knowledge Graph trước mỗi lần bàn giao. |
 | **ERR-03** | Làm lẫn lộn giữa các dự án | Tổ chức thư mục cẩu thả | Tách riêng folder `hoctiengtrung` ngang hàng với `ai-company`, quản lý repo riêng. |
 | **ERR-04** | Lãng phí tài nguyên, cài đặt cồng kềnh | Vi phạm triết lý Ponytail | Tận dụng node/vite/python/SpeechSynthesis có sẵn trên máy; code ngắn nhất giải quyết triệt để vấn đề. |
 | **ERR-05** | Sản phẩm khô cứng, khó tiếp thu | Đơn thuần số hóa sách chữ | Thiết kế Web App đa giác quan: Nút nghe giọng chuẩn, thẻ flashcard màu sắc, phân loại theo đúng xưởng thực tế. |
-| **ERR-06** | Bắt Giám Đốc xem bản đồ Graphify | Nhầm lẫn giữa công cụ nội bộ của Agent và tính năng của người dùng | Graphify là bản đồ để AGENT tự nắm quy trình, đúc kết bài học, giảm thời gian đọc lại code. Tuyệt đối KHÔNG đưa bản đồ code ra bắt Giám Đốc xem; giao diện người dùng chỉ phục vụ 100% việc học. |
+| **ERR-06** | Bắt Bạn xem bản đồ Graphify | Nhầm lẫn giữa công cụ nội bộ của Agent và tính năng của người dùng | Graphify là bản đồ để AGENT tự nắm quy trình, đúc kết bài học, giảm thời gian đọc lại code. Tuyệt đối KHÔNG đưa bản đồ code ra bắt Bạn xem; giao diện người dùng chỉ phục vụ 100% việc học. |
 
 ---
 
@@ -60,7 +60,7 @@
   - Xuất thành công file `web/data/sentences.json` (58 mục, 10 phân hệ danh mục).
   - Đồng bộ tức thì vào `web/data/factory_data.js` đảm bảo Web App mở 1 chạm bằng `start.bat` chạy mượt 100% không vướng CORS.
   - Web App tự động tải `sentences.json` khi chạy Web Server HTTP.
-  - Trình Giám đốc thẩm định chất lượng trước khi kích hoạt chạy hàng loạt cho Quyển 2, Quyển 3, Quyển 4.
+  - Trình Bạn thẩm định chất lượng trước khi kích hoạt chạy hàng loạt cho Quyển 2, Quyển 3, Quyển 4.
 
 ---
 
@@ -87,7 +87,7 @@
 
 ## 6. TIẾP THU CHỈ ĐẠO CẤP CAO & NÂNG CẤP TOÀN DIỆN (LẦN 2)
 - **Thời điểm:** 2026-11-20T00:20:00+07:00
-- **Chỉ thị của Giám Đốc:** *"bỏ tiếng anh đi. sao nội dung ít thế các em"*
+- **Chỉ thị của Bạn:** *"bỏ tiếng anh đi. sao nội dung ít thế các em"*
 - **Hành động chấp hành dứt điểm 100%:**
   1. **Khử sạch 100% tiếng Anh trên giao diện người dùng:**
      - `0 EXP` ➔ `0 Điểm`.
@@ -119,7 +119,7 @@
 
 ## 7. NÂNG CẤP TRẢI NGHIỆM DI ĐỘNG (MOBILE-FIRST) & CẤU HÌNH PWA CHUYÊN NGHIỆP
 - **Thời điểm:** 2026-11-20T00:45:00+07:00
-- **Yêu cầu của Giám Đốc:** Tối ưu mượt mà trên điện thoại (Mobile-First Responsive, thao tác 1 tay) và biến thành PWA cài trực tiếp ra màn hình chính, học Offline trong xưởng mất mạng.
+- **Yêu cầu của Bạn:** Tối ưu mượt mà trên điện thoại (Mobile-First Responsive, thao tác 1 tay) và biến thành PWA cài trực tiếp ra màn hình chính, học Offline trong xưởng mất mạng.
 - **Hành động chấp hành dứt điểm 100%:**
   1. **Bố cục & Thao tác một tay ngón cái (Mobile UX):**
      - Màn hình nhỏ (< 768px): Thẻ hiển thị 1 cột full chiều rộng, chữ Hán to rõ (`text-xl sm:text-2xl`), Pinyin cân đối, ngắt dòng tự nhiên (`break-words`) chống tràn màn hình.
@@ -142,7 +142,7 @@
 
 ## 8. TỐI ƯU MENU DANH MỤC DẠNG BOTTOM SHEET DI ĐỘNG & BỐ CỤC 1 TAY
 - **Thời điểm:** 2026-11-20T00:55:00+07:00
-- **Chỉ thị của Giám Đốc:** Giữ nguyên Desktop (>= 768px). Riêng Mobile (< 768px): Ẩn thanh cuộn ngang phía trên và nút Phản xạ lặp lại; hiện badge danh mục; đưa nút Danh mục xuống Bottom Nav; tạo Bottom Sheet cuộn dọc trượt từ dưới lên (Nhóm ghim + Nhóm chuyên ngành xưởng).
+- **Chỉ thị của Bạn:** Giữ nguyên Desktop (>= 768px). Riêng Mobile (< 768px): Ẩn thanh cuộn ngang phía trên và nút Phản xạ lặp lại; hiện badge danh mục; đưa nút Danh mục xuống Bottom Nav; tạo Bottom Sheet cuộn dọc trượt từ dưới lên (Nhóm ghim + Nhóm chuyên ngành xưởng).
 - **Hành động chấp hành dứt điểm 100%:**
   1. **Tách biệt Desktop & Mobile:**
      - Desktop (>= 768px): Giữ nguyên 100% thanh danh mục cuộn ngang `#categoryTabs` và nút Luyện phản xạ ở subheader.
@@ -161,7 +161,7 @@
 
 ## 9. KHỞI TẠO GIT, CẤU HÌNH GITHUB PAGES & PUSH LÊN KHO REMOTE
 - **Thời điểm:** 2026-11-20T01:10:00+07:00
-- **Chỉ thị của Giám Đốc:** Khởi tạo git, cấu hình dự án để chạy được trên GitHub Pages và đẩy toàn bộ code hiện tại lên kho `https://github.com/ThangVeo45/tieng-trung-xuong.git` nhánh `main`.
+- **Chỉ thị của Bạn:** Khởi tạo git, cấu hình dự án để chạy được trên GitHub Pages và đẩy toàn bộ code hiện tại lên kho `https://github.com/ThangVeo45/tieng-trung-xuong.git` nhánh `main`.
 - **Hành động chấp hành dứt điểm 100%:**
   1. Tạo `.gitignore` bảo vệ nghiêm ngặt: Bỏ qua `tailieu/*.pdf` (tránh file > 100MB bị GitHub từ chối) và `graphify-out/cache/`.
   2. Cấu hình GitHub Pages tại Root: Tạo `index.html` chuyển hướng tự động vào `web/`, tạo `.nojekyll` để vô hiệu hóa Jekyll build tĩnh, tương thích 100% với cài đặt mặc định GitHub Pages (branch `main`, root `/`).
