@@ -1,11 +1,11 @@
 {
   "metadata": {
     "title": "Dữ liệu Tiếng Trung Công Xưởng Toàn Diện",
-    "version": "4.0",
+    "version": "5.0",
     "source": "Giáo trình Tiếng Trung Công Xưởng (Thầy Lý Văn Bắc) - 100% Thuần Việt",
-    "total_items": 126,
-    "updated_at": "2026-11-20T00:10:00+07:00",
-    "totalItems": 255
+    "total_items": 320,
+    "updated_at": "2026-11-27T15:52:24.772952",
+    "totalItems": 320
   },
   "categories": [
     {
@@ -6122,6 +6122,2021 @@
         }
       ],
       "meaning": "An toàn là số một, phòng ngừa là then chốt, quản lý tổng thể toàn diện!"
+    },
+    {
+      "id": "q1_core_01",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "严格执行操作规程，严禁违章作业。",
+      "pinyin": "Yángé zhíxíng cāozuò guīchéng, yánjìn wéizhāng zuòyè.",
+      "vietnamese": "Nghiêm túc chấp hành quy trình thao tác, tuyệt đối cấm làm việc sai quy định.",
+      "meaning": "Nghiêm túc chấp hành quy trình thao tác, tuyệt đối cấm làm việc sai quy định.",
+      "context": "Đầu ca sản xuất, tổ trưởng nhắc nhở toàn thể công nhân tuân thủ đúng bảng hướng dẫn công việc.",
+      "situation": "Đầu ca sản xuất, tổ trưởng nhắc nhở toàn thể công nhân tuân thủ đúng bảng hướng dẫn công việc.",
+      "badge": "Kỷ luật thao tác",
+      "keywords": [
+        {
+          "word": "严格执行",
+          "pinyin": "yángé zhíxíng",
+          "meaning": "nghiêm túc chấp hành"
+        },
+        {
+          "word": "规程",
+          "pinyin": "guīchéng",
+          "meaning": "quy trình quy phạm"
+        },
+        {
+          "word": "严禁",
+          "pinyin": "yánjìn",
+          "meaning": "nghiêm cấm"
+        },
+        {
+          "word": "违章",
+          "pinyin": "wéizhāng",
+          "meaning": "vi phạm quy tắc"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_02",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kỹ sư PE",
+      "hanzi": "各工序之间要保持节奏一致，避免堆料。",
+      "pinyin": "Gè gōngxù zhījiān yào bǎochí jiézòu yīzhì, bìmiǎn duīliào.",
+      "vietnamese": "Giữa các công đoạn phải duy trì nhịp độ đồng đều, tránh để dồn ứ hàng trên chuyền.",
+      "meaning": "Giữa các công đoạn phải duy trì nhịp độ đồng đều, tránh để dồn ứ hàng trên chuyền.",
+      "context": "Kỹ sư điều chỉnh thời gian chu kỳ giữa các vị trí để đảm bảo cân bằng chuyền.",
+      "situation": "Kỹ sư điều chỉnh thời gian chu kỳ giữa các vị trí để đảm bảo cân bằng chuyền.",
+      "badge": "Cân bằng chuyền",
+      "keywords": [
+        {
+          "word": "工序",
+          "pinyin": "gōngxù",
+          "meaning": "công đoạn sản xuất"
+        },
+        {
+          "word": "节奏",
+          "pinyin": "jiézòu",
+          "meaning": "nhịp độ thao tác"
+        },
+        {
+          "word": "堆料",
+          "pinyin": "duīliào",
+          "meaning": "dồn ứ vật tư"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_03",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Quản đốc xưởng",
+      "hanzi": "落实责任到人，谁的工位出问题谁负责整改。",
+      "pinyin": "Luòshí zérèn dào rén, shuí de gōngwèi chū wèntí shuí fùzé zhěnggǎi.",
+      "vietnamese": "Phân rõ trách nhiệm tới từng người, vị trí của ai phát sinh sự cố thì người đó phải cải thiện.",
+      "meaning": "Phân rõ trách nhiệm tới từng người, vị trí của ai phát sinh sự cố thì người đó phải cải thiện.",
+      "context": "Quán triệt trách nhiệm cá nhân trong cuộc họp rút kinh nghiệm sự cố chất lượng.",
+      "situation": "Quán triệt trách nhiệm cá nhân trong cuộc họp rút kinh nghiệm sự cố chất lượng.",
+      "badge": "Trách nhiệm vị trí",
+      "keywords": [
+        {
+          "word": "落实",
+          "pinyin": "luòshí",
+          "meaning": "thực hiện triển khai"
+        },
+        {
+          "word": "责任到人",
+          "pinyin": "zérèn dào rén",
+          "meaning": "trách nhiệm tới từng người"
+        },
+        {
+          "word": "工位",
+          "pinyin": "gōngwèi",
+          "meaning": "vị trí thao tác"
+        },
+        {
+          "word": "整改",
+          "pinyin": "zhěnggǎi",
+          "meaning": "chỉnh đốn sửa đổi"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_04",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kiểm soát viên IPQC",
+      "hanzi": "严把质量关，不合格的半成品绝不能流入下一道工序。",
+      "pinyin": "Yán bǎ zhìliàng guān, bù hégé de bànchéngpǐn jué bùnéng liúrù xià yí dào gōngxù.",
+      "vietnamese": "Kiểm soát chặt chẽ cửa ải chất lượng, bán thành phẩm không đạt chuẩn tuyệt đối không được chuyển sang công đoạn tiếp theo.",
+      "meaning": "Kiểm soát chặt chẽ cửa ải chất lượng, bán thành phẩm không đạt chuẩn tuyệt đối không được chuyển sang công đoạn tiếp theo.",
+      "context": "IPQC phát hiện lô linh kiện bị xước vỏ và yêu cầu chặn lại trên chuyền lắp ráp.",
+      "situation": "IPQC phát hiện lô linh kiện bị xước vỏ và yêu cầu chặn lại trên chuyền lắp ráp.",
+      "badge": "Chặn hàng lỗi",
+      "keywords": [
+        {
+          "word": "把关",
+          "pinyin": "bǎguān",
+          "meaning": "chắn giữ kiểm soát"
+        },
+        {
+          "word": "半成品",
+          "pinyin": "bànchéngpǐn",
+          "meaning": "bán thành phẩm"
+        },
+        {
+          "word": "流入",
+          "pinyin": "liúrù",
+          "meaning": "chảy vào chuyển sang"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_05",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Thủ kho",
+      "hanzi": "物料进出必须做到账物一致，杜绝少报漏报。",
+      "pinyin": "Wùliào jìnchū bìxū zuòdào zhàng wù yīzhì, dùjué shǎobào lòubào.",
+      "vietnamese": "Vật tư nhập xuất phải đảm bảo sổ sách và hiện vật khớp nhau, tuyệt đối không được báo thiếu báo sót.",
+      "meaning": "Vật tư nhập xuất phải đảm bảo sổ sách và hiện vật khớp nhau, tuyệt đối không được báo thiếu báo sót.",
+      "context": "Thủ kho rà soát phiếu xuất nhập vật tư cuối ngày.",
+      "situation": "Thủ kho rà soát phiếu xuất nhập vật tư cuối ngày.",
+      "badge": "Sổ sách khớp hiện vật",
+      "keywords": [
+        {
+          "word": "账物一致",
+          "pinyin": "zhàng wù yīzhì",
+          "meaning": "sổ sách khớp hiện vật"
+        },
+        {
+          "word": "杜绝",
+          "pinyin": "dùjué",
+          "meaning": "triệt để ngăn chặn"
+        },
+        {
+          "word": "漏报",
+          "pinyin": "lòubào",
+          "meaning": "báo sót bỏ quên"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_06",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "commands",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "各线长注意，马上检查首件确认记录，没签名的立即补齐！",
+      "pinyin": "Gè xiànzhǎng zhùyì, mǎshàng jiǎnchá shǒujiàn quèrèn jìlù, méi qiānmíng de lìjí bǔqí!",
+      "vietnamese": "Các trưởng chuyền chú ý, kiểm tra ngay biên bản xác nhận sản phẩm đầu ca, chỗ nào chưa ký phải bổ sung ngay!",
+      "meaning": "Các trưởng chuyền chú ý, kiểm tra ngay biên bản xác nhận sản phẩm đầu ca, chỗ nào chưa ký phải bổ sung ngay!",
+      "context": "Tổ trưởng kiểm tra bàn giao hồ sơ đầu giờ ca sáng.",
+      "situation": "Tổ trưởng kiểm tra bàn giao hồ sơ đầu giờ ca sáng.",
+      "badge": "Xác nhận đầu ca",
+      "keywords": [
+        {
+          "word": "首件确认",
+          "pinyin": "shǒujiàn quèrèn",
+          "meaning": "xác nhận sản phẩm đầu chuyền"
+        },
+        {
+          "word": "签名",
+          "pinyin": "qiānmíng",
+          "meaning": "ký tên xác nhận"
+        },
+        {
+          "word": "补齐",
+          "pinyin": "bǔqí",
+          "meaning": "bổ sung cho đủ"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_07",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "commands",
+      "role": "Kỹ sư PE",
+      "hanzi": "新产品试产阶段，所有测试数据每小时汇报一次。",
+      "pinyin": "Xīn chǎnpǐn shìchǎn jiēduàn, suǒyǒu cèshì shùjù měi xiǎoshí huìbào yí cì.",
+      "vietnamese": "Giai đoạn chạy thử nghiệm sản phẩm mới, toàn bộ số liệu đo kiểm phải báo cáo mỗi giờ một lần.",
+      "meaning": "Giai đoạn chạy thử nghiệm sản phẩm mới, toàn bộ số liệu đo kiểm phải báo cáo mỗi giờ một lần.",
+      "context": "Kỹ sư phụ trách theo dõi mẻ chạy thử nghiệm pilot run sản phẩm mới.",
+      "situation": "Kỹ sư phụ trách theo dõi mẻ chạy thử nghiệm pilot run sản phẩm mới.",
+      "badge": "Chạy thử sản phẩm",
+      "keywords": [
+        {
+          "word": "试产",
+          "pinyin": "shìchǎn",
+          "meaning": "sản xuất thử nghiệm"
+        },
+        {
+          "word": "阶段",
+          "pinyin": "jiēduàn",
+          "meaning": "giai đoạn bước"
+        },
+        {
+          "word": "测试数据",
+          "pinyin": "cèshì shùjù",
+          "meaning": "số liệu thử nghiệm"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_08",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "commands",
+      "role": "Quản đốc xưởng",
+      "hanzi": "下午客户来厂审核，大家做好工位整理和静电防护！",
+      "pinyin": "Xiàwǔ kèhù lái chǎng shěnhé, dàjiā zuòhǎo gōngwèi zhěnglǐ hé jìngdiàn fánghù!",
+      "vietnamese": "Chiều nay khách hàng đến xưởng đánh giá, mọi người chuẩn bị tốt việc dọn dẹp vị trí và phòng chống tĩnh điện!",
+      "meaning": "Chiều nay khách hàng đến xưởng đánh giá, mọi người chuẩn bị tốt việc dọn dẹp vị trí và phòng chống tĩnh điện!",
+      "context": "Thông báo đột xuất chuẩn bị đón đoàn kiểm tra của đối tác nhà máy.",
+      "situation": "Thông báo đột xuất chuẩn bị đón đoàn kiểm tra của đối tác nhà máy.",
+      "badge": "Đánh giá khách hàng",
+      "keywords": [
+        {
+          "word": "审核",
+          "pinyin": "shěnhé",
+          "meaning": "thẩm tra đánh giá audit"
+        },
+        {
+          "word": "整理",
+          "pinyin": "zhěnglǐ",
+          "meaning": "sắp xếp gọn gàng"
+        },
+        {
+          "word": "静电防护",
+          "pinyin": "jìngdiàn fánghù",
+          "meaning": "phòng chống tĩnh điện"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_09",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kỹ thuật viên SMT",
+      "hanzi": "吸嘴堵塞会导致抛料率上升，必须定期用酒精清洗。",
+      "pinyin": "Xīzuǐ dǔsè huì dǎozhì pāoliàolǜ shàngshēng, bìxū dìngqī yòng jiǔjīng qīngxǐ.",
+      "vietnamese": "Đầu hút bị tắc sẽ khiến tỷ lệ văng rơi linh kiện tăng vọt, phải định kỳ dùng cồn vệ sinh sạch sẽ.",
+      "meaning": "Đầu hút bị tắc sẽ khiến tỷ lệ văng rơi linh kiện tăng vọt, phải định kỳ dùng cồn vệ sinh sạch sẽ.",
+      "context": "Kỹ thuật viên SMT bảo dưỡng định kỳ đầu hút của máy gắn chip.",
+      "situation": "Kỹ thuật viên SMT bảo dưỡng định kỳ đầu hút của máy gắn chip.",
+      "badge": "Bảo dưỡng đầu hút",
+      "keywords": [
+        {
+          "word": "吸嘴",
+          "pinyin": "xīzuǐ",
+          "meaning": "đầu hút linh kiện"
+        },
+        {
+          "word": "堵塞",
+          "pinyin": "dǔsè",
+          "meaning": "tắc nghẽn"
+        },
+        {
+          "word": "抛料率",
+          "pinyin": "pāoliàolǜ",
+          "meaning": "tỷ lệ văng rơi linh kiện"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_10",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Trưởng phòng QA",
+      "hanzi": "质量是企业的生命，绝不能为了赶产量而降低标准。",
+      "pinyin": "Zhìliàng shì qǐyè de shēngmìng, jué bùnéng wèile gǎn chǎnliàng ér jiàngdī biāozhǔn.",
+      "vietnamese": "Chất lượng là sinh mệnh của doanh nghiệp, tuyệt đối không được vì chạy sản lượng mà hạ thấp tiêu chuẩn.",
+      "meaning": "Chất lượng là sinh mệnh của doanh nghiệp, tuyệt đối không được vì chạy sản lượng mà hạ thấp tiêu chuẩn.",
+      "context": "Trưởng phòng QA phát biểu chấn chỉnh tư tưởng tại cuộc họp giao ban nhà máy.",
+      "situation": "Trưởng phòng QA phát biểu chấn chỉnh tư tưởng tại cuộc họp giao ban nhà máy.",
+      "badge": "Chất lượng là sinh mệnh",
+      "keywords": [
+        {
+          "word": "赶产量",
+          "pinyin": "gǎn chǎnliàng",
+          "meaning": "chạy đuổi sản lượng"
+        },
+        {
+          "word": "降低",
+          "pinyin": "jiàngdī",
+          "meaning": "hạ thấp giảm bớt"
+        },
+        {
+          "word": "标准",
+          "pinyin": "biāozhǔn",
+          "meaning": "tiêu chuẩn định mức"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_11",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "换线前必须清线，将上一张订单的多余物料全部退回仓库。",
+      "pinyin": "Huànxiàn qián bìxū qīngxiàn, jiāng shàng yì zhāng dìngdān de duōyú wùliào quánbù tuìhuí cāngkù.",
+      "vietnamese": "Trước khi đổi chuyền bắt buộc phải dọn sạch chuyền, trả toàn bộ vật tư dư thừa của đơn hàng trước về kho.",
+      "meaning": "Trước khi đổi chuyền bắt buộc phải dọn sạch chuyền, trả toàn bộ vật tư dư thừa của đơn hàng trước về kho.",
+      "context": "Quy tắc đổi mã sản phẩm trên dây chuyền để tránh lẫn lộn vật tư.",
+      "situation": "Quy tắc đổi mã sản phẩm trên dây chuyền để tránh lẫn lộn vật tư.",
+      "badge": "Dọn sạch chuyền đổi mã",
+      "keywords": [
+        {
+          "word": "清线",
+          "pinyin": "qīngxiàn",
+          "meaning": "dọn dẹp làm sạch dây chuyền"
+        },
+        {
+          "word": "多余",
+          "pinyin": "duōyú",
+          "meaning": "dư thừa dôi ra"
+        },
+        {
+          "word": "退回",
+          "pinyin": "tuìhuí",
+          "meaning": "trả về hoàn trả"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_12",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kỹ sư PE",
+      "hanzi": "标准化作业是提高生产效率和稳定产品质量的基础。",
+      "pinyin": "Biāozhǔnhuà zuòyè shì tígāo shēngchǎn xiàolǜ hé wěndìng chǎnpǐn zhìliàng de jīchǔ.",
+      "vietnamese": "Thao tác chuẩn hóa là nền tảng để nâng cao hiệu suất sản xuất và ổn định chất lượng sản phẩm.",
+      "meaning": "Thao tác chuẩn hóa là nền tảng để nâng cao hiệu suất sản xuất và ổn định chất lượng sản phẩm.",
+      "context": "Đào tạo phương pháp làm việc theo tiêu chuẩn công nghiệp.",
+      "situation": "Đào tạo phương pháp làm việc theo tiêu chuẩn công nghiệp.",
+      "badge": "Thao tác chuẩn hóa",
+      "keywords": [
+        {
+          "word": "标准化",
+          "pinyin": "biāozhǔnhuà",
+          "meaning": "chuẩn hóa tiêu chuẩn hóa"
+        },
+        {
+          "word": "稳定",
+          "pinyin": "wěndìng",
+          "meaning": "ổn định vững chắc"
+        },
+        {
+          "word": "基础",
+          "pinyin": "jīchǔ",
+          "meaning": "nền tảng cơ sở"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_13",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kiểm soát viên IPQC",
+      "hanzi": "检验人员必须熟练掌握产品缺陷分类和判定准则。",
+      "pinyin": "Jiǎnyàn rényuán bìxū shúliàn zhǎngwò chǎnpǐn quēxiàn fēnlèi hé pàndìng zhǔnzé.",
+      "vietnamese": "Nhân viên kiểm tra bắt buộc phải nắm vững thành thạo việc phân loại khuyết tật sản phẩm và tiêu chí đánh giá.",
+      "meaning": "Nhân viên kiểm tra bắt buộc phải nắm vững thành thạo việc phân loại khuyết tật sản phẩm và tiêu chí đánh giá.",
+      "context": "Tiêu chuẩn nghiệp vụ dành cho nhân viên kiểm tra chất lượng KCS.",
+      "situation": "Tiêu chuẩn nghiệp vụ dành cho nhân viên kiểm tra chất lượng KCS.",
+      "badge": "Nắm vững tiêu chí lỗi",
+      "keywords": [
+        {
+          "word": "熟练",
+          "pinyin": "shúliàn",
+          "meaning": "thuần thục thành thạo"
+        },
+        {
+          "word": "掌握",
+          "pinyin": "zhǎngwò",
+          "meaning": "nắm vững làm chủ"
+        },
+        {
+          "word": "准则",
+          "pinyin": "zhǔnzé",
+          "meaning": "chuẩn tắc tiêu chí"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_14",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Quản đốc xưởng",
+      "hanzi": "班前会讲安全，班中会抓进度，班后会总结问题。",
+      "pinyin": "Bānqiánhuì jiǎng ānquán, bānzhōnghuì zhuā jìndù, bānhòuhuì zǒngjié wèntí.",
+      "vietnamese": "Đầu ca họp nhắc nhở an toàn, giữa ca kiểm soát tiến độ, cuối ca đúc kết rút kinh nghiệm vấn đề.",
+      "meaning": "Đầu ca họp nhắc nhở an toàn, giữa ca kiểm soát tiến độ, cuối ca đúc kết rút kinh nghiệm vấn đề.",
+      "context": "Nguyên tắc điều hành ca sản xuất tiêu chuẩn của quản đốc nhà máy.",
+      "situation": "Nguyên tắc điều hành ca sản xuất tiêu chuẩn của quản đốc nhà máy.",
+      "badge": "Quản lý ca 3 giai đoạn",
+      "keywords": [
+        {
+          "word": "班前会",
+          "pinyin": "bānqiánhuì",
+          "meaning": "họp giao ban đầu ca"
+        },
+        {
+          "word": "抓进度",
+          "pinyin": "zhuā jìndù",
+          "meaning": "bám sát đôn đốc tiến độ"
+        },
+        {
+          "word": "总结",
+          "pinyin": "zǒngjié",
+          "meaning": "tổng kết đúc kết"
+        }
+      ]
+    },
+    {
+      "id": "q1_core_15",
+      "lesson": "Q1 - 682 Từ ghép nòng cốt",
+      "category": "vocab_core",
+      "role": "Kỹ sư PE",
+      "hanzi": "持续推行精益生产，消除现场的一切搬运与等待浪费。",
+      "pinyin": "Chíxù tuīxíng jīngyì shēngchǎn, xiāochú xiànchǎng de yíqiè bānyùn yǔ děngdài làngfèi.",
+      "vietnamese": "Liên tục đẩy mạnh sản xuất tinh gọn (Lean), loại bỏ mọi lãng phí bốc vác vận chuyển và chờ đợi tại hiện trường.",
+      "meaning": "Liên tục đẩy mạnh sản xuất tinh gọn (Lean), loại bỏ mọi lãng phí bốc vác vận chuyển và chờ đợi tại hiện trường.",
+      "context": "Triển khai dự án cải tiến loại bỏ 7 loại lãng phí trong nhà xưởng.",
+      "situation": "Triển khai dự án cải tiến loại bỏ 7 loại lãng phí trong nhà xưởng.",
+      "badge": "Sản xuất tinh gọn",
+      "keywords": [
+        {
+          "word": "精益生产",
+          "pinyin": "jīngyì shēngchǎn",
+          "meaning": "sản xuất tinh gọn Lean Manufacturing"
+        },
+        {
+          "word": "消除",
+          "pinyin": "xiāochú",
+          "meaning": "loại trừ xóa bỏ"
+        },
+        {
+          "word": "搬运",
+          "pinyin": "bānyùn",
+          "meaning": "vận chuyển bốc dỡ"
+        },
+        {
+          "word": "浪费",
+          "pinyin": "làngfèi",
+          "meaning": "lãng phí hao phí"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_01",
+      "lesson": "Q2 - Kỹ thuật khuôn mẫu & Đúc ép",
+      "category": "tools_molds",
+      "role": "Kỹ sư khuôn mẫu",
+      "hanzi": "注塑机射胶压力不足，导致胶件边缘出现缺胶缺陷。",
+      "pinyin": "Zhùsùjī shèjiāo yālì bùzú, dǎozhì jiāojiàn biānyuán chūxiàn quējiāo quēxiàn.",
+      "vietnamese": "Áp lực bắn keo của máy ép nhựa không đủ, dẫn đến mép chi tiết nhựa bị lỗi thiếu keo.",
+      "meaning": "Áp lực bắn keo của máy ép nhựa không đủ, dẫn đến mép chi tiết nhựa bị lỗi thiếu keo.",
+      "context": "Kỹ sư ép nhựa kiểm tra nguyên nhân sản phẩm nhựa đúc ra bị hụt góc.",
+      "situation": "Kỹ sư ép nhựa kiểm tra nguyên nhân sản phẩm nhựa đúc ra bị hụt góc.",
+      "badge": "Lỗi thiếu keo",
+      "keywords": [
+        {
+          "word": "注塑机",
+          "pinyin": "zhùsùjī",
+          "meaning": "máy ép nhựa"
+        },
+        {
+          "word": "射胶压力",
+          "pinyin": "shèjiāo yālì",
+          "meaning": "áp lực tiêm keo bắn keo"
+        },
+        {
+          "word": "缺胶",
+          "pinyin": "quējiāo",
+          "meaning": "thiếu keo hụt nhựa"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_02",
+      "lesson": "Q2 - Kỹ thuật khuôn mẫu & Đúc ép",
+      "category": "tools_molds",
+      "role": "Thợ chỉnh khuôn",
+      "hanzi": "顶针回位不良容易顶坏模具，开模前必须仔细确认。",
+      "pinyin": "Dǐngzhēn huíwèi bùliáng róngyì dǐnghuài mújù, kāimó qián bìxū zǐxì quèrèn.",
+      "vietnamese": "Ty lừa hồi vị không tốt rất dễ làm cấn vỡ hỏng khuôn, trước khi mở khuôn phải kiểm tra kỹ.",
+      "meaning": "Ty lừa hồi vị không tốt rất dễ làm cấn vỡ hỏng khuôn, trước khi mở khuôn phải kiểm tra kỹ.",
+      "context": "Thợ bảo trì khuôn hướng dẫn công nhân quan sát hành trình ty lừa.",
+      "situation": "Thợ bảo trì khuôn hướng dẫn công nhân quan sát hành trình ty lừa.",
+      "badge": "Hành trình ty lừa",
+      "keywords": [
+        {
+          "word": "顶针",
+          "pinyin": "dǐngzhēn",
+          "meaning": "ty lừa chốt đẩy sản phẩm"
+        },
+        {
+          "word": "回位",
+          "pinyin": "huíwèi",
+          "meaning": "hồi vị quay về vị trí cũ"
+        },
+        {
+          "word": "开模",
+          "pinyin": "kāimó",
+          "meaning": "mở khuôn"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_03",
+      "lesson": "Q2 - Kỹ thuật khuôn mẫu & Đúc ép",
+      "category": "tools_molds",
+      "role": "Kỹ sư PE ép nhựa",
+      "hanzi": "模具分型面上有铁屑残留，合模时把模仁压伤了。",
+      "pinyin": "Mújù fēnxíngmiàn shàng yǒu tiěxiè cánliú, hémó shí bǎ mórén yāshāng le.",
+      "vietnamese": "Mặt phân khuôn còn dính mạt sắt, lúc khép khuôn đã làm cấn trầy xước lõi khuôn.",
+      "meaning": "Mặt phân khuôn còn dính mạt sắt, lúc khép khuôn đã làm cấn trầy xước lõi khuôn.",
+      "context": "Sự cố cấn khuôn do không vệ sinh mặt phân khuôn trước khi ép.",
+      "situation": "Sự cố cấn khuôn do không vệ sinh mặt phân khuôn trước khi ép.",
+      "badge": "Cấn trầy lõi khuôn",
+      "keywords": [
+        {
+          "word": "分型面",
+          "pinyin": "fēnxíngmiàn",
+          "meaning": "mặt phân khuôn PL"
+        },
+        {
+          "word": "铁屑",
+          "pinyin": "tiěxiè",
+          "meaning": "mạt sắt vụn sắt"
+        },
+        {
+          "word": "模仁",
+          "pinyin": "mórén",
+          "meaning": "lõi khuôn insert"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_04",
+      "lesson": "Q2 - Kỹ thuật khuôn mẫu & Đúc ép",
+      "category": "qc_qa",
+      "role": "Kiểm soát viên IPQC",
+      "hanzi": "这批胶件表面有明显的缩水和气花，需要调整模温和保压时间。",
+      "pinyin": "Zhè pī jiāojiàn biǎomiàn yǒu míngxiǎn de suōshuǐ hé qìhuā, xūyào tiáozhěng mówēn hé bǎoyā shíjiān.",
+      "vietnamese": "Lô linh kiện nhựa này bề mặt có vết lõm co rút và tia bạc bóng khí rất rõ, cần điều chỉnh nhiệt độ khuôn và thời gian giữ áp.",
+      "meaning": "Lô linh kiện nhựa này bề mặt có vết lõm co rút và tia bạc bóng khí rất rõ, cần điều chỉnh nhiệt độ khuôn và thời gian giữ áp.",
+      "context": "QC phát hiện ngoại quan vỏ nhựa không đạt chuẩn và yêu cầu kỹ thuật viên ép nhựa chỉnh máy.",
+      "situation": "QC phát hiện ngoại quan vỏ nhựa không đạt chuẩn và yêu cầu kỹ thuật viên ép nhựa chỉnh máy.",
+      "badge": "Vết co rút & bóng khí",
+      "keywords": [
+        {
+          "word": "缩水",
+          "pinyin": "suōshuǐ",
+          "meaning": "co rút lõm bề mặt"
+        },
+        {
+          "word": "气花",
+          "pinyin": "qìhuā",
+          "meaning": "vết vằn tia bạc bóng khí"
+        },
+        {
+          "word": "模温",
+          "pinyin": "mówēn",
+          "meaning": "nhiệt độ khuôn"
+        },
+        {
+          "word": "保压",
+          "pinyin": "bǎoyā",
+          "meaning": "giữ áp lực định hình"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_05",
+      "lesson": "Q2 - Kỹ thuật dập & Cơ khí",
+      "category": "tools_molds",
+      "role": "Kỹ thuật viên máy dập",
+      "hanzi": "冲床冲头磨损严重，冲出来的铁片毛刺超过了允许范围。",
+      "pinyin": "Chòngchuáng chòngtóu mósǔn yánzhòng, chōng chūlái de tiěpiàn máocì chāoguò le yǔnxǔ fànwéi.",
+      "vietnamese": "Chày dập của máy dập mòn nghiêm trọng, miếng sắt dập ra có ba via vượt quá phạm vi cho phép.",
+      "meaning": "Chày dập của máy dập mòn nghiêm trọng, miếng sắt dập ra có ba via vượt quá phạm vi cho phép.",
+      "context": "Kiểm tra chất lượng chi tiết dập kim loại tại xưởng cơ khí đột dập.",
+      "situation": "Kiểm tra chất lượng chi tiết dập kim loại tại xưởng cơ khí đột dập.",
+      "badge": "Ba via dập kim loại",
+      "keywords": [
+        {
+          "word": "冲床",
+          "pinyin": "chòngchuáng",
+          "meaning": "máy đột dập kim loại"
+        },
+        {
+          "word": "冲头",
+          "pinyin": "chòngtóu",
+          "meaning": "chày dập mũi dập"
+        },
+        {
+          "word": "毛刺",
+          "pinyin": "máocì",
+          "meaning": "ba via bavia gờ sắc nhọn"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_06",
+      "lesson": "Q2 - Kỹ thuật dập & Cơ khí",
+      "category": "maintenance",
+      "role": "Thợ khuôn cơ khí",
+      "hanzi": "连续模送料步距偏差了一毫米，导致冲孔位置全部偏移。",
+      "pinyin": "Liánxù mú sòngliào bùjù piānchā le yì háomǐ, dǎozhì chōngkǒng wèizhì quánbù piānyí.",
+      "vietnamese": "Bước tiếp liệu của khuôn liên hoàn bị lệch một milimet, dẫn đến vị trí đột lỗ bị lệch toàn bộ.",
+      "meaning": "Bước tiếp liệu của khuôn liên hoàn bị lệch một milimet, dẫn đến vị trí đột lỗ bị lệch toàn bộ.",
+      "context": "Thợ bảo dưỡng khuôn dập căn chỉnh lại bộ nạp phôi tự động feeder.",
+      "situation": "Thợ bảo dưỡng khuôn dập căn chỉnh lại bộ nạp phôi tự động feeder.",
+      "badge": "Lệch bước dập",
+      "keywords": [
+        {
+          "word": "连续模",
+          "pinyin": "liánxù mú",
+          "meaning": "khuôn liên hoàn dập tiến bước"
+        },
+        {
+          "word": "步距",
+          "pinyin": "bùjù",
+          "meaning": "bước dập khoảng cách nạp liệu"
+        },
+        {
+          "word": "偏移",
+          "pinyin": "piānyí",
+          "meaning": "lệch vị trí xê dịch"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_07",
+      "lesson": "Q2 - Kỹ thuật dập & Cơ khí",
+      "category": "tools_molds",
+      "role": "Kỹ sư vận hành CNC",
+      "hanzi": "数控车床切削主轴转速过高，刀具磨损太快且工件表面粗糙。",
+      "pinyin": "Shùkòng chēchuáng qiēxiāo zhǔzhóu zhuànsù guò gāo, dāojù mósǔn tài kuài qiě gōngjiàn biǎomiàn cūcāo.",
+      "vietnamese": "Tốc độ trục chính cắt gọt của máy tiện CNC quá cao, khiến dao mòn quá nhanh và bề mặt chi tiết thô nhám.",
+      "meaning": "Tốc độ trục chính cắt gọt của máy tiện CNC quá cao, khiến dao mòn quá nhanh và bề mặt chi tiết thô nhám.",
+      "context": "Kỹ sư CNC tinh chỉnh bảng mã chương trình G-code cho gia công tinh.",
+      "situation": "Kỹ sư CNC tinh chỉnh bảng mã chương trình G-code cho gia công tinh.",
+      "badge": "Tốc độ trục chính CNC",
+      "keywords": [
+        {
+          "word": "数控车床",
+          "pinyin": "shùkòng chēchuáng",
+          "meaning": "máy tiện điều khiển số CNC"
+        },
+        {
+          "word": "主轴",
+          "pinyin": "zhǔzhóu",
+          "meaning": "trục chính gia công"
+        },
+        {
+          "word": "粗糙",
+          "pinyin": "cūcāo",
+          "meaning": "thô ráp nhám ráp"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_08",
+      "lesson": "Q2 - Kỹ thuật dập & Cơ khí",
+      "category": "tools_molds",
+      "role": "Kỹ sư đo lường QC",
+      "hanzi": "用游标卡尺和千分尺复测该尺寸，确保在公差正负零点零二以内。",
+      "pinyin": "Yòng yóubiāo kǎchǐ hé qiānfēnrchǐ fùcè gāi chǐcun, quèbǎo zài gōngchā zhèngfù líng diǎn líng èr yǐnèi.",
+      "vietnamese": "Dùng thước kẹp và panme đo lại kích thước này, đảm bảo nằm trong dung sai cộng trừ không phẩy không hai.",
+      "meaning": "Dùng thước kẹp và panme đo lại kích thước này, đảm bảo nằm trong dung sai cộng trừ không phẩy không hai.",
+      "context": "Phòng đo lường kiểm tra kích thước then chốt theo bản vẽ kỹ thuật 2D.",
+      "situation": "Phòng đo lường kiểm tra kích thước then chốt theo bản vẽ kỹ thuật 2D.",
+      "badge": "Đo dung sai chính xác",
+      "keywords": [
+        {
+          "word": "游标卡尺",
+          "pinyin": "yóubiāo kǎchǐ",
+          "meaning": "thước cặp thước kẹp cơ học"
+        },
+        {
+          "word": "千分尺",
+          "pinyin": "qiānfēnrchǐ",
+          "meaning": "thước panme vi sai"
+        },
+        {
+          "word": "公差",
+          "pinyin": "gōngchā",
+          "meaning": "dung sai sai số cho phép"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_09",
+      "lesson": "Q2 - Kỹ thuật cơ điện & Bảo trì",
+      "category": "maintenance",
+      "role": "Kỹ sư cơ điện",
+      "hanzi": "电箱里的空气开关跳闸了，先排查是否有短路或漏电故障。",
+      "pinyin": "Diànxiāng lǐ de kōngqì kāiguān tiàozhá le, xiān páichá shìfǒu yǒu duǎnlù huò lòudiàn gùzhàng.",
+      "vietnamese": "Aptomat trong tủ điện bị nhảy rồi, trước tiên phải kiểm tra xem có sự cố đoản mạch hay rò điện không.",
+      "meaning": "Aptomat trong tủ điện bị nhảy rồi, trước tiên phải kiểm tra xem có sự cố đoản mạch hay rò điện không.",
+      "context": "Thợ điện nhà máy xử lý sự cố mất điện cục bộ trên dây chuyền sản xuất.",
+      "situation": "Thợ điện nhà máy xử lý sự cố mất điện cục bộ trên dây chuyền sản xuất.",
+      "badge": "Nhảy aptomat",
+      "keywords": [
+        {
+          "word": "空气开关",
+          "pinyin": "kōngqì kāiguān",
+          "meaning": "aptomat ngắt điện tự động"
+        },
+        {
+          "word": "跳闸",
+          "pinyin": "tiàozhá",
+          "meaning": "nhảy cầu dao ngắt mạch"
+        },
+        {
+          "word": "短路",
+          "pinyin": "duǎnlù",
+          "meaning": "đoản mạch chập điện"
+        },
+        {
+          "word": "漏电",
+          "pinyin": "lòudiàn",
+          "meaning": "rò rỉ điện"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_10",
+      "lesson": "Q2 - Kỹ thuật cơ điện & Bảo trì",
+      "category": "maintenance",
+      "role": "Thợ bảo trì",
+      "hanzi": "气缸动作迟缓，检查减压阀气压是否达到六个兆帕。",
+      "pinyin": "Qìgāng dòngzuò chíhuǎn, jiǎnchá jiǎnyāfá qìyā shìfǒu dádào liù gè zhàopà.",
+      "vietnamese": "Xi lanh khí nén chuyển động chậm chạp, kiểm tra áp suất khí của van giảm áp có đạt không phẩy sáu megapascal không.",
+      "meaning": "Xi lanh khí nén chuyển động chậm chạp, kiểm tra áp suất khí của van giảm áp có đạt không phẩy sáu megapascal không.",
+      "context": "Bảo dưỡng hệ thống khí nén cấp cho đồ gá tự động hóa chuyền lắp ráp.",
+      "situation": "Bảo dưỡng hệ thống khí nén cấp cho đồ gá tự động hóa chuyền lắp ráp.",
+      "badge": "Áp suất xi lanh khí",
+      "keywords": [
+        {
+          "word": "气缸",
+          "pinyin": "qìgāng",
+          "meaning": "xi lanh khí nén"
+        },
+        {
+          "word": "减压阀",
+          "pinyin": "jiǎnyāfá",
+          "meaning": "van giảm áp van điều áp"
+        },
+        {
+          "word": "气压",
+          "pinyin": "qìyā",
+          "meaning": "áp suất khí nén"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_11",
+      "lesson": "Q2 - Kỹ thuật hàn & Lắp ráp",
+      "category": "smt_prod",
+      "role": "Kỹ thuật viên hàn",
+      "hanzi": "电烙铁温度设定太低会导致虚焊，设定过高又会烫坏焊盘。",
+      "pinyin": "Diànlàotiě wēndù shèdìng tài dī huì dǎozhì xūhàn, shèdìng guò gāo yòu huì tànghuài hànpán.",
+      "vietnamese": "Nhiệt độ mỏ hàn thiếc cài đặt quá thấp sẽ gây hàn nguội hàn giả, cài quá cao lại làm bong tróc hỏng chân pad hàn.",
+      "meaning": "Nhiệt độ mỏ hàn thiếc cài đặt quá thấp sẽ gây hàn nguội hàn giả, cài quá cao lại làm bong tróc hỏng chân pad hàn.",
+      "context": "Kỹ thuật viên đào tạo thao tác hàn tay cho công nhân lắp ráp bo mạch.",
+      "situation": "Kỹ thuật viên đào tạo thao tác hàn tay cho công nhân lắp ráp bo mạch.",
+      "badge": "Nhiệt độ mỏ hàn",
+      "keywords": [
+        {
+          "word": "电烙铁",
+          "pinyin": "diànlàotiě",
+          "meaning": "mỏ hàn thiếc"
+        },
+        {
+          "word": "虚焊",
+          "pinyin": "xūhàn",
+          "meaning": "hàn giả hàn nguội tiếp xúc kém"
+        },
+        {
+          "word": "焊盘",
+          "pinyin": "hànpán",
+          "meaning": "chân pad hàn trên mạch"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_12",
+      "lesson": "Q2 - Kỹ thuật hàn & Lắp ráp",
+      "category": "smt_prod",
+      "role": "Tổ trưởng lắp ráp",
+      "hanzi": "电动起子必须每天用扭力计校验扭矩，防止螺丝打滑或没打紧。",
+      "pinyin": "Diàndòng qǐzi bìxū měitiān yòng niǔlìjì jiàoyàn niǔjù, fángzhǐ luósī dǎhuá huò méi dǎjǐn.",
+      "vietnamese": "Tua vít điện mỗi ngày đều phải dùng đồng hồ đo lực siết để hiệu chuẩn mô-men xoắn, chống trờn ren hoặc vặn chưa chặt.",
+      "meaning": "Tua vít điện mỗi ngày đều phải dùng đồng hồ đo lực siết để hiệu chuẩn mô-men xoắn, chống trờn ren hoặc vặn chưa chặt.",
+      "context": "Kiểm soát lực siết ốc vít theo bảng thông số quy định trong SOP.",
+      "situation": "Kiểm soát lực siết ốc vít theo bảng thông số quy định trong SOP.",
+      "badge": "Hiệu chuẩn lực siết",
+      "keywords": [
+        {
+          "word": "电动起子",
+          "pinyin": "diàndòng qǐzi",
+          "meaning": "tua vít điện súng bắn ốc"
+        },
+        {
+          "word": "扭力计",
+          "pinyin": "niǔlìjì",
+          "meaning": "máy đo mô men xoắn lực siết"
+        },
+        {
+          "word": "扭矩",
+          "pinyin": "niǔjù",
+          "meaning": "mô-men xoắn lực vặn"
+        },
+        {
+          "word": "打滑",
+          "pinyin": "dǎhuá",
+          "meaning": "trượt ren trờn ren"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_13",
+      "lesson": "Q2 - Đồ gá & Thiết bị tự động",
+      "category": "tools_molds",
+      "role": "Kỹ sư tự động hóa",
+      "hanzi": "治具上增加了防呆设计，产品反方向放不进去，有效避免反向装配。",
+      "pinyin": "Zhìjù shàng zēngjiā le fángdāi shèjì, chǎnpǐn fǎn fāngxiàng fàng bù jìnqù, yǒuxiào bìmiǎn fǎnxiàng zhuāngpèi.",
+      "vietnamese": "Trên đồ gá đã bổ sung thiết kế chống cắm ngược Poka-Yoke, sản phẩm quay ngược chiều không thể nhét vào được, tránh hiệu quả việc lắp ngược.",
+      "meaning": "Trên đồ gá đã bổ sung thiết kế chống cắm ngược Poka-Yoke, sản phẩm quay ngược chiều không thể nhét vào được, tránh hiệu quả việc lắp ngược.",
+      "context": "Cải tiến đồ gá gia công theo phương pháp chống sai lỗi Poka-Yoke.",
+      "situation": "Cải tiến đồ gá gia công theo phương pháp chống sai lỗi Poka-Yoke.",
+      "badge": "Thiết kế chống cắm ngược",
+      "keywords": [
+        {
+          "word": "治具",
+          "pinyin": "zhìjù",
+          "meaning": "đồ gá gá kẹp fixture"
+        },
+        {
+          "word": "防呆",
+          "pinyin": "fángdāi",
+          "meaning": "chống lỗi ngớ ngẩn Poka-Yoke"
+        },
+        {
+          "word": "装配",
+          "pinyin": "zhuāngpèi",
+          "meaning": "lắp ráp tổ hợp"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_14",
+      "lesson": "Q2 - Dây chuyền SMT",
+      "category": "smt_prod",
+      "role": "Kỹ sư SMT",
+      "hanzi": "回流焊温区温度曲线不合格，锡膏融化不均匀，产生了锡珠。",
+      "pinyin": "Huíliúhàn wēnqū wēndù qūxiàn bù hégé, xīgāo rónghuà bù jūnyún, chǎnshēng le xīzhū.",
+      "vietnamese": "Đường cong nhiệt độ các vùng trong lò hàn đối lưu không đạt chuẩn, kem thiếc chảy không đều sinh ra hạt thiếc bắn.",
+      "meaning": "Đường cong nhiệt độ các vùng trong lò hàn đối lưu không đạt chuẩn, kem thiếc chảy không đều sinh ra hạt thiếc bắn.",
+      "context": "Kỹ sư SMT dùng thiết bị đo nhiệt độ profiler đo lại đường cong nhiệt lò hàn.",
+      "situation": "Kỹ sư SMT dùng thiết bị đo nhiệt độ profiler đo lại đường cong nhiệt lò hàn.",
+      "badge": "Đường cong nhiệt độ lò hàn",
+      "keywords": [
+        {
+          "word": "回流焊",
+          "pinyin": "huíliúhàn",
+          "meaning": "lò hàn đối lưu reflow oven"
+        },
+        {
+          "word": "温度曲线",
+          "pinyin": "wēndù qūxiàn",
+          "meaning": "đường cong nhiệt độ nhiệt đồ"
+        },
+        {
+          "word": "锡膏",
+          "pinyin": "xīgāo",
+          "meaning": "kem hàn thiếc hàn chì hàn"
+        },
+        {
+          "word": "锡珠",
+          "pinyin": "xīzhū",
+          "meaning": "hạt thiếc bắn ra ngoài chân hàn"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_15",
+      "lesson": "Q2 - Dây chuyền SMT",
+      "category": "smt_prod",
+      "role": "Kiểm soát viên AOI",
+      "hanzi": "光学检测仪报出大量少锡和短路报警，立即通知印刷机工程师清洗钢网！",
+      "pinyin": "Guāngxué jiǎncèyí bàochū dàliàng shǎoxī hé duǎnlù bàojǐng, lìjí tōngzhī yìnshuājī gōngchéngshī qīngxǐ gāngwǎng!",
+      "vietnamese": "Máy kiểm tra quang học AOI báo lỗi thiếu thiếc và chập mạch hàng loạt, lập tức thông báo kỹ sư máy in kem thiếc vệ sinh lưới thép!",
+      "meaning": "Máy kiểm tra quang học AOI báo lỗi thiếu thiếc và chập mạch hàng loạt, lập tức thông báo kỹ sư máy in kem thiếc vệ sinh lưới thép!",
+      "context": "Nhân viên vận hành máy kiểm tra AOI phát hiện lỗi bất thường ở khâu in kem hàn.",
+      "situation": "Nhân viên vận hành máy kiểm tra AOI phát hiện lỗi bất thường ở khâu in kem hàn.",
+      "badge": "Báo lỗi AOI",
+      "keywords": [
+        {
+          "word": "光学检测仪",
+          "pinyin": "guāngxué jiǎncèyí",
+          "meaning": "máy kiểm tra quang học tự động AOI"
+        },
+        {
+          "word": "少锡",
+          "pinyin": "shǎoxī",
+          "meaning": "thiếu thiếc hàn mỏng thiếc"
+        },
+        {
+          "word": "短路",
+          "pinyin": "duǎnlù",
+          "meaning": "dính thiếc chập mạch cầu thiếc"
+        },
+        {
+          "word": "钢网",
+          "pinyin": "gāngwǎng",
+          "meaning": "lưới thép in kem hàn stencil"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_16",
+      "lesson": "Q2 - Gia công CNC",
+      "category": "tools_molds",
+      "role": "Thợ phay CNC",
+      "hanzi": "切削液的浓度和流量要足够，否则会导致工件烧焦和刀具崩刃。",
+      "pinyin": "Qiēxiāoyè de nóngdù hé liúliàng yào zúgòu, fǒuzé huì dǎozhì gōngjiàn shāojiāo hé dāojù bēngrèn.",
+      "vietnamese": "Nồng độ và lưu lượng dung dịch tưới nguội phải đủ, nếu không sẽ dẫn đến cháy khét phôi và mẻ lưỡi dao.",
+      "meaning": "Nồng độ và lưu lượng dung dịch tưới nguội phải đủ, nếu không sẽ dẫn đến cháy khét phôi và mẻ lưỡi dao.",
+      "context": "Vận hành máy gia công cơ khí trung tâm gia công CNC.",
+      "situation": "Vận hành máy gia công cơ khí trung tâm gia công CNC.",
+      "badge": "Dung dịch tưới nguội",
+      "keywords": [
+        {
+          "word": "切削液",
+          "pinyin": "qiēxiāoyè",
+          "meaning": "dung dịch tưới nguội làm mát"
+        },
+        {
+          "word": "浓度",
+          "pinyin": "nóngdù",
+          "meaning": "nồng độ đậm đặc"
+        },
+        {
+          "word": "崩刃",
+          "pinyin": "bēngrèn",
+          "meaning": "mẻ lưỡi dao mẻ góc cắt"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_17",
+      "lesson": "Q2 - Kỹ thuật khuôn mẫu",
+      "category": "tools_molds",
+      "role": "Kỹ sư thiết kế khuôn",
+      "hanzi": "模具水路设计不合理会导致冷却不均，塑件脱模后产生严重翘曲变形。",
+      "pinyin": "Mújù shuǐlù shèjì bù hélǐ huì dǎozhì lěngquè bùjūn, sùjiàn tuōmó hòu chǎnshēng yánzhòng qiàoqū biànxíng.",
+      "vietnamese": "Đường nước làm mát khuôn thiết kế không hợp lý khiến nguội không đều, chi tiết nhựa sau khi đẩy khỏi khuôn bị cong vênh biến dạng nghiêm trọng.",
+      "meaning": "Đường nước làm mát khuôn thiết kế không hợp lý khiến nguội không đều, chi tiết nhựa sau khi đẩy khỏi khuôn bị cong vênh biến dạng nghiêm trọng.",
+      "context": "Kỹ sư thiết kế khuôn phân tích dòng chảy nhựa Moldflow.",
+      "situation": "Kỹ sư thiết kế khuôn phân tích dòng chảy nhựa Moldflow.",
+      "badge": "Cong vênh biến dạng",
+      "keywords": [
+        {
+          "word": "水路",
+          "pinyin": "shuǐlù",
+          "meaning": "đường nước làm mát cooling channel"
+        },
+        {
+          "word": "冷却",
+          "pinyin": "lěngquè",
+          "meaning": "làm mát hạ nhiệt"
+        },
+        {
+          "word": "翘曲",
+          "pinyin": "qiàoqū",
+          "meaning": "cong vênh vênh váo warpage"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_18",
+      "lesson": "Q2 - Kỹ thuật cơ điện",
+      "category": "maintenance",
+      "role": "Kỹ sư bảo trì",
+      "hanzi": "伺服电机的编码器受到干扰，导致机械臂定位不准。",
+      "pinyin": "Sìfú diànjī de biānmǎqì shòudào gānrǎo, dǎozhì jīxièbì dìngwèi bùzhǔn.",
+      "vietnamese": "Bộ mã hóa xung của động cơ servo bị nhiễu tín hiệu, dẫn đến cánh tay robot gắp sản phẩm định vị không chuẩn.",
+      "meaning": "Bộ mã hóa xung của động cơ servo bị nhiễu tín hiệu, dẫn đến cánh tay robot gắp sản phẩm định vị không chuẩn.",
+      "context": "Xử lý lỗi định vị tự động hóa trên robot gắp linh kiện.",
+      "situation": "Xử lý lỗi định vị tự động hóa trên robot gắp linh kiện.",
+      "badge": "Động cơ servo định vị",
+      "keywords": [
+        {
+          "word": "伺服电机",
+          "pinyin": "sìfú diànjī",
+          "meaning": "động cơ servo điều khiển vị trí"
+        },
+        {
+          "word": "编码器",
+          "pinyin": "biānmǎqì",
+          "meaning": "bộ mã hóa encoder"
+        },
+        {
+          "word": "机械臂",
+          "pinyin": "jīxièbì",
+          "meaning": "cánh tay robot cánh tay máy"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_19",
+      "lesson": "Q2 - Kỹ thuật dập",
+      "category": "tools_molds",
+      "role": "Kỹ thuật viên dập",
+      "hanzi": "模具上下模间隙过小容易啃模，间隙过大产品毛刺又太多。",
+      "pinyin": "Mújù shàngxiàmó jiànxì guò xiǎo róngyì kěnmó, jiànxì guò dà chǎnpǐn máocì yòu tài duō.",
+      "vietnamese": "Khe hở giữa cối trên và cối dưới quá nhỏ dễ gây cấn cắn khuôn, khe hở quá lớn thì ba via sản phẩm lại quá nhiều.",
+      "meaning": "Khe hở giữa cối trên và cối dưới quá nhỏ dễ gây cấn cắn khuôn, khe hở quá lớn thì ba via sản phẩm lại quá nhiều.",
+      "context": "Căn chỉnh khe hở khuôn dập kim loại chính xác.",
+      "situation": "Căn chỉnh khe hở khuôn dập kim loại chính xác.",
+      "badge": "Khe hở cối dập",
+      "keywords": [
+        {
+          "word": "间隙",
+          "pinyin": "jiànxì",
+          "meaning": "khe hở khoảng hở clearance"
+        },
+        {
+          "word": "啃模",
+          "pinyin": "kěnmó",
+          "meaning": "cắn khuôn cọ xát hỏng khuôn"
+        },
+        {
+          "word": "上模",
+          "pinyin": "shàngmó",
+          "meaning": "khuôn trên cối trên"
+        }
+      ]
+    },
+    {
+      "id": "q2_tech_20",
+      "lesson": "Q2 - Kỹ thuật lắp ráp",
+      "category": "smt_prod",
+      "role": "Tổ trưởng đóng gói",
+      "hanzi": "外箱打包必须贴平条码标签，封箱胶带要粘紧实无气泡。",
+      "pinyin": "Wàixiāng dǎbāo bìxū tiēpíng tiáomǎ biāoqiān, fēngxiāng jiāodài yào zhānjǐn shí wú qìpào.",
+      "vietnamese": "Đóng gói thùng carton bên ngoài phải dán phẳng tem nhãn mã vạch, băng dính dán thùng phải miết chặt không có bọt khí.",
+      "meaning": "Đóng gói thùng carton bên ngoài phải dán phẳng tem nhãn mã vạch, băng dính dán thùng phải miết chặt không có bọt khí.",
+      "context": "Kiểm tra chất lượng đóng thùng carton thành phẩm xuất khẩu.",
+      "situation": "Kiểm tra chất lượng đóng thùng carton thành phẩm xuất khẩu.",
+      "badge": "Quy chuẩn đóng thùng",
+      "keywords": [
+        {
+          "word": "打包",
+          "pinyin": "dǎbāo",
+          "meaning": "đóng gói đóng thùng"
+        },
+        {
+          "word": "条码",
+          "pinyin": "tiáomǎ",
+          "meaning": "mã vạch barcode"
+        },
+        {
+          "word": "胶带",
+          "pinyin": "jiāodài",
+          "meaning": "băng dính băng keo"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_01",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Chuyên viên kế hoạch PMC",
+      "hanzi": "这个月的出货订单排得很满，两条生产线必须两班倒满负荷运转。",
+      "pinyin": "Zhè gè yuè de chūhuò dìngdān pái de hěn mǎn, liǎng tiáo shēngchǎnxiàn bìxū liǎngbāndǎo mǎnfùhè yùnzhuǎn.",
+      "vietnamese": "Đơn hàng xuất trong tháng này kín lịch, hai dây chuyền sản xuất phải chạy hai ca hết công suất.",
+      "meaning": "Đơn hàng xuất trong tháng này kín lịch, hai dây chuyền sản xuất phải chạy hai ca hết công suất.",
+      "context": "Bộ phận PMC công bố bảng kế hoạch điều độ sản lượng tháng.",
+      "situation": "Bộ phận PMC công bố bảng kế hoạch điều độ sản lượng tháng.",
+      "badge": "Kế hoạch chạy kín tải",
+      "keywords": [
+        {
+          "word": "出货订单",
+          "pinyin": "chūhuò dìngdān",
+          "meaning": "đơn hàng xuất khẩu giao hàng"
+        },
+        {
+          "word": "两班倒",
+          "pinyin": "liǎngbāndǎo",
+          "meaning": "làm việc 2 ca đổi ca ngày đêm"
+        },
+        {
+          "word": "满负荷",
+          "pinyin": "mǎnfùhè",
+          "meaning": "đầy tải hết công suất"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_02",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Chuyên viên kế hoạch PMC",
+      "hanzi": "包装工序是目前的瓶颈工序，需要增加两名操作工支援以提升线平衡率。",
+      "pinyin": "Bāozhuāng gōngxù shì mùqián de píngjǐng gōngxù, xūyào zēngjiā liǎng míng cāozuògōng zhīyuán yǐ tíshēng xiàn pínghénglǜ.",
+      "vietnamese": "Công đoạn đóng gói hiện là nút thắt cổ chai, cần bổ sung hai công nhân tăng cường để nâng cao tỷ lệ cân bằng chuyền.",
+      "meaning": "Công đoạn đóng gói hiện là nút thắt cổ chai, cần bổ sung hai công nhân tăng cường để nâng cao tỷ lệ cân bằng chuyền.",
+      "context": "Phân tích lưu lượng sản xuất để giải quyết khâu tắc nghẽn.",
+      "situation": "Phân tích lưu lượng sản xuất để giải quyết khâu tắc nghẽn.",
+      "badge": "Nút thắt cổ chai",
+      "keywords": [
+        {
+          "word": "瓶颈工序",
+          "pinyin": "píngjǐng gōngxù",
+          "meaning": "công đoạn thắt nút cổ chai"
+        },
+        {
+          "word": "支援",
+          "pinyin": "zhīyuán",
+          "meaning": "tăng cường chi viện trợ giúp"
+        },
+        {
+          "word": "线平衡率",
+          "pinyin": "xiàn pínghénglǜ",
+          "meaning": "tỷ lệ cân bằng dây chuyền"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_03",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Quản đốc xưởng",
+      "hanzi": "因为供应商送错原材料规格，导致一号线停工待料三个小时。",
+      "pinyin": "Yīnwèi gōngyìngshāng sòngcuò yuáncáiliào guīgé, dǎozhì yīhàoxiàn tínggōng dàiliào sān gè xiǎoshí.",
+      "vietnamese": "Do nhà cung cấp giao nhầm quy cách nguyên vật liệu, dẫn đến chuyền số một phải dừng việc chờ vật tư mất ba tiếng.",
+      "meaning": "Do nhà cung cấp giao nhầm quy cách nguyên vật liệu, dẫn đến chuyền số một phải dừng việc chờ vật tư mất ba tiếng.",
+      "context": "Lập biên bản sự cố dừng chuyền do gián đoạn chuỗi cung ứng.",
+      "situation": "Lập biên bản sự cố dừng chuyền do gián đoạn chuỗi cung ứng.",
+      "badge": "Dừng việc chờ vật tư",
+      "keywords": [
+        {
+          "word": "供应商",
+          "pinyin": "gōngyìngshāng",
+          "meaning": "nhà cung cấp nguyên vật liệu"
+        },
+        {
+          "word": "规格",
+          "pinyin": "guīgé",
+          "meaning": "quy cách thông số kích cỡ"
+        },
+        {
+          "word": "停工待料",
+          "pinyin": "tínggōng dàiliào",
+          "meaning": "dừng sản xuất ngồi chờ vật liệu"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_04",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "今天白班计划产出三千台，实际完成三千两百台，达成率百分之一百零六！",
+      "pinyin": "Jīntiān báibān jìhuà chǎnchū sānqiān tái, shíjì wánchéng sānqiān liǎngbǎi tái, dáchénglǜ bǎifēnzhī yībǎi líng liù!",
+      "vietnamese": "Hôm nay ca ngày kế hoạch sản xuất ba nghìn chiếc, thực tế hoàn thành ba nghìn hai trăm chiếc, tỷ lệ đạt mục tiêu một trăm linh sáu phần trăm!",
+      "meaning": "Hôm nay ca ngày kế hoạch sản xuất ba nghìn chiếc, thực tế hoàn thành ba nghìn hai trăm chiếc, tỷ lệ đạt mục tiêu một trăm linh sáu phần trăm!",
+      "context": "Báo cáo kết quả giao ca cuối ngày trước bảng hiệu suất sản xuất.",
+      "situation": "Báo cáo kết quả giao ca cuối ngày trước bảng hiệu suất sản xuất.",
+      "badge": "Tỷ lệ đạt sản lượng",
+      "keywords": [
+        {
+          "word": "白班",
+          "pinyin": "báibān",
+          "meaning": "ca ngày ca sáng"
+        },
+        {
+          "word": "产出",
+          "pinyin": "chǎnchū",
+          "meaning": "sản lượng đầu ra hoàn thành"
+        },
+        {
+          "word": "达成率",
+          "pinyin": "dáchénglǜ",
+          "meaning": "tỷ lệ hoàn thành mục tiêu"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_05",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Thủ kho",
+      "hanzi": "物料入库必须严格按照先进先出的原则摆放，严禁新料压旧料。",
+      "pinyin": "Wùliào rùkù bìxū yángé ànzhào xiānjìn xiānchū de yuánzé bǎifàng, yánjìn xīnliào yā jiùliào.",
+      "vietnamese": "Vật tư nhập kho phải nghiêm túc sắp xếp theo nguyên tắc nhập trước xuất trước (FIFO), tuyệt đối cấm đè vật tư mới lên vật tư cũ.",
+      "meaning": "Vật tư nhập kho phải nghiêm túc sắp xếp theo nguyên tắc nhập trước xuất trước (FIFO), tuyệt đối cấm đè vật tư mới lên vật tư cũ.",
+      "context": "Thủ kho phổ biến quy chuẩn sắp xếp kho hàng nguyên phụ liệu.",
+      "situation": "Thủ kho phổ biến quy chuẩn sắp xếp kho hàng nguyên phụ liệu.",
+      "badge": "Nguyên tắc FIFO nhập trước xuất trước",
+      "keywords": [
+        {
+          "word": "先进先出",
+          "pinyin": "xiānjìn xiānchū",
+          "meaning": "nhập trước xuất trước FIFO"
+        },
+        {
+          "word": "原则",
+          "pinyin": "yuánzé",
+          "meaning": "nguyên tắc quy tắc"
+        },
+        {
+          "word": "摆放",
+          "pinyin": "bǎifàng",
+          "meaning": "bài trí sắp xếp đặt để"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_06",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Thủ kho",
+      "hanzi": "仓库月底进行全面盘点，核对实物数量与系统账目是否一致。",
+      "pinyin": "Cāngkù yuèdǐ jìnxíng quánmiàn pándiǎn, héduì shíwù shùliàng yǔ xìtǒng zhàngmù shìfǒu yīzhì.",
+      "vietnamese": "Kho cuối tháng tiến hành kiểm kê toàn diện, đối chiếu số lượng thực tế với số liệu sổ sách trên hệ thống xem có khớp không.",
+      "meaning": "Kho cuối tháng tiến hành kiểm kê toàn diện, đối chiếu số lượng thực tế với số liệu sổ sách trên hệ thống xem có khớp không.",
+      "context": "Kế hoạch kiểm kê tài sản và vật tư cuối tháng tại tổng kho.",
+      "situation": "Kế hoạch kiểm kê tài sản và vật tư cuối tháng tại tổng kho.",
+      "badge": "Kiểm kê kho cuối tháng",
+      "keywords": [
+        {
+          "word": "盘点",
+          "pinyin": "pándiǎn",
+          "meaning": "kiểm kê hàng hóa tài sản"
+        },
+        {
+          "word": "核对",
+          "pinyin": "héduì",
+          "meaning": "đối chiếu rà soát kiểm tra chéo"
+        },
+        {
+          "word": "账目",
+          "pinyin": "zhàngmù",
+          "meaning": "mục sổ sách kế toán"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_07",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Nhân viên kho",
+      "hanzi": "这批胶水属于易燃化学品，必须单独存放在防爆柜里并做好标识。",
+      "pinyin": "Zhè pī jiāoshuǐ shǔyú yìrán huàxuépǐn, bìxū dāndú cúnfàng zài fángbàoguì lǐ bìng zuòhǎo biāozhì.",
+      "vietnamese": "Lô keo này thuộc hóa chất dễ cháy, bắt buộc phải lưu kho riêng trong tủ chống cháy nổ và gắn tem nhãn rõ ràng.",
+      "meaning": "Lô keo này thuộc hóa chất dễ cháy, bắt buộc phải lưu kho riêng trong tủ chống cháy nổ và gắn tem nhãn rõ ràng.",
+      "context": "Lưu kho và quản lý vật tư hóa chất công nghiệp theo quy định an toàn.",
+      "situation": "Lưu kho và quản lý vật tư hóa chất công nghiệp theo quy định an toàn.",
+      "badge": "Tủ chứa chống cháy nổ",
+      "keywords": [
+        {
+          "word": "易燃",
+          "pinyin": "yìrán",
+          "meaning": "dễ bắt lửa dễ cháy"
+        },
+        {
+          "word": "化学品",
+          "pinyin": "huàxuépǐn",
+          "meaning": "hóa chất hóa phẩm"
+        },
+        {
+          "word": "防爆柜",
+          "pinyin": "fángbàoguì",
+          "meaning": "tủ chống cháy nổ chuyên dụng"
+        },
+        {
+          "word": "标识",
+          "pinyin": "biāozhì",
+          "meaning": "tem nhãn biển báo nhận diện"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_08",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Tài xế xe nâng",
+      "hanzi": "开叉车在车间通道行驶不能超速，拐弯处必须减速鸣笛！",
+      "pinyin": "Kāi chāchē zài chējiān tōngdào xíngshǐ bùnéng chāosù, guǎiwānchù bìxū jiǎnsù míngdí!",
+      "vietnamese": "Lái xe nâng di chuyển trong lối đi xưởng không được chạy quá tốc độ, chỗ rẽ bắt buộc phải giảm tốc độ và bấm còi!",
+      "meaning": "Lái xe nâng di chuyển trong lối đi xưởng không được chạy quá tốc độ, chỗ rẽ bắt buộc phải giảm tốc độ và bấm còi!",
+      "context": "Quy tắc an toàn vận hành xe nâng hàng trong nhà xưởng sản xuất.",
+      "situation": "Quy tắc an toàn vận hành xe nâng hàng trong nhà xưởng sản xuất.",
+      "badge": "An toàn xe nâng",
+      "keywords": [
+        {
+          "word": "叉车",
+          "pinyin": "chāchē",
+          "meaning": "xe nâng hàng forklift"
+        },
+        {
+          "word": "通道",
+          "pinyin": "tōngdào",
+          "meaning": "lối đi đường nội bộ xưởng"
+        },
+        {
+          "word": "减速",
+          "pinyin": "jiǎnsù",
+          "meaning": "giảm tốc độ đi chậm lại"
+        },
+        {
+          "word": "鸣笛",
+          "pinyin": "míngdí",
+          "meaning": "bấm còi còi xe"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_09",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Thủ kho",
+      "hanzi": "请生产部凭主管签名的领料单来领料，口头报数概不发料。",
+      "pinyin": "Qǐng shēngchǎnbù píng zhǔguǎn qiānmíng de lǐngliàodān lái lǐngliào, kǒutóu bàoshù gài bù fāliào.",
+      "vietnamese": "Xin bộ phận sản xuất mang phiếu lĩnh vật tư có chữ ký của chủ quản đến nhận vật tư, báo miệng tuyệt đối không cấp phát.",
+      "meaning": "Xin bộ phận sản xuất mang phiếu lĩnh vật tư có chữ ký của chủ quản đến nhận vật tư, báo miệng tuyệt đối không cấp phát.",
+      "context": "Thủ kho giải thích nguyên tắc xuất kho vật tư theo đúng quy trình.",
+      "situation": "Thủ kho giải thích nguyên tắc xuất kho vật tư theo đúng quy trình.",
+      "badge": "Phiếu lĩnh vật tư hợp lệ",
+      "keywords": [
+        {
+          "word": "凭",
+          "pinyin": "píng",
+          "meaning": "dựa vào căn cứ vào theo"
+        },
+        {
+          "word": "领料单",
+          "pinyin": "lǐngliàodān",
+          "meaning": "phiếu lĩnh vật tư phiếu xuất vật tư"
+        },
+        {
+          "word": "发料",
+          "pinyin": "fāliào",
+          "meaning": "cấp phát vật tư phát liệu"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_10",
+      "lesson": "Q3 - Xuất nhập khẩu & Hải quan",
+      "category": "warehouse",
+      "role": "Nhân viên xuất nhập khẩu",
+      "hanzi": "报关单和装箱单上的净重与毛重必须核算准确，以免海关查验扣留。",
+      "pinyin": "Bàoguāndān hé zhuāngxiāngdān shàng de jìngzhòng yǔ máozhòng bìxū hésuàn zhǔnquè, yǐmiǎn hǎiguān cháyàn kòuliú.",
+      "vietnamese": "Trọng lượng tịnh và trọng lượng cả bì trên tờ khai hải quan và danh sách đóng gói phải tính toán chuẩn xác, tránh bị hải quan kiểm hóa giữ hàng.",
+      "meaning": "Trọng lượng tịnh và trọng lượng cả bì trên tờ khai hải quan và danh sách đóng gói phải tính toán chuẩn xác, tránh bị hải quan kiểm hóa giữ hàng.",
+      "context": "Lập chứng từ khai báo hải quan cho lô hàng xuất khẩu sang đối tác.",
+      "situation": "Lập chứng từ khai báo hải quan cho lô hàng xuất khẩu sang đối tác.",
+      "badge": "Chứng từ khai hải quan",
+      "keywords": [
+        {
+          "word": "报关单",
+          "pinyin": "bàoguāndān",
+          "meaning": "tờ khai hải quan"
+        },
+        {
+          "word": "装箱单",
+          "pinyin": "zhuāngxiāngdān",
+          "meaning": "danh sách đóng gói packing list"
+        },
+        {
+          "word": "净重",
+          "pinyin": "jìngzhòng",
+          "meaning": "trọng lượng tịnh net weight"
+        },
+        {
+          "word": "毛重",
+          "pinyin": "máozhòng",
+          "meaning": "trọng lượng cả bì gross weight"
+        },
+        {
+          "word": "查验",
+          "pinyin": "cháyàn",
+          "meaning": "kiểm tra kiểm hóa rà soát"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_11",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Chuyên viên điều độ PMC",
+      "hanzi": "紧急插单必须先评估物料齐套率和产能负荷，避免打乱既定排产。",
+      "pinyin": "Jǐnjí chādān bìxū xiān pínggū wùliào qítàolǜ hé chǎnnéng fùhè, bìmiǎn dǎluàn jìdìng páichǎn.",
+      "vietnamese": "Chèn đơn hàng khẩn cấp bắt buộc phải đánh giá tỷ lệ đồng bộ vật tư và phụ tải công suất trước, tránh làm xáo trộn lịch sản xuất đã định.",
+      "meaning": "Chèn đơn hàng khẩn cấp bắt buộc phải đánh giá tỷ lệ đồng bộ vật tư và phụ tải công suất trước, tránh làm xáo trộn lịch sản xuất đã định.",
+      "context": "Họp điều độ phản ứng nhanh khi có đơn hàng khẩn từ ban giám đốc.",
+      "situation": "Họp điều độ phản ứng nhanh khi có đơn hàng khẩn từ ban giám đốc.",
+      "badge": "Đánh giá chèn đơn khẩn",
+      "keywords": [
+        {
+          "word": "插单",
+          "pinyin": "chādān",
+          "meaning": "chèn đơn hàng chen ngang đơn"
+        },
+        {
+          "word": "评估",
+          "pinyin": "pínggū",
+          "meaning": "đánh giá định giá"
+        },
+        {
+          "word": "齐套率",
+          "pinyin": "qítàolǜ",
+          "meaning": "tỷ lệ đồng bộ vật tư đủ bộ"
+        }
+      ]
+    },
+    {
+      "id": "q3_pmc_12",
+      "lesson": "Q3 - Quản lý sản xuất PMC",
+      "category": "commands",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "换模时间必须控制在三十分钟以内，严格按照快速换模标准流程操作。",
+      "pinyin": "Huànmó shíjiān bìxū kòngzhì zài sānshí fēnzhōng yǐnèi, yángé ànzhào kuàisù huànmó biāozhǔn liúchéng cāozuò.",
+      "vietnamese": "Thời gian thay khuôn phải khống chế trong vòng ba mươi phút, nghiêm túc thao tác theo lưu trình thay khuôn nhanh SMED chuẩn.",
+      "meaning": "Thời gian thay khuôn phải khống chế trong vòng ba mươi phút, nghiêm túc thao tác theo lưu trình thay khuôn nhanh SMED chuẩn.",
+      "context": "Rút ngắn thời gian chuyển đổi mã hàng trên máy ép và dập.",
+      "situation": "Rút ngắn thời gian chuyển đổi mã hàng trên máy ép và dập.",
+      "badge": "Thay khuôn nhanh SMED",
+      "keywords": [
+        {
+          "word": "换模",
+          "pinyin": "huànmó",
+          "meaning": "thay khuôn đổi khuôn mold change"
+        },
+        {
+          "word": "控制",
+          "pinyin": "kòngzhì",
+          "meaning": "khống chế kiểm soát kìm giữ"
+        },
+        {
+          "word": "快速换模",
+          "pinyin": "kuàisù huànmó",
+          "meaning": "thay khuôn nhanh SMED"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_13",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Thủ kho",
+      "hanzi": "长期不动的呆滞料要及时上报处理，释放仓储库位和资金占压。",
+      "pinyin": "Chángqī búdòng de dāizhìliào yào jíshí shàngbào chǔlǐ, shìfàng cāngchǔ kùwèi hé zījīn zhànyā.",
+      "vietnamese": "Vật tư ứ đọng lâu ngày không dùng phải kịp thời báo cáo cấp trên xử lý, giải phóng vị trí kho và giảm tồn đọng vốn.",
+      "meaning": "Vật tư ứ đọng lâu ngày không dùng phải kịp thời báo cáo cấp trên xử lý, giải phóng vị trí kho và giảm tồn đọng vốn.",
+      "context": "Báo cáo phân loại vật tư tồn đọng chậm luân chuyển hàng quý.",
+      "situation": "Báo cáo phân loại vật tư tồn đọng chậm luân chuyển hàng quý.",
+      "badge": "Xử lý vật tư ứ đọng",
+      "keywords": [
+        {
+          "word": "呆滞料",
+          "pinyin": "dāizhìliào",
+          "meaning": "vật tư ứ đọng hàng chậm luân chuyển"
+        },
+        {
+          "word": "库位",
+          "pinyin": "kùwèi",
+          "meaning": "vị trí kho ngăn kho ô để hàng"
+        },
+        {
+          "word": "占压",
+          "pinyin": "zhànyā",
+          "meaning": "chiếm dụng đọng vốn giam vốn"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_14",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Nhân viên xuất hàng",
+      "hanzi": "装柜前必须对集装箱进行六面检查，确认箱体无破损、无异味、无漏水。",
+      "pinyin": "Zhuāngguì qián bìxū duì jízhuāngxiāng jìnxíng liùmiàn jiǎnchá, quèrèn xiāngtǐ wú pòsǔn, wú yìwèi, wú lòushuǐ.",
+      "vietnamese": "Trước khi đóng hàng vào container bắt buộc phải kiểm tra sáu mặt thùng, xác nhận thân thùng không bị thủng rách, không mùi lạ, không dột nước.",
+      "meaning": "Trước khi đóng hàng vào container bắt buộc phải kiểm tra sáu mặt thùng, xác nhận thân thùng không bị thủng rách, không mùi lạ, không dột nước.",
+      "context": "Tiêu chuẩn kiểm tra thùng container trước khi xếp hàng xuất khẩu.",
+      "situation": "Tiêu chuẩn kiểm tra thùng container trước khi xếp hàng xuất khẩu.",
+      "badge": "Kiểm tra container xuất khẩu",
+      "keywords": [
+        {
+          "word": "装柜",
+          "pinyin": "zhuāngguì",
+          "meaning": "đóng hàng vào container xếp hàng"
+        },
+        {
+          "word": "集装箱",
+          "pinyin": "jízhuāngxiāng",
+          "meaning": "thùng container công ten nơ"
+        },
+        {
+          "word": "破损",
+          "pinyin": "pòsǔn",
+          "meaning": "rách nát thủng hỏng vỡ nứt"
+        }
+      ]
+    },
+    {
+      "id": "q3_wh_15",
+      "lesson": "Q3 - Quản trị kho bãi & Logistics",
+      "category": "warehouse",
+      "role": "Tài xế giao nhận",
+      "hanzi": "提货凭单必须由双方核对箱数无误后签字交接，作为结算运费的依据。",
+      "pinyin": "Tíhuò píngdān bìxū yóu shuāngfāng héduì xiāngshù wúwù hòu qiānzì jiāojiē, zuòwéi jiésuàn yùnfèi de yījù.",
+      "vietnamese": "Phiếu giao nhận hàng phải được hai bên đối chiếu số lượng kiện chuẩn xác rồi mới ký tên bàn giao, làm căn cứ thanh toán cước vận tải.",
+      "meaning": "Phiếu giao nhận hàng phải được hai bên đối chiếu số lượng kiện chuẩn xác rồi mới ký tên bàn giao, làm căn cứ thanh toán cước vận tải.",
+      "context": "Bàn giao chứng từ giao nhận vận chuyển hàng hóa giữa lái xe và thủ kho.",
+      "situation": "Bàn giao chứng từ giao nhận vận chuyển hàng hóa giữa lái xe và thủ kho.",
+      "badge": "Ký nhận phiếu giao hàng",
+      "keywords": [
+        {
+          "word": "提货凭单",
+          "pinyin": "tíhuò píngdān",
+          "meaning": "phiếu giao nhận hàng biên nhận rút hàng"
+        },
+        {
+          "word": "交接",
+          "pinyin": "jiāojiē",
+          "meaning": "bàn giao chuyển giao"
+        },
+        {
+          "word": "结算",
+          "pinyin": "jiésuàn",
+          "meaning": "thanh toán quyết toán"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_01",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kỹ sư QA",
+      "hanzi": "出现批量性质量异常时，必须在二十四小时内提交8D改善报告。",
+      "pinyin": "Chūxiàn pīliàngxìng zhìliàng yìcháng shí, bìxū zài èrshísì xiǎoshí nèi tíjiāo bā-D gǎishàn bàogào.",
+      "vietnamese": "Khi phát sinh sự cố chất lượng mang tính hàng loạt, bắt buộc phải nộp báo cáo cải tiến 8D trong vòng hai mươi tư giờ.",
+      "meaning": "Khi phát sinh sự cố chất lượng mang tính hàng loạt, bắt buộc phải nộp báo cáo cải tiến 8D trong vòng hai mươi tư giờ.",
+      "context": "QA triển khai quy trình xử lý sự cố chất lượng nghiêm trọng.",
+      "situation": "QA triển khai quy trình xử lý sự cố chất lượng nghiêm trọng.",
+      "badge": "Báo cáo 8D",
+      "keywords": [
+        {
+          "word": "批量性",
+          "pinyin": "pīliàngxìng",
+          "meaning": "tính hàng loạt quy mô lớn"
+        },
+        {
+          "word": "异常",
+          "pinyin": "yìcháng",
+          "meaning": "bất thường sự cố lỗi"
+        },
+        {
+          "word": "8D报告",
+          "pinyin": "bā-D bàogào",
+          "meaning": "báo cáo giải quyết vấn đề 8 bước 8D"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_02",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kỹ sư QA",
+      "hanzi": "不仅要找出问题的直接原因，更要深挖管理层面的根本原因并制定纠正预防措施。",
+      "pinyin": "Bùjǐn yào zhǎochū wèntí de zhíjiē yuányīn, gèng yào shēnwā guǎnlǐ céngmiàn de gēnběn yuányīn bìng zhìdìng jiūzhèng yùfáng cuòshī.",
+      "vietnamese": "Không những phải tìm ra nguyên nhân trực tiếp của vấn đề, mà còn phải đào sâu nguyên nhân gốc rễ ở tầng quản lý và đề ra biện pháp khắc phục phòng ngừa.",
+      "meaning": "Không những phải tìm ra nguyên nhân trực tiếp của vấn đề, mà còn phải đào sâu nguyên nhân gốc rễ ở tầng quản lý và đề ra biện pháp khắc phục phòng ngừa.",
+      "context": "Phân tích nguyên nhân sự cố theo mô hình 5 Why trong báo cáo chất lượng.",
+      "situation": "Phân tích nguyên nhân sự cố theo mô hình 5 Why trong báo cáo chất lượng.",
+      "badge": "Biện pháp khắc phục phòng ngừa CAPA",
+      "keywords": [
+        {
+          "word": "根本原因",
+          "pinyin": "gēnběn yuányīn",
+          "meaning": "nguyên nhân gốc rễ root cause"
+        },
+        {
+          "word": "深挖",
+          "pinyin": "shēnwā",
+          "meaning": "đào sâu phân tích kỹ"
+        },
+        {
+          "word": "纠正预防措施",
+          "pinyin": "jiūzhèng yùfáng cuòshī",
+          "meaning": "biện pháp khắc phục và phòng ngừa CAPA"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_03",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kiểm soát viên IQC",
+      "hanzi": "根据抽样检验标准，这批来料的不良率超过了接收质量限，作整批退货处理。",
+      "pinyin": "Gēnjù chōuyàng jiǎnyàn biāozhǔn, zhè pī láiliào de bùliánglǜ chāoguò le jiēshōu zhìliàng xiàn, zuò zhěngpī tuìhuò chǔlǐ.",
+      "vietnamese": "Căn cứ theo tiêu chuẩn kiểm tra lấy mẫu, tỷ lệ lỗi của lô nguyên liệu nhập về này đã vượt quá giới hạn chất lượng chấp nhận (AQL), xử lý trả lại toàn bộ lô hàng.",
+      "meaning": "Căn cứ theo tiêu chuẩn kiểm tra lấy mẫu, tỷ lệ lỗi của lô nguyên liệu nhập về này đã vượt quá giới hạn chất lượng chấp nhận (AQL), xử lý trả lại toàn bộ lô hàng.",
+      "context": "IQC lập biên bản từ chối nhận nguyên vật liệu không đạt chuẩn đầu vào.",
+      "situation": "IQC lập biên bản từ chối nhận nguyên vật liệu không đạt chuẩn đầu vào.",
+      "badge": "Trả lại cả lô hàng",
+      "keywords": [
+        {
+          "word": "抽样检验",
+          "pinyin": "chōuyàng jiǎnyàn",
+          "meaning": "kiểm tra lấy mẫu xác suất AQL"
+        },
+        {
+          "word": "不良率",
+          "pinyin": "bùliánglǜ",
+          "meaning": "tỷ lệ hàng phế tỷ lệ lỗi defect rate"
+        },
+        {
+          "word": "整批退货",
+          "pinyin": "zhěngpī tuìhuò",
+          "meaning": "trả lại nguyên cả lô hàng"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_04",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Trưởng phòng QC",
+      "hanzi": "所有检验员必须使用经过工程部签字盖章的封样件进行外观对比。",
+      "pinyin": "Suǒyǒu jiǎnyànyuán bìxū shǐyòng jīngguò gōngchéngbù qiānzì gàizhāng de fēngyàngjiàn jìnxíng wàiguān duìbǐ.",
+      "vietnamese": "Tất cả kiểm soát viên bắt buộc phải sử dụng mẫu chuẩn đã được phòng kỹ thuật ký tên đóng dấu để so sánh đối chiếu ngoại quan.",
+      "meaning": "Tất cả kiểm soát viên bắt buộc phải sử dụng mẫu chuẩn đã được phòng kỹ thuật ký tên đóng dấu để so sánh đối chiếu ngoại quan.",
+      "context": "Quy chuẩn kiểm tra ngoại quan bằng mẫu niêm phong Golden Sample.",
+      "situation": "Quy chuẩn kiểm tra ngoại quan bằng mẫu niêm phong Golden Sample.",
+      "badge": "Mẫu chuẩn niêm phong",
+      "keywords": [
+        {
+          "word": "检验员",
+          "pinyin": "jiǎnyànyuán",
+          "meaning": "nhân viên kiểm nghiệm KCS"
+        },
+        {
+          "word": "封样件",
+          "pinyin": "fēngyàngjiàn",
+          "meaning": "sản phẩm mẫu chuẩn đã niêm phong phê duyệt"
+        },
+        {
+          "word": "对比",
+          "pinyin": "duìbǐ",
+          "meaning": "so sánh đối chiếu"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_05",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kỹ sư độ tin cậy",
+      "hanzi": "外壳零件必须通过四十八小时的盐雾测试，表面不能有任何生锈起泡现象。",
+      "pinyin": "Wàiké língjiàn bìxū tōngguò sìshíbā xiǎoshí de yánwù cèshì, biǎomiàn bùnéng yǒu rènhé shēngxiù qǐpào xiànxiàng.",
+      "vietnamese": "Chi tiết vỏ ngoài bắt buộc phải vượt qua bài kiểm tra phun sương muối bốn mươi tám giờ, bề mặt không được có hiện tượng rỉ sét hay phồng rộp nào.",
+      "meaning": "Chi tiết vỏ ngoài bắt buộc phải vượt qua bài kiểm tra phun sương muối bốn mươi tám giờ, bề mặt không được có hiện tượng rỉ sét hay phồng rộp nào.",
+      "context": "Kiểm tra độ bền ăn mòn và độ tin cậy của lớp mạ bề mặt.",
+      "situation": "Kiểm tra độ bền ăn mòn và độ tin cậy của lớp mạ bề mặt.",
+      "badge": "Thử nghiệm phun sương muối",
+      "keywords": [
+        {
+          "word": "盐雾测试",
+          "pinyin": "yánwù cèshì",
+          "meaning": "thử nghiệm phun sương muối salt spray test"
+        },
+        {
+          "word": "生锈",
+          "pinyin": "shēngxiù",
+          "meaning": "rỉ sét hoen gỉ"
+        },
+        {
+          "word": "起泡",
+          "pinyin": "qǐpào",
+          "meaning": "phồng rộp rộp bọt khí"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_06",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Cán bộ an toàn EHS",
+      "hanzi": "进入生产车间必须按规定穿戴劳保用品：防静电服、防砸鞋、防护手套。",
+      "pinyin": "Jìnrù shēngchǎn chējiān bìxū àn guīdìng chuāndài láobǎo yòngpǐn: fángjìngdiàn fú, fángzá xié, fánghù shǒutào.",
+      "vietnamese": "Bước vào xưởng sản xuất phải trang bị đồ bảo hộ lao động đúng quy định: quần áo chống tĩnh điện, giày chống dập ngón, găng tay bảo hộ.",
+      "meaning": "Bước vào xưởng sản xuất phải trang bị đồ bảo hộ lao động đúng quy định: quần áo chống tĩnh điện, giày chống dập ngón, găng tay bảo hộ.",
+      "context": "Cán bộ an toàn nhắc nhở công nhân tại cửa kiểm soát an ninh vào xưởng.",
+      "situation": "Cán bộ an toàn nhắc nhở công nhân tại cửa kiểm soát an ninh vào xưởng.",
+      "badge": "Trang bị bảo hộ lao động",
+      "keywords": [
+        {
+          "word": "劳保用品",
+          "pinyin": "láobǎo yòngpǐn",
+          "meaning": "đồ bảo hộ lao động PPE"
+        },
+        {
+          "word": "防静电服",
+          "pinyin": "fángjìngdiàn fú",
+          "meaning": "quần áo bảo hộ chống tĩnh điện"
+        },
+        {
+          "word": "防砸鞋",
+          "pinyin": "fángzá xié",
+          "meaning": "giày bảo hộ mũi thép chống dập ngón"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_07",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Cán bộ an toàn EHS",
+      "hanzi": "消防栓和灭火器周围一米范围内严禁堆放任何物品，确保应急通道畅通！",
+      "pinyin": "Xiāofángshuān hé mièhuǒqì zhōuwéi yī mǐ fànwéi nèi yánjìn duīfàng rènhé wùpǐn, quèbǎo yìngjí tōngdào chàngtōng!",
+      "vietnamese": "Trong phạm vi một mét xung quanh trụ cứu hỏa và bình chữa cháy nghiêm cấm xếp bất kỳ đồ đạc nào, đảm bảo lối thoát nạn khẩn cấp luôn thông thoáng!",
+      "meaning": "Trong phạm vi một mét xung quanh trụ cứu hỏa và bình chữa cháy nghiêm cấm xếp bất kỳ đồ đạc nào, đảm bảo lối thoát nạn khẩn cấp luôn thông thoáng!",
+      "context": "Kiểm tra an toàn phòng cháy chữa cháy định kỳ trong toàn nhà máy.",
+      "situation": "Kiểm tra an toàn phòng cháy chữa cháy định kỳ trong toàn nhà máy.",
+      "badge": "Lối thoát nạn thông thoáng",
+      "keywords": [
+        {
+          "word": "消防栓",
+          "pinyin": "xiāofángshuān",
+          "meaning": "trụ nước chữa cháy họng cứu hỏa"
+        },
+        {
+          "word": "灭火器",
+          "pinyin": "mièhuǒqì",
+          "meaning": "bình chữa cháy bình cứu hỏa"
+        },
+        {
+          "word": "应急通道",
+          "pinyin": "yìngjí tōngdào",
+          "meaning": "lối thoát nạn khẩn cấp"
+        },
+        {
+          "word": "畅通",
+          "pinyin": "chàngtōng",
+          "meaning": "thông suốt không bị cản trở"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_08",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Thanh tra an toàn EHS",
+      "hanzi": "化学品液体发生泄漏时，立即用吸油棉吸收并向安全主管汇报，严禁用手直接接触！",
+      "pinyin": "Huàxuépǐn yètǐ fāshēng xièlòu shí, lìjí yòng xīyóumián xīshōu bìng xiàng ānquán zhǔguǎn huìbào, yánjìn yòng shǒu zhíjiē jiēchù!",
+      "vietnamese": "Khi chất lỏng hóa chất bị rò rỉ tràn đổ, lập tức dùng bông thấm dầu thấm gom và báo cáo lên chủ quản an toàn, tuyệt đối cấm dùng tay trần tiếp xúc trực tiếp!",
+      "meaning": "Khi chất lỏng hóa chất bị rò rỉ tràn đổ, lập tức dùng bông thấm dầu thấm gom và báo cáo lên chủ quản an toàn, tuyệt đối cấm dùng tay trần tiếp xúc trực tiếp!",
+      "context": "Ứng phó sự cố tràn đổ hóa chất dung môi nguy hại trong khu vực pha chế.",
+      "situation": "Ứng phó sự cố tràn đổ hóa chất dung môi nguy hại trong khu vực pha chế.",
+      "badge": "Xử lý tràn đổ hóa chất",
+      "keywords": [
+        {
+          "word": "泄漏",
+          "pinyin": "xièlòu",
+          "meaning": "rò rỉ chảy tràn thoát ra ngoài"
+        },
+        {
+          "word": "吸油棉",
+          "pinyin": "xīyóumián",
+          "meaning": "bông xốp hút dầu hút hóa chất"
+        },
+        {
+          "word": "接触",
+          "pinyin": "jiēchù",
+          "meaning": "tiếp xúc chạm vào"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_09",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Tổ trưởng sản xuất",
+      "hanzi": "下班前各工位必须做好5S整理整顿，垃圾分类扔入指定垃圾桶，关闭工位电源。",
+      "pinyin": "Xiàbān qián gè gōngwèi bìxū zuòhǎo wǔ-S zhěnglǐ zhěngdùn, lājī fēnlèi rēngrù zhǐdìng lājītǒng, guānbì gōngwèi diànyuán.",
+      "vietnamese": "Trước khi tan ca các vị trí làm việc phải thực hiện tốt 5S sàng lọc và sắp xếp, rác thải phân loại vứt vào đúng thùng quy định, tắt nguồn điện vị trí làm việc.",
+      "meaning": "Trước khi tan ca các vị trí làm việc phải thực hiện tốt 5S sàng lọc và sắp xếp, rác thải phân loại vứt vào đúng thùng quy định, tắt nguồn điện vị trí làm việc.",
+      "context": "Quy định dọn dẹp vệ sinh và an toàn năng lượng khi kết thúc ca làm việc.",
+      "situation": "Quy định dọn dẹp vệ sinh và an toàn năng lượng khi kết thúc ca làm việc.",
+      "badge": "Dọn dẹp 5S tan ca",
+      "keywords": [
+        {
+          "word": "整理整顿",
+          "pinyin": "zhěnglǐ zhěngdùn",
+          "meaning": "sàng lọc và sắp xếp 5S Seiri Seiton"
+        },
+        {
+          "word": "垃圾分类",
+          "pinyin": "lājī fēnlèi",
+          "meaning": "phân loại rác rưởi phế liệu"
+        },
+        {
+          "word": "电源",
+          "pinyin": "diànyuán",
+          "meaning": "nguồn điện công tắc điện"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_10",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Cán bộ an toàn EHS",
+      "hanzi": "高空作业必须系好安全带，并在地面设置安全警示隔离区。",
+      "pinyin": "Gāokōng zuòyè bìxū jìhǎo ānquándài, bìng zài dìmiàn shèzhì ānquán jǐngshì gélíqū.",
+      "vietnamese": "Làm việc trên cao bắt buộc phải thắt dây đai an toàn, và thiết lập khu vực cách ly cảnh báo an toàn dưới mặt đất.",
+      "meaning": "Làm việc trên cao bắt buộc phải thắt dây đai an toàn, và thiết lập khu vực cách ly cảnh báo an toàn dưới mặt đất.",
+      "context": "Thực hiện công tác bảo dưỡng lắp đặt hệ thống thông gió trên cao.",
+      "situation": "Thực hiện công tác bảo dưỡng lắp đặt hệ thống thông gió trên cao.",
+      "badge": "Làm việc trên cao an toàn",
+      "keywords": [
+        {
+          "word": "高空作业",
+          "pinyin": "gāokōng zuòyè",
+          "meaning": "làm việc trên cao thao tác trên cao"
+        },
+        {
+          "word": "安全带",
+          "pinyin": "ānquándài",
+          "meaning": "dây đai an toàn đai bảo hộ ngã cao"
+        },
+        {
+          "word": "隔离区",
+          "pinyin": "gélíqū",
+          "meaning": "khu vực cách ly rào chắn an toàn"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_11",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kỹ sư QA",
+      "hanzi": "这批产品必须做全尺寸检验和跌落测试，确保包装防护强度达到运输标准。",
+      "pinyin": "Zhè pī chǎnpǐn bìxū zuò quánchǐcun jiǎnyàn hé diēluò cèshì, quèbǎo bāozhuāng fánghù qiángdù dádào yùnshū biāozhǔn.",
+      "vietnamese": "Lô sản phẩm này bắt buộc phải đo toàn bộ kích thước và thử nghiệm rơi tự do, đảm bảo độ bền bảo vệ của bao bì đạt tiêu chuẩn vận chuyển.",
+      "meaning": "Lô sản phẩm này bắt buộc phải đo toàn bộ kích thước và thử nghiệm rơi tự do, đảm bảo độ bền bảo vệ của bao bì đạt tiêu chuẩn vận chuyển.",
+      "context": "Kiểm tra độ tin cậy đóng gói xuất khẩu đường dài.",
+      "situation": "Kiểm tra độ tin cậy đóng gói xuất khẩu đường dài.",
+      "badge": "Thử nghiệm rơi tự do Drop Test",
+      "keywords": [
+        {
+          "word": "全尺寸检验",
+          "pinyin": "quánchǐcun jiǎnyàn",
+          "meaning": "kiểm tra toàn bộ kích thước bản vẽ"
+        },
+        {
+          "word": "跌落测试",
+          "pinyin": "diēluò cèshì",
+          "meaning": "thử nghiệm thả rơi drop test"
+        },
+        {
+          "word": "强度",
+          "pinyin": "qiángdù",
+          "meaning": "cường độ độ bền sức chịu tải"
+        }
+      ]
+    },
+    {
+      "id": "q4_qa_12",
+      "lesson": "Q4 - Kiểm soát chất lượng QA/QC",
+      "category": "qc_qa",
+      "role": "Kiểm soát viên IPQC",
+      "hanzi": "每两小时必须巡检一次，并在工位检验看板上记录实时不良率趋势图。",
+      "pinyin": "Měi liǎng xiǎoshí bìxū xúnjiǎn yí cì, bìng zài gōngwèi jiǎnyàn kànbǎn shàng jìlù shíshí bùliánglǜ qūshìtú.",
+      "vietnamese": "Cứ hai tiếng bắt buộc phải kiểm tra tuần tra một lần, và ghi lại biểu đồ xu hướng tỷ lệ lỗi thời gian thực lên bảng thông tin kiểm tra tại vị trí.",
+      "meaning": "Cứ hai tiếng bắt buộc phải kiểm tra tuần tra một lần, và ghi lại biểu đồ xu hướng tỷ lệ lỗi thời gian thực lên bảng thông tin kiểm tra tại vị trí.",
+      "context": "Quy định tuần tra giám sát chất lượng trực quan IPQC trên dây chuyền.",
+      "situation": "Quy định tuần tra giám sát chất lượng trực quan IPQC trên dây chuyền.",
+      "badge": "Kiểm tra tuần tra IPQC",
+      "keywords": [
+        {
+          "word": "巡检",
+          "pinyin": "xúnjiǎn",
+          "meaning": "kiểm tra tuần tra tuần kiểm"
+        },
+        {
+          "word": "看板",
+          "pinyin": "kànbǎn",
+          "meaning": "bảng hiển thị trực quan kanban"
+        },
+        {
+          "word": "趋势图",
+          "pinyin": "qūshìtú",
+          "meaning": "biểu đồ xu hướng đồ thị"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_13",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Thanh tra an toàn EHS",
+      "hanzi": "所有进入防静电车间的人员，必须在门口静电测试仪前检测静电手环和静电鞋！",
+      "pinyin": "Suǒyǒu jìnrù fángjìngdiàn chējiān de rényuán, bìxū zài ménkǒu jìngdiàn cèshìyí qián jiǎncè jìngdiàn shǒuhuán hé jìngdiàn xié!",
+      "vietnamese": "Tất cả nhân sự bước vào xưởng chống tĩnh điện, bắt buộc phải đo kiểm tra vòng đeo tay chống tĩnh điện và giày chống tĩnh điện trước máy đo ở cửa ra vào!",
+      "meaning": "Tất cả nhân sự bước vào xưởng chống tĩnh điện, bắt buộc phải đo kiểm tra vòng đeo tay chống tĩnh điện và giày chống tĩnh điện trước máy đo ở cửa ra vào!",
+      "context": "Quy định bắt buộc trước khi bước qua cửa kiểm soát vào phân xưởng điện tử SMT.",
+      "situation": "Quy định bắt buộc trước khi bước qua cửa kiểm soát vào phân xưởng điện tử SMT.",
+      "badge": "Kiểm tra vòng tĩnh điện ESD",
+      "keywords": [
+        {
+          "word": "静电手环",
+          "pinyin": "jìngdiàn shǒuhuán",
+          "meaning": "vòng đeo tay chống tĩnh điện"
+        },
+        {
+          "word": "静电鞋",
+          "pinyin": "jìngdiàn xié",
+          "meaning": "giày bảo hộ chống tĩnh điện"
+        },
+        {
+          "word": "测试仪",
+          "pinyin": "cèshìyí",
+          "meaning": "máy đo máy thử nghiệm"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_14",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Cán bộ an toàn EHS",
+      "hanzi": "化学品仓库外的紧急洗眼器每周必须试水一次，确保水压充足管路畅通。",
+      "pinyin": "Huàxuépǐn cāngkù wài de jǐnjí xǐyǎnqì měizhōu bìxū shìshuǐ yí cì, quèbǎo shuǐyā chōngzú guǎnlù chàngtōng.",
+      "vietnamese": "Bồn rửa mắt khẩn cấp ngoài kho hóa chất mỗi tuần phải xả thử nước một lần, đảm bảo áp lực nước đầy đủ và đường ống thông suốt.",
+      "meaning": "Bồn rửa mắt khẩn cấp ngoài kho hóa chất mỗi tuần phải xả thử nước một lần, đảm bảo áp lực nước đầy đủ và đường ống thông suốt.",
+      "context": "Bảo dưỡng thiết bị cấp cứu y tế sự cố hóa chất nhà máy.",
+      "situation": "Bảo dưỡng thiết bị cấp cứu y tế sự cố hóa chất nhà máy.",
+      "badge": "Bồn rửa mắt khẩn cấp",
+      "keywords": [
+        {
+          "word": "洗眼器",
+          "pinyin": "xǐyǎnqì",
+          "meaning": "bồn rửa mắt vòi rửa mắt khẩn cấp"
+        },
+        {
+          "word": "试水",
+          "pinyin": "shìshuǐ",
+          "meaning": "xả thử nước kiểm tra nước"
+        },
+        {
+          "word": "管路",
+          "pinyin": "guǎnlù",
+          "meaning": "đường ống dẫn"
+        }
+      ]
+    },
+    {
+      "id": "q4_ehs_15",
+      "lesson": "Q4 - An toàn vệ sinh lao động EHS",
+      "category": "ehs_5s",
+      "role": "Cán bộ an toàn EHS",
+      "hanzi": "车间内进行电焊或气割等动火作业，必须提前办理动火许可证并配备灭火器。",
+      "pinyin": "Chējiān nèi jìnxíng diànhàn huò qìgē děng dònghuǒ zuòyè, bìxū tíqián bànlǐ dònghuǒ xǔkězhèng bìng pèibèi mièhuǒqì.",
+      "vietnamese": "Trong xưởng khi tiến hành hàn điện hoặc cắt hơi sinh lửa nhiệt, bắt buộc phải làm thủ tục cấp phép làm việc có lửa trước và bố trí bình chữa cháy đi kèm.",
+      "meaning": "Trong xưởng khi tiến hành hàn điện hoặc cắt hơi sinh lửa nhiệt, bắt buộc phải làm thủ tục cấp phép làm việc có lửa trước và bố trí bình chữa cháy đi kèm.",
+      "context": "Thủ tục an toàn nghiêm ngặt đối với công việc sinh lửa trong nhà máy.",
+      "situation": "Thủ tục an toàn nghiêm ngặt đối với công việc sinh lửa trong nhà máy.",
+      "badge": "Giấy phép làm việc có lửa",
+      "keywords": [
+        {
+          "word": "动火作业",
+          "pinyin": "dònghuǒ zuòyè",
+          "meaning": "làm việc có sinh lửa nhiệt hot work"
+        },
+        {
+          "word": "许可证",
+          "pinyin": "xǔkězhèng",
+          "meaning": "giấy phép chứng chỉ cho phép"
+        },
+        {
+          "word": "气割",
+          "pinyin": "qìgē",
+          "meaning": "cắt kim loại bằng khí gas oxy"
+        }
+      ]
     }
   ]
 }

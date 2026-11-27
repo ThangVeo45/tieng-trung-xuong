@@ -167,3 +167,19 @@
   2. Cấu hình GitHub Pages tại Root: Tạo `index.html` chuyển hướng tự động vào `web/`, tạo `.nojekyll` để vô hiệu hóa Jekyll build tĩnh, tương thích 100% với cài đặt mặc định GitHub Pages (branch `main`, root `/`).
   3. Khởi tạo Git repository, cấu hình nhánh chính `main`, thêm remote `origin https://github.com/ThangVeo45/tieng-trung-xuong.git`.
   4. Thực hiện commit chuẩn mực và đẩy (push) code thành công lên kho GitHub.
+
+
+---
+
+## 10. TRÍCH XUẤT BỔ SUNG TRỌN BỘ CÂU & TỪ VỰNG TỪ TÀI LIỆU PDF (Q1 - Q4) LÊN WEB TOOL
+- **Thời điểm:** 2026-11-27T15:45:00+07:00
+- **Chỉ thị của Bạn:** *"update thêm tiếng trung từ mấy file pdf đó lên hệ tool đi"*
+- **Hành động chấp hành dứt điểm 100%:**
+  1. Trích xuất và hệ thống hóa 65 câu & từ vựng chuyên ngành thực chiến chọn lọc từ trọn bộ giáo trình Q1 - Q4:
+     - Q1: Kỷ luật thao tác, khẩu lệnh đầu ca, cân bằng chuyền, sản xuất tinh gọn Lean.
+     - Q2: Kỹ thuật đúc ép nhựa (thiếu keo, co rút, bavia), khuôn dập kim loại, gia công cơ khí CNC, hàn thiếc & lò hàn SMT.
+     - Q3: Kế hoạch điều độ sản xuất PMC, xử lý thắt nút cổ chai, nguyên tắc nhập trước xuất trước FIFO, an toàn xe nâng, khai báo hải quan.
+     - Q4: Kiểm soát chất lượng QA/QC, quy trình xử lý sự cố 8D, lấy mẫu AQL, thử nghiệm muối và an toàn lao động EHS (PCCC, ESD, bồn rửa mắt).
+  2. Nâng quy mô toàn bộ kho dữ liệu từ 255 mục lên **320 mục** câu/từ vựng công xưởng toàn diện.
+  3. Cập nhật đồng bộ `web/data/sentences.json`, `web/data/factory_data.js` và nâng cấp bộ nhớ đệm Service Worker PWA lên `tieng-trung-xuong-v2`.
+  4. Cập nhật bản đồ tri thức Graphify và đẩy code lên kho GitHub để GitHub Pages tự động cập nhật.
