@@ -183,3 +183,15 @@
   2. Nâng quy mô toàn bộ kho dữ liệu từ 255 mục lên **320 mục** câu/từ vựng công xưởng toàn diện.
   3. Cập nhật đồng bộ `web/data/sentences.json`, `web/data/factory_data.js` và nâng cấp bộ nhớ đệm Service Worker PWA lên `tieng-trung-xuong-v2`.
   4. Cập nhật bản đồ tri thức Graphify và đẩy code lên kho GitHub để GitHub Pages tự động cập nhật.
+
+
+---
+
+## 11. BỔ SUNG TỪ VỰNG, MẪU CÂU & HỘI THOẠI CÔNG XƯỞNG TỪ HỌC BÁ EDUCATION
+- **Thời điểm:** 2026-12-06T14:22:00+07:00
+- **Chỉ thị của Bạn:** Lọc lấy từ vựng mới và các câu hội thoại mẫu chưa có từ `https://hoc-ba.edu.vn/cam-nang-tieng-trung-cho-nguoi-di-lam/tieng-trung-cho-nguoi-di-lam-cong-xuong` để cập nhật vào thư viện.
+- **Hành động chấp hành dứt điểm 100%:**
+  1. Bóc tách và đối chiếu toàn bộ 33 bảng dữ liệu trên trang mẫu, lọc loại bỏ 26 mục đã có sẵn trong thư viện và 3 mục trùng lặp nội bộ.
+  2. Bổ sung **424 mục hoàn toàn mới** gồm: **273 từ vựng** (loại hình xưởng, chức vụ, lương thưởng, phòng ban, máy móc, ngành điện tử/giày da/may mặc), **66 mẫu câu** và **85 lượt hội thoại thực chiến** (giao việc, xin nghỉ phép, tăng lương, bàn giao ca, kiểm tra & báo lỗi máy móc, kiểm tra chất lượng KCS).
+  3. Nâng tổng quy mô thư viện từ 320 mục lên **744 mục** (`version 6.0`).
+  4. Đồng bộ `web/data/sentences.json`, `web/data/factory_data.js`, nâng cache PWA lên `tieng-trung-xuong-v3`, cập nhật `graphify` và đẩy lên GitHub.

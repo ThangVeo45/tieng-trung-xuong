@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "knowledge/01-executive-directives.md": {
-    "mtime": 1795769566.9650013,
-    "seen": 1795769578.6463046,
-    "ast_hash": "ef660b34e76086b14adafc48974c90f2",
+    "mtime": 1796541760.716324,
+    "seen": 1796541774.5285847,
+    "ast_hash": "727c2af706505e99782878758fa59955",
     "semantic_hash": ""
   },
   "knowledge/02-curriculum-syllabus.md": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "web/data/factory_data.js": {
-    "mtime": 1795769544.7839835,
-    "seen": 1795769578.6462872,
-    "ast_hash": "505986a39e771f164d4c18315f4fa40c",
+    "mtime": 1796541747.5971103,
+    "seen": 1796541774.5285633,
+    "ast_hash": "db178bb6c07c87c9dcf5e9751189cab6",
     "semantic_hash": ""
   },
   "web/index.html": {
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "web/data/sentences.json": {
-    "mtime": 1795769544.7799284,
-    "seen": 1795769578.6462896,
-    "ast_hash": "b1bb831fa34c7eee4549301e1f4ecf35",
+    "mtime": 1796541747.5915818,
+    "seen": 1796541774.528568,
+    "ast_hash": "2bcbe39e46f7a60e962a0bea6a8b826f",
     "semantic_hash": ""
   },
   "scripts/add_final_10.py": {
@@ -108,9 +108,9 @@
     "semantic_hash": ""
   },
   "web/sw.js": {
-    "mtime": 1795769555.911759,
-    "seen": 1795769578.6462946,
-    "ast_hash": "43ebfb8dfa2c8ae753f4212836aa2561",
+    "mtime": 1796541760.5727608,
+    "seen": 1796541774.528574,
+    "ast_hash": "2ee2a0063aa48d0e284a8d40ee75aef9",
     "semantic_hash": ""
   },
   "web/assets/apple-touch-icon.png": {
@@ -147,6 +147,12 @@
     "mtime": 1795769537.2629414,
     "seen": 1795769578.646258,
     "ast_hash": "91e1e2bbb7803744bc4913eec039a846",
+    "semantic_hash": ""
+  },
+  "scripts/import_hocba_data.py": {
+    "mtime": 1796541742.0222566,
+    "seen": 1796541774.5284681,
+    "ast_hash": "50d18e1703bb681ac11960bd58791b0d",
     "semantic_hash": ""
   }
 }
