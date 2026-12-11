@@ -6,9 +6,9 @@
     "semantic_hash": ""
   },
   "knowledge/01-executive-directives.md": {
-    "mtime": 1796541760.716324,
-    "seen": 1796541774.5285847,
-    "ast_hash": "727c2af706505e99782878758fa59955",
+    "mtime": 1796958989.096586,
+    "seen": 1796959012.74493,
+    "ast_hash": "d3b697aa708f296e9ab9db9ce8f7fc5e",
     "semantic_hash": ""
   },
   "knowledge/02-curriculum-syllabus.md": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1795110951.778859,
-    "seen": 1795111004.2050629,
-    "ast_hash": "2e5881323c9313f02775ead70cd1b670",
+    "mtime": 1796958909.3889153,
+    "seen": 1796959012.7449484,
+    "ast_hash": "8dd98549e7dcb43ed2817259f6ce5771",
     "semantic_hash": ""
   },
   "README.md": {
@@ -102,15 +102,15 @@
     "semantic_hash": ""
   },
   "web/manifest.json": {
-    "mtime": 1795109847.723882,
-    "seen": 1795110376.0231822,
-    "ast_hash": "9d28950ae58368284cd06a7e96f1636c",
+    "mtime": 1796958186.3606205,
+    "seen": 1796958865.2224638,
+    "ast_hash": "f77d4389722f55a14ee1b5036640aa82",
     "semantic_hash": ""
   },
   "web/sw.js": {
-    "mtime": 1796541760.5727608,
-    "seen": 1796541774.528574,
-    "ast_hash": "2ee2a0063aa48d0e284a8d40ee75aef9",
+    "mtime": 1796958186.3935823,
+    "seen": 1796958865.2224681,
+    "ast_hash": "951cf1fc742a6f8806c536ee53125088",
     "semantic_hash": ""
   },
   "web/assets/apple-touch-icon.png": {
@@ -153,6 +153,18 @@
     "mtime": 1796541742.0222566,
     "seen": 1796541774.5284681,
     "ast_hash": "50d18e1703bb681ac11960bd58791b0d",
+    "semantic_hash": ""
+  },
+  "web/app.js": {
+    "mtime": 1796958909.591508,
+    "seen": 1796959012.7449076,
+    "ast_hash": "abdffe93c53ed5afd12398d83d631813",
+    "semantic_hash": ""
+  },
+  "knowledge/02-ui-redesign-spec.md": {
+    "mtime": 1796958032.158368,
+    "seen": 1796958865.2224965,
+    "ast_hash": "5237bd58bea0cb6ddbebffa32336be12",
     "semantic_hash": ""
   }
 }

@@ -6,11 +6,16 @@
   "4": "04-abbreviations-93.md",
   "5": "factory_data.js",
   "6": "🏭 WEB HỌC TIẾNG TRUNG CÔNG XƯỞNG (PWA)",
-  "7": "extract_pdf_curriculum.py",
-  "8": "json",
-  "9": "build_full_factory_dataset.py",
+  "7": "json",
+  "8": "ĐẶC TẢ KIẾN TRÚC & THIẾT KẾ GIAO DIỆN V4 (UI/UX REDESIGN SPECIFICATION)",
+  "9": "startReflexSession",
   "10": "manifest.json",
   "11": "run_pwa_server.py",
-  "12": "generate_pwa_icons.py",
-  "13": "sw.js"
+  "12": "bindEvents",
+  "13": "sw.js",
+  "14": "getFilteredItems",
+  "15": "getData",
+  "16": "renderCards",
+  "17": "toggleCardStatus",
+  "18": "isReflexMatch"
 }

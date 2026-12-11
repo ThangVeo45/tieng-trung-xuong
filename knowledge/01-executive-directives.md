@@ -195,3 +195,14 @@
   2. Bổ sung **424 mục hoàn toàn mới** gồm: **273 từ vựng** (loại hình xưởng, chức vụ, lương thưởng, phòng ban, máy móc, ngành điện tử/giày da/may mặc), **66 mẫu câu** và **85 lượt hội thoại thực chiến** (giao việc, xin nghỉ phép, tăng lương, bàn giao ca, kiểm tra & báo lỗi máy móc, kiểm tra chất lượng KCS).
   3. Nâng tổng quy mô thư viện từ 320 mục lên **744 mục** (`version 6.0`).
   4. Đồng bộ `web/data/sentences.json`, `web/data/factory_data.js`, nâng cache PWA lên `tieng-trung-xuong-v3`, cập nhật `graphify` và đẩy lên GitHub.
+
+---
+
+## 12. THIẾT KẾ LẠI GIAO DIỆN V4 (QUIET INDUSTRIAL PRECISION — TỐI GIẢN, OFFLINE-FIRST)
+- **Thời điểm:** 2026-12-11T10:16:00+07:00
+- **Chỉ thị của Bạn:** Lột xác toàn bộ giao diện `web/` cho đẹp hơn, tối giản, gọn gàng, bỏ cảm giác khung lồng khung, giữ 100% tính năng, dữ liệu (744 mục), `localStorage`, 100% tiếng Việt, chuẩn Desktop (1280px) & Mobile (390px) PWA offline; chưa push GitHub khi chưa duyệt ảnh.
+- **Hành động chấp hành dứt điểm 100%:**
+  1. **Kiến trúc tĩnh 100% Offline:** Bỏ hoàn toàn `cdn.tailwindcss.com` và `unpkg.com/lucide`, tách gọn thành `web/index.html`, `web/styles.css`, `web/app.js` (SVG inline tối giản, Google Fonts nạp bất đồng bộ không chặn render) và nâng `web/sw.js` lên `tieng-trung-xuong-v4`.
+  2. **Thẩm mỹ & Trục thị giác 1 giây:** Nền Dark Mode chiều sâu (`#090d16` / `#111827`), xóa bỏ khung lồng khung, lưới Desktop 2 cột (`max-width: 1160px`), hiển thị Chữ Hán ➔ Pinyin (`Plus Jakarta Sans`) ➔ Nghĩa Việt thoáng rõ, từ khóa mở giải nghĩa inline.
+  3. **Bảo toàn 100% tương tác & sửa lỗi cũ:** Giữ nguyên `HT_FACTORY_PROGRESS_STATUS` và `HT_REFLEX_EXP`, 100% tiếng Việt (`Cài về máy`, `Điểm`, `Chuỗi đúng`, `Mặc định`), sửa lỗi lọc `filter_review` / `filter_mastered` khi chuyển sang Phản xạ / Rảnh tay, Zen Card Phản xạ gọn, Floating Dock Rảnh tay không đè Bottom Nav 5 nút (`>= 44x44px`), Bottom Sheet 2 nhóm, input `>= 16px`.
+  4. **Kiểm định thực tế Chrome (1280px & 390px):** 0 lỗi Console/JS, 0 tràn ngang, đã xuất bộ ảnh đối chiếu trình Giám đốc duyệt trước khi push GitHub.

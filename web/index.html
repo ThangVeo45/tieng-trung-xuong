@@ -2,2049 +2,291 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Tiếng Trung Công Xưởng | Luyện Phản Xạ & Tự Học Thông Minh</title>
-  
-  <!-- PWA Manifest & App Icons -->
+
   <link rel="manifest" href="manifest.json">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  
-  <!-- Mobile & iOS Web App Meta Tags -->
-  <meta name="theme-color" content="#0b1120">
+
+  <meta name="theme-color" content="#090d16">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Tiếng Trung Xưởng">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="format-detection" content="telephone=no">
 
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&display=swap');
-    
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #0b1120;
-      color: #f1f5f9;
-      -webkit-tap-highlight-color: transparent;
-      overscroll-behavior-y: none;
-    }
-    .font-hanzi {
-      font-family: 'Noto Sans SC', sans-serif;
-      word-break: break-word;
-      overflow-wrap: break-word;
-    }
-    
-    /* Ngăn Safari iOS tự động phóng to màn hình khi gõ vào ô input */
-    input[type="text"], input[type="search"] {
-      font-size: 16px !important;
-    }
-
-    /* Vuốt ngang mượt mà cho thanh danh mục trên điện thoại */
-    .horizontal-touch-scroll {
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
-      touch-action: pan-x;
-      scrollbar-width: none;
-    }
-    .horizontal-touch-scroll::-webkit-scrollbar {
-      display: none;
-    }
-
-    /* Đảm bảo vùng an toàn (Safe area) cho iPhone tai thỏ / Dynamic Island */
-    .safe-bottom {
-      padding-bottom: max(env(safe-area-inset-bottom, 12px), 12px);
-    }
-
-    .custom-scrollbar::-webkit-scrollbar {
-      width: 5px;
-      height: 5px;
-    }
-    .custom-scrollbar::-webkit-scrollbar-track {
-      background: #0f172a;
-    }
-    .custom-scrollbar::-webkit-scrollbar-thumb {
-      background: #334155;
-      border-radius: 4px;
-    }
-    .glass-panel {
-      background: rgba(15, 23, 42, 0.85);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .active-card {
-      border-color: #38bdf8 !important;
-      box-shadow: 0 0 20px rgba(56, 189, 248, 0.18);
-    }
-    /* Active Recall Blurs */
-    .blur-recall {
-      filter: blur(5.5px);
-      opacity: 0.35;
-      user-select: none;
-      cursor: pointer;
-      transition: filter 0.2s ease, opacity 0.2s ease;
-    }
-    .blur-recall:hover {
-      opacity: 0.7;
-    }
-    .blur-recall.revealed {
-      filter: none !important;
-      opacity: 1 !important;
-      user-select: auto !important;
-    }
-    /* Keyword Tooltip */
-    .keyword-node {
-      position: relative;
-      cursor: pointer;
-      border-bottom: 2px dashed #f59e0b;
-      padding-bottom: 1px;
-      color: #fef08a;
-      transition: all 0.15s ease;
-    }
-    .keyword-node:hover {
-      color: #fde047;
-      background-color: rgba(245, 158, 11, 0.15);
-      border-radius: 3px;
-    }
-    .kw-tooltip {
-      position: absolute;
-      bottom: calc(100% + 8px);
-      left: 50%;
-      transform: translateX(-50%);
-      background-color: #0f172a;
-      border: 1px solid #f59e0b;
-      border-radius: 8px;
-      padding: 6px 10px;
-      font-size: 11px;
-      line-height: 1.35;
-      white-space: nowrap;
-      pointer-events: none;
-      z-index: 40;
-      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.7);
-      opacity: 0;
-      visibility: hidden;
-      transition: opacity 0.15s ease, visibility 0.15s ease;
-    }
-    .kw-tooltip::after {
-      content: '';
-      position: absolute;
-      top: 100%;
-      left: 50%;
-      margin-left: -5px;
-      border-width: 5px;
-      border-style: solid;
-      border-color: #f59e0b transparent transparent transparent;
-    }
-    .keyword-node:hover .kw-tooltip,
-    .keyword-node.touch-active .kw-tooltip {
-      opacity: 1;
-      visibility: visible;
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@500;700&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body class="min-h-screen flex flex-col bg-slate-950 text-slate-100">
-
-  <!-- TOP HEADER -->
-  <header class="sticky top-0 z-40 glass-panel border-b border-slate-800 px-3.5 lg:px-8 py-2.5 sm:py-3">
-    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2.5 sm:gap-3">
-      
-      <!-- Brand & Project Info -->
-      <div class="flex items-center gap-2 sm:gap-2.5">
-        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-gradient-to-tr from-amber-500 to-orange-600 flex items-center justify-center shadow-lg shadow-orange-500/20 text-white font-black text-base sm:text-lg flex-shrink-0">
-          工
-        </div>
-        <div>
-          <div class="flex items-center gap-1.5 flex-wrap">
-            <h1 class="text-sm sm:text-base lg:text-lg font-bold tracking-tight text-white flex items-center gap-1.5">
-              Tiếng Trung Công Xưởng
-            </h1>
-            <span class="text-[9px] sm:text-[10px] bg-amber-500/20 text-amber-300 px-1.5 sm:px-2 py-0.5 rounded-full border border-amber-500/30 font-semibold">Quyển 5</span>
-          </div>
-          <p class="text-[10px] sm:text-[11px] text-slate-400 hidden sm:block">Chủ biên: Lý Văn Bắc · NXB Dân Trí</p>
-        </div>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">工</span>
+        <h1 class="brand-title">Tiếng Trung Công Xưởng</h1>
       </div>
 
-      <!-- Toolbar: Speed, Active Recall Toggles, Hands-free, PWA Install -->
-      <div class="flex items-center gap-1.5 sm:gap-2">
-        
-        <!-- Nút Cài đặt PWA ra màn hình chính điện thoại -->
-        <button 
-          id="pwaInstallBtn" 
-          onclick="installPWA()" 
-          class="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/40 text-xs font-semibold transition shadow-sm active:scale-95" 
-          title="Cài ứng dụng ra màn hình chính điện thoại (PWA)"
+      <div class="search-wrap">
+        <span class="search-icon" data-icon="search" aria-hidden="true"></span>
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Tìm chữ Hán, Pinyin, nghĩa Việt..."
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="Tìm kiếm câu tiếng Trung"
         >
-          <i data-lucide="download" class="w-3.5 h-3.5 text-sky-400"></i>
-          <span>Cài App</span>
-        </button>
-
-        <!-- Speed Toggle (PC/Tablet) -->
-        <button id="speedToggleBtn" onclick="toggleSpeed()" class="hidden md:flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-300 border border-slate-700 transition">
-          <i data-lucide="gauge" class="w-3.5 h-3.5 text-sky-400"></i>
-          <span><strong id="speedLabel" class="text-sky-400">1.0x</strong></span>
-        </button>
-
-        <!-- ACTIVE RECALL TOGGLE: ẨN PINYIN (Desktop) -->
-        <button 
-          id="toggleHidePinyinBtn" 
-          onclick="toggleActiveRecall('pinyin')" 
-          class="hidden md:flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-medium transition"
-          title="Bật/Tắt chế độ ẩn Pinyin để luyện trí nhớ"
-        >
-          <i data-lucide="eye-off" id="iconHidePinyin" class="w-3.5 h-3.5 text-slate-400"></i>
-          <span class="text-[11px] sm:text-xs">Ẩn Pinyin</span>
-        </button>
-
-        <!-- ACTIVE RECALL TOGGLE: ẨN NGHĨA VIỆT (Desktop) -->
-        <button 
-          id="toggleHideMeaningBtn" 
-          onclick="toggleActiveRecall('meaning')" 
-          class="hidden md:flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-slate-300 border border-slate-700 text-xs font-medium transition"
-          title="Bật/Tắt chế độ ẩn nghĩa tiếng Việt"
-        >
-          <i data-lucide="eye-off" id="iconHideMeaning" class="w-3.5 h-3.5 text-slate-400"></i>
-          <span class="text-[11px] sm:text-xs">Ẩn Nghĩa Việt</span>
-        </button>
-
-        <!-- Hands-free Podcast Mode Trigger (Desktop) -->
-        <button 
-          id="handsFreeHeaderBtn" 
-          onclick="toggleHandsFree()" 
-          class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/30 text-emerald-300 border border-emerald-500/40 text-xs font-semibold transition shadow-sm"
-        >
-          <i data-lucide="headphones" class="w-4 h-4 text-emerald-400"></i>
-          <span id="handsFreeHeaderText">Rảnh tay luyện tai</span>
-        </button>
+        <button type="button" id="clearSearchBtn" class="search-clear" hidden aria-label="Xóa tìm kiếm"></button>
       </div>
 
+      <div class="header-actions">
+        <button type="button" id="speedToggleBtn" class="tool-btn desktop-only" title="Đổi tốc độ phát âm mặc định">
+          <span data-icon="gauge" aria-hidden="true"></span>
+          <span id="speedLabel">1.0x</span>
+        </button>
+
+        <button type="button" id="toggleHidePinyinBtn" class="tool-btn desktop-only" aria-pressed="false" title="Ẩn hoặc hiện phiên âm Pinyin">
+          <span id="iconHidePinyin" data-icon="eye" aria-hidden="true"></span>
+          <span>Ẩn Pinyin</span>
+        </button>
+
+        <button type="button" id="toggleHideMeaningBtn" class="tool-btn desktop-only" aria-pressed="false" title="Ẩn hoặc hiện nghĩa tiếng Việt">
+          <span id="iconHideMeaning" data-icon="eye" aria-hidden="true"></span>
+          <span>Ẩn Nghĩa</span>
+        </button>
+
+        <button type="button" id="handsFreeHeaderBtn" class="tool-btn tool-btn--handsfree desktop-only" aria-pressed="false">
+          <span data-icon="headphones" aria-hidden="true"></span>
+          <span id="handsFreeHeaderText">Rảnh tay</span>
+        </button>
+
+        <button type="button" id="quizModeBtn" class="tool-btn tool-btn--reflex desktop-only" aria-pressed="false">
+          <span data-icon="zap" aria-hidden="true"></span>
+          <span>Phản xạ</span>
+        </button>
+
+        <button type="button" id="pwaInstallBtn" class="tool-btn tool-btn--install" title="Cài ứng dụng ra màn hình chính">
+          <span data-icon="download" aria-hidden="true"></span>
+          <span>Cài về máy</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="container subbar">
+      <div id="categoryTabs" class="category-tabs desktop-only" role="tablist" aria-label="Danh mục bài học"></div>
+
+      <div class="subbar-status">
+        <span class="count-label"><strong id="itemCount">0</strong> mục</span>
+        <button type="button" id="currentCategoryBadgeMobile" class="mobile-cat-trigger mobile-only" aria-label="Chọn danh mục bài học">
+          <span data-icon="layers" aria-hidden="true"></span>
+          <span id="currentCategoryBadgeText">Tất cả</span>
+          <span data-icon="chevron-down" aria-hidden="true"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- SUBHEADER / SEARCH & FILTER TOOLBAR -->
-  <section class="bg-slate-900/90 border-b border-slate-800 px-3.5 lg:px-8 py-2.5">
-    <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-stretch md:items-center justify-between gap-2.5">
-      
-      <!-- Search Input (Font size >= 16px trên mobile ngăn tự động zoom) -->
-      <div class="relative flex-1 max-w-md">
-        <i data-lucide="search" class="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"></i>
-        <input 
-          type="text" 
-          id="searchInput" 
-          oninput="handleSearch(this.value)"
-          placeholder="Tra cứu: Pinyin, chữ Hán, nghĩa Việt, viết tắt (SOP, SMT, IQC)..." 
-          class="w-full pl-9 pr-7 py-2 bg-slate-950/90 border border-slate-700/80 rounded-xl text-base sm:text-sm text-slate-100 placeholder-slate-500 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500 transition"
-        />
-        <button id="clearSearchBtn" onclick="clearSearch()" class="hidden absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-white text-xs p-1">✕</button>
-      </div>
-
-      <!-- Counters & Category Mobile Badge & Quiz Button (Desktop) -->
-      <div class="flex items-center justify-between md:justify-end gap-2.5 text-xs text-slate-400">
-        
-        <div class="flex items-center gap-2">
-          <div class="flex items-center gap-1.5">
-            <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
-            <span>Hiển thị: <strong id="itemCount" class="text-white font-bold">0</strong> mục</span>
+  <main id="mainContainer" class="container main-wrap">
+    <section id="quizContainer" class="reflex-section" hidden aria-label="Luyện phản xạ Việt - Trung">
+      <div class="zen-card">
+        <div class="zen-top">
+          <div class="zen-meta-group">
+            <span id="reflexLessonBadge" class="zen-badge">Tất cả bài học</span>
+            <span id="reflexRemaining" class="zen-progress">Câu 1 / 1</span>
           </div>
-
-          <!-- Badge Danh mục đang chọn (Riêng cho Mobile, bấm vào mở Bottom Sheet danh mục) -->
-          <button 
-            id="currentCategoryBadgeMobile" 
-            onclick="toggleCategoryBottomSheet()" 
-            class="md:hidden flex items-center gap-1 px-2.5 py-1 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 text-[11px] font-semibold active:scale-95 transition truncate max-w-[170px]"
-            title="Bấm để đổi phân hệ danh mục"
-          >
-            <i data-lucide="layers" class="w-3 h-3 text-sky-400 flex-shrink-0"></i>
-            <span id="currentCategoryBadgeText" class="truncate">Tất cả</span>
-            <i data-lucide="chevron-down" class="w-3 h-3 text-sky-400 flex-shrink-0"></i>
-          </button>
-        </div>
-
-        <div class="hidden md:block h-4 w-px bg-slate-800"></div>
-
-        <!-- Nút Luyện phản xạ (Chỉ hiển thị trên Máy tính >= 768px, mobile đã có ở thanh đáy) -->
-        <button onclick="toggleReflexMode()" id="quizModeBtn" class="hidden md:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-500/10 hover:bg-amber-500/20 text-amber-400 hover:text-amber-300 border border-amber-500/30 font-semibold transition shadow-sm shadow-amber-500/10 active:scale-95">
-          <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
-          <span>Luyện phản xạ Việt - Trung</span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Category & Review Tabs (Ẩn trên điện thoại, hiển thị cuộn ngang trên máy tính >= 768px) -->
-    <div class="max-w-7xl mx-auto mt-2.5 hidden md:flex items-center gap-2 horizontal-touch-scroll pb-1.5 text-xs select-none" id="categoryTabs">
-      <!-- Injected by JS: All, Review, Mastered, Commands, SMT, Maintenance, etc. -->
-    </div>
-  </section>
-
-  <!-- MAIN CONTENT CONTAINER -->
-  <main id="mainContainer" class="flex-1 max-w-7xl w-full mx-auto p-3.5 lg:p-8 transition-all pb-24">
-    
-    <!-- PHẢN XẠ VIỆT - TRUNG CONTAINER (LUYỆN PHẢN XẠ PHẢN ỨNG NHÀ XƯỞNG) -->
-    <div id="quizContainer" class="hidden mb-8 transition-all duration-300">
-      <div class="glass-panel rounded-3xl p-5 sm:p-7 border border-amber-500/40 bg-slate-900/95 max-w-3xl mx-auto shadow-2xl relative overflow-hidden backdrop-blur-xl">
-        
-        <!-- Thanh thông tin trên cùng (Top status bar) -->
-        <div class="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-800 text-xs">
-          <div class="flex items-center gap-2.5">
-            <span class="w-8 h-8 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-base shadow-sm shadow-amber-500/10">⚡</span>
-            <div>
-              <div class="flex items-center gap-2">
-                <span class="text-xs font-bold text-white uppercase tracking-wider">Luyện Phản Xạ Việt - Trung</span>
-                <span id="reflexLessonBadge" class="px-2 py-0.5 rounded-full text-[10px] font-semibold bg-slate-800 text-sky-400 border border-slate-700">Tất cả bài học</span>
-              </div>
-              <span id="reflexRemaining" class="text-[11px] text-slate-400">Còn lại: 0/0 câu</span>
-            </div>
-          </div>
-          
-          <div class="flex items-center gap-2.5">
-            <!-- Điểm tích lũy -->
-            <div class="flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-800/90 border border-slate-700 text-amber-400 font-bold text-xs shadow-sm">
-              <i data-lucide="award" class="w-3.5 h-3.5 text-amber-400"></i>
-              <span id="reflexExpDisplay">0 Điểm</span>
-            </div>
-            
-            <!-- Chuỗi đúng liên tiếp -->
-            <div id="reflexComboBadge" class="hidden items-center gap-1 px-3 py-1 rounded-full bg-gradient-to-r from-amber-500 to-rose-500 text-slate-950 font-black text-xs shadow-lg shadow-amber-500/30">
-              <span class="animate-pulse">🔥</span>
+          <div class="zen-stats-group">
+            <span id="reflexExpDisplay" class="zen-stat">0 Điểm</span>
+            <span id="reflexComboBadge" class="zen-combo" hidden>
+              <span aria-hidden="true">🔥</span>
               <span id="reflexComboText">Chuỗi đúng x2</span>
-            </div>
-            
-            <button onclick="toggleReflexMode()" class="text-slate-400 hover:text-white min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl hover:bg-slate-800 transition active:scale-95" title="Đóng luyện tập">
-              <i data-lucide="x" class="w-5 h-5"></i>
-            </button>
-          </div>
-        </div>
-
-        <!-- Khu vực đề bài (Chính giữa) -->
-        <div class="py-5 sm:py-7 text-center">
-          <!-- Tag tình huống nhỏ phía trên -->
-          <div id="reflexSituationContainer" class="mb-2">
-            <span id="reflexSituationTag" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-medium bg-sky-500/10 text-sky-300 border border-sky-500/20 max-w-lg mx-auto truncate">
-              <i data-lucide="info" class="w-3.5 h-3.5 text-sky-400 flex-shrink-0"></i>
-              <span id="reflexSituationText">Tình huống thực tế xưởng</span>
             </span>
-          </div>
-
-          <!-- Đề bài câu Tiếng Việt -->
-          <h2 id="reflexVietnameseText" class="text-xl sm:text-2xl md:text-3xl font-extrabold text-white tracking-tight leading-snug px-2 my-2 sm:my-3">
-            Đang tải dữ liệu câu hỏi...
-          </h2>
-
-          <!-- Hộp gợi ý (ẩn ban đầu, hiện khi bấm nút Gợi ý) -->
-          <div id="reflexHintBox" class="hidden mt-3 sm:mt-4 p-3.5 rounded-2xl bg-slate-950/70 border border-amber-500/30 max-w-xl mx-auto text-left shadow-lg">
-            <div class="text-[11px] font-bold text-amber-400 uppercase tracking-wider mb-1 flex items-center gap-1.5">
-              <i data-lucide="lightbulb" class="w-3.5 h-3.5 text-amber-400"></i>
-              <span id="reflexHintTitle">Gợi ý từ khóa chuyên ngành / Khởi đầu:</span>
-            </div>
-            <div id="reflexHintContent" class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-              ...
-            </div>
+            <button type="button" id="reflexSettingsToggle" class="icon-btn" aria-label="Cài đặt giọng đọc và tốc độ" aria-expanded="false"></button>
+            <button type="button" id="reflexCloseBtn" class="icon-btn" aria-label="Đóng luyện phản xạ"></button>
           </div>
         </div>
 
-        <!-- Ô nhập liệu (Input) & Nút kiểm tra (Font >= 16px chống iOS auto-zoom) -->
-        <div class="max-w-xl mx-auto">
-          <div class="relative">
-            <input 
-              type="text" 
-              id="reflexInput" 
-              class="w-full bg-slate-950/90 border-2 border-slate-700 focus:border-amber-400 focus:ring-4 focus:ring-amber-400/20 rounded-2xl py-3.5 pl-4 pr-14 text-base text-white placeholder-slate-500 transition shadow-inner font-medium outline-none"
-              placeholder="Dịch sang tiếng Trung hoặc Pinyin..."
-              autocomplete="off"
-              spellcheck="false"
-            >
-            <button 
-              id="reflexSubmitBtn"
-              onclick="checkReflexAnswer()" 
-              class="absolute right-1.5 top-1/2 -translate-y-1/2 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold transition shadow hover:scale-105 active:scale-95"
-              title="Kiểm tra (Nhấn Enter)"
-            >
-              <i data-lucide="send" class="w-4 h-4"></i>
-            </button>
-          </div>
-
-          <!-- Khu vực hiển thị kết quả chấm điểm (Feedback) -->
-          <div id="reflexFeedbackBox" class="hidden mt-4 transition-all"></div>
-        </div>
-
-        <!-- Thanh điều khiển âm thanh (TTS Web Speech API tiếng Trung) -->
-        <div class="mt-5 sm:mt-6 pt-4 border-t border-slate-800/80 max-w-xl mx-auto flex flex-wrap items-center justify-between gap-3 text-xs text-slate-400">
-          <div class="flex items-center gap-2">
-            <i data-lucide="mic" class="w-3.5 h-3.5 text-sky-400"></i>
-            <label for="reflexVoiceSelect" class="text-[11px]">Giọng:</label>
-            <select id="reflexVoiceSelect" class="bg-slate-800 border border-slate-700 text-slate-200 text-xs rounded-lg px-2 py-1.5 focus:outline-none focus:border-sky-400 max-w-[130px] sm:max-w-[150px] truncate">
+        <div id="reflexAudioSettings" class="zen-settings" hidden>
+          <div class="zen-setting-field">
+            <label for="reflexVoiceSelect">Giọng đọc</label>
+            <select id="reflexVoiceSelect">
               <option value="">Giọng Trung chuẩn (Mặc định)</option>
             </select>
           </div>
-
-          <div class="flex items-center gap-2">
-            <i data-lucide="gauge" class="w-3.5 h-3.5 text-sky-400"></i>
-            <label for="reflexRateRange" class="text-[11px]">Tốc độ:</label>
-            <input type="range" id="reflexRateRange" min="0.5" max="1.5" step="0.1" value="1.0" oninput="updateReflexRate(this.value)" class="w-16 sm:w-20 accent-sky-400 cursor-pointer">
-            <span id="reflexRateLabel" class="font-mono text-sky-400 text-[11px]">1.0x</span>
-          </div>
-
-          <button onclick="playReflexAudio()" id="reflexSpeakBtn" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 font-semibold transition border border-slate-700 text-xs shadow-sm min-h-[40px] active:scale-95" title="Nghe phát âm chuẩn">
-            <i data-lucide="volume-2" class="w-4 h-4"></i>
-            <span>Nghe phát âm</span>
-          </button>
-        </div>
-
-        <!-- Hàng nút hành động (Vùng bấm tối thiểu 44px dễ chạm ngón tay cái) -->
-        <div class="mt-5 sm:mt-6 flex flex-wrap items-center justify-between gap-2.5 pt-4 border-t border-slate-800">
-          <button onclick="prevReflexQuestion()" id="reflexPrevBtn" class="min-h-[44px] px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white font-medium text-xs sm:text-sm flex items-center gap-1.5 transition border border-slate-700 disabled:opacity-40 disabled:cursor-not-allowed active:scale-95">
-            <i data-lucide="arrow-left" class="w-4 h-4"></i>
-            <span>← Lùi lại</span>
-          </button>
-
-          <div class="flex items-center gap-2">
-            <button onclick="handleReflexHint()" id="reflexHintBtn" class="min-h-[44px] px-3.5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-amber-400 hover:text-amber-300 font-semibold text-xs sm:text-sm flex items-center gap-1.5 transition border border-slate-700 active:scale-95">
-              <i data-lucide="lightbulb" class="w-4 h-4"></i>
-              <span id="reflexHintBtnText">Gợi ý / Hướng dẫn</span>
-            </button>
-
-            <button onclick="checkReflexAnswer()" id="reflexActionMainBtn" class="min-h-[44px] px-5 py-2.5 rounded-xl bg-gradient-to-r from-amber-500 to-amber-400 hover:from-amber-400 hover:to-amber-300 text-slate-950 font-bold text-xs sm:text-sm flex items-center gap-1.5 transition shadow-lg shadow-amber-500/20 active:scale-95">
-              <span id="reflexActionMainText">Kiểm tra (Enter)</span>
-              <i data-lucide="check-circle" class="w-4 h-4"></i>
-            </button>
+          <div class="zen-setting-field zen-setting-rate">
+            <label for="reflexRateRange">Tốc độ</label>
+            <input type="range" id="reflexRateRange" min="0.5" max="1.5" step="0.1" value="1.0">
+            <span id="reflexRateLabel">1.0x</span>
           </div>
         </div>
 
-        <!-- Nút dưới cùng: Quay lại danh sách bài học -->
-        <div class="mt-4 pt-3 border-t border-slate-800/40 text-center">
-          <button onclick="toggleReflexMode()" class="text-xs text-slate-500 hover:text-slate-300 flex items-center gap-1 mx-auto transition py-2 px-3 rounded-lg min-h-[40px] active:scale-95">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-            <span>Quay lại danh sách bài học</span>
+        <div class="zen-body">
+          <p id="reflexSituationContainer" class="zen-situation"><span id="reflexSituationText"></span></p>
+          <h2 id="reflexVietnameseText" class="zen-prompt">Đang tải dữ liệu câu hỏi...</h2>
+          <div class="zen-prompt-tools">
+            <button type="button" id="reflexSpeakBtn" class="pill-btn"></button>
+            <button type="button" id="reflexHintBtn" class="pill-btn pill-btn--amber"></button>
+          </div>
+          <div id="reflexHintBox" class="zen-hint" hidden>
+            <div id="reflexHintTitle" class="zen-hint-title"></div>
+            <div id="reflexHintContent" class="zen-hint-body"></div>
+          </div>
+        </div>
+
+        <div class="zen-input-area">
+          <div class="zen-input-wrap">
+            <input
+              type="text"
+              id="reflexInput"
+              class="zen-input"
+              placeholder="Nhập chữ Hán hoặc Pinyin..."
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Nhập câu trả lời tiếng Trung hoặc Pinyin"
+            >
+            <button type="button" id="reflexSubmitBtn" class="zen-send-btn" aria-label="Kiểm tra đáp án"></button>
+          </div>
+          <div id="reflexFeedbackBox" class="zen-feedback" hidden></div>
+        </div>
+
+        <div class="zen-nav">
+          <button type="button" id="reflexPrevBtn" class="btn-secondary"></button>
+          <button type="button" id="reflexActionMainBtn" class="btn-primary">
+            <span id="reflexActionMainText">Kiểm tra (Enter)</span>
           </button>
         </div>
-            <i data-lucide="chevron-left" class="w-3.5 h-3.5"></i>
-            <span>Quay lại danh sách bài học</span>
-          </button>
+
+        <div class="zen-footer">
+          <button type="button" id="reflexBackLink" class="link-btn"></button>
         </div>
-
       </div>
-    </div>
+    </section>
 
-    <!-- FLASHCARD GRID (1 column on mobile, 2 on tablet, 3 on desktop) -->
-    <div id="cardsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
-      <!-- Flashcards dynamically rendered here -->
-    </div>
+    <section id="cardsGrid" class="cards-grid" aria-label="Danh sách thẻ học"></section>
 
-    <!-- EMPTY STATE -->
-    <div id="emptyState" class="hidden text-center py-16">
-      <div class="w-14 h-14 rounded-2xl bg-slate-800/80 text-slate-500 flex items-center justify-center mx-auto mb-3">
-        <i data-lucide="search-x" class="w-7 h-7"></i>
-      </div>
-      <h3 class="text-sm font-bold text-white">Không tìm thấy nội dung phù hợp</h3>
-      <p class="text-xs text-slate-400 max-w-sm mx-auto mt-1">Thử đổi từ khóa hoặc chọn phân hệ khác.</p>
-    </div>
+    <section id="emptyState" class="empty-state" hidden>
+      <div class="empty-icon" data-icon="search" aria-hidden="true"></div>
+      <h3>Không tìm thấy nội dung phù hợp</h3>
+      <p>Thử đổi từ khóa tìm kiếm hoặc chọn phân xưởng khác.</p>
+    </section>
   </main>
 
-  <!-- STICKY BOTTOM AUDIO BAR (HANDS-FREE PODCAST CONTROL - FIXED AT BOTTOM) -->
-  <div id="stickyAudioBar" class="fixed bottom-[64px] md:bottom-0 left-0 right-0 z-50 glass-panel border-t border-slate-700/80 bg-slate-900/95 backdrop-blur-xl shadow-2xl p-3 md:px-6 hidden animate-fade-in">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
-      
-      <!-- Current Item Info -->
-      <div class="flex items-center gap-3 w-full sm:w-auto overflow-hidden">
-        <div class="w-9 h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 animate-pulse">
-          <i data-lucide="headphones" class="w-4 h-4"></i>
-        </div>
-        <div class="min-w-0 flex-1">
-          <div class="flex items-center gap-2">
-            <span class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
-              Rảnh tay đang phát
-            </span>
-            <span id="stickyProgressText" class="text-[11px] text-slate-400 font-mono">1/20</span>
-          </div>
-          <div id="stickyTitleText" class="text-xs sm:text-sm font-bold text-white truncate font-hanzi">
-            Đang tải câu...
-          </div>
-        </div>
-      </div>
+  <aside id="stickyAudioBar" class="audio-dock" hidden aria-label="Trình phát rảnh tay">
+    <div class="dock-row-info">
+      <span class="dock-dot" aria-hidden="true"></span>
+      <span id="stickyProgressText" class="dock-progress">1/1</span>
+      <span id="stickyTitleText" class="dock-title"></span>
+      <button type="button" id="stickyCloseBtn" class="dock-close" aria-label="Đóng trình phát rảnh tay"></button>
+    </div>
 
-      <!-- Playback Controls (Min height 44px) -->
-      <div class="flex items-center gap-2 justify-center w-full sm:w-auto">
-        <!-- Prev Button -->
-        <button onclick="handsFreePrev()" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition active:scale-95" title="Câu trước">
-          <i data-lucide="skip-back" class="w-4 h-4"></i>
-        </button>
-
-        <!-- Main Play/Pause Button -->
-        <button id="stickyPlayPauseBtn" onclick="handsFreeTogglePlay()" class="h-[44px] px-5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs flex items-center gap-1.5 shadow-md shadow-emerald-500/20 transition active:scale-95">
-          <i data-lucide="pause" id="stickyPlayPauseIcon" class="w-4 h-4"></i>
+    <div class="dock-row-controls">
+      <div class="dock-transport">
+        <button type="button" id="stickyPrevBtn" class="dock-icon-btn" aria-label="Câu trước"></button>
+        <button type="button" id="stickyPlayPauseBtn" class="dock-play-btn">
+          <span id="stickyPlayPauseIcon" data-icon="pause" aria-hidden="true"></span>
           <span id="stickyPlayPauseLabel">Tạm dừng</span>
         </button>
-
-        <!-- Next Button -->
-        <button onclick="handsFreeNext()" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs transition active:scale-95" title="Câu tiếp theo">
-          <i data-lucide="skip-forward" class="w-4 h-4"></i>
-        </button>
+        <button type="button" id="stickyNextBtn" class="dock-icon-btn" aria-label="Câu tiếp theo"></button>
       </div>
 
-      <!-- Repeat Count & Mode Selector -->
-      <div class="flex items-center gap-2 w-full sm:w-auto justify-between sm:justify-end text-xs">
-        <!-- Repeat Count Pill -->
-        <div class="flex items-center rounded-lg bg-slate-800 border border-slate-700 p-0.5">
-          <span class="text-[10px] text-slate-400 px-1.5 font-medium">Lặp:</span>
-          <button onclick="setHandsFreeRepeat(1)" id="repeatBtn1" class="px-2 py-1 rounded text-[11px] font-bold bg-sky-500 text-slate-950 transition">1x</button>
-          <button onclick="setHandsFreeRepeat(2)" id="repeatBtn2" class="px-2 py-1 rounded text-[11px] font-medium text-slate-300 hover:text-white transition">2x</button>
-          <button onclick="setHandsFreeRepeat(3)" id="repeatBtn3" class="px-2 py-1 rounded text-[11px] font-medium text-slate-300 hover:text-white transition">3x</button>
+      <div class="dock-options">
+        <div class="repeat-group" role="group" aria-label="Số lần lặp mỗi câu">
+          <span class="repeat-label">Lặp:</span>
+          <button type="button" id="repeatBtn1" class="repeat-btn is-active" data-repeat="1">1x</button>
+          <button type="button" id="repeatBtn2" class="repeat-btn" data-repeat="2">2x</button>
+          <button type="button" id="repeatBtn3" class="repeat-btn" data-repeat="3">3x</button>
         </div>
-
-        <!-- Mode Toggle: Audio Mode (Trung only vs Bilingual) -->
-        <button 
-          id="stickyModeBtn" 
-          onclick="toggleHandsFreeBilingual()" 
-          class="min-h-[40px] px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-[11px] text-slate-300 border border-slate-700 transition"
-          title="Chuyển chế độ: Chỉ tiếng Trung nghỉ 2s / Song ngữ Trung - Việt"
-        >
-          <span id="stickyModeLabel">Chỉ tiếng Trung (nghỉ 2s)</span>
-        </button>
-
-        <!-- Close Button -->
-        <button onclick="toggleHandsFree()" class="min-w-[40px] min-h-[40px] flex items-center justify-center rounded-lg bg-slate-800/80 hover:bg-rose-950/80 text-slate-400 hover:text-rose-300 transition" title="Đóng thanh rảnh tay">
-          <i data-lucide="x" class="w-4 h-4"></i>
+        <button type="button" id="stickyModeBtn" class="dock-mode-btn" title="Chuyển chế độ phát">
+          <span id="stickyModeLabel">Trung (2s)</span>
         </button>
       </div>
-
     </div>
-  </div>
+  </aside>
 
-  <!-- BOTTOM NAVIGATION BAR (Thao tác một tay ngón cái cho Mobile < 768px: 5 nút cân đối) -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-slate-900/95 backdrop-blur-xl border-t border-slate-800 md:hidden safe-bottom shadow-2xl">
-    <div class="grid grid-cols-5 items-center px-1 py-1 text-[11px] font-semibold text-slate-400">
-      
-      <!-- Nút 1: Danh mục (Mở Bottom Sheet) -->
-      <button onclick="toggleCategoryBottomSheet()" id="navCategoryBtn" class="relative flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-sky-300 active:scale-95 min-h-[50px]">
-        <div class="relative w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5" id="navCategoryIconBox">
-          <i data-lucide="layers" id="navCategoryIcon" class="w-4 h-4"></i>
-          <!-- Chấm nhỏ báo hiệu đang lọc danh mục khác Tất cả -->
-          <span id="navCategoryDot" class="hidden absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-400 ring-2 ring-slate-900 animate-pulse"></span>
-        </div>
-        <span id="navCategoryText" class="text-[10px] tracking-tight">Danh mục</span>
-      </button>
+  <nav class="bottom-nav mobile-only" aria-label="Điều hướng nhanh">
+    <button type="button" id="navCategoryBtn" class="bnav-btn">
+      <span class="bnav-icon-wrap">
+        <span data-icon="layers" aria-hidden="true"></span>
+        <span id="navCategoryDot" class="bnav-dot" hidden></span>
+      </span>
+      <span class="bnav-label">Danh mục</span>
+    </button>
 
-      <!-- Nút 2: Luyện phản xạ (Tâm điểm nổi bật) -->
-      <button onclick="toggleReflexMode()" id="navReflexBtn" class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-amber-400 hover:text-amber-300 active:scale-95 min-h-[50px]">
-        <div class="w-6 h-6 rounded-lg bg-amber-500/20 flex items-center justify-center mb-0.5 shadow-sm shadow-amber-500/20" id="navReflexIconBox">
-          <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
-        </div>
-        <span class="text-[10px] tracking-tight font-semibold">Phản xạ</span>
-      </button>
+    <button type="button" id="navReflexBtn" class="bnav-btn bnav-btn--reflex" aria-pressed="false">
+      <span class="bnav-icon-wrap">
+        <span data-icon="zap" aria-hidden="true"></span>
+      </span>
+      <span class="bnav-label">Phản xạ</span>
+    </button>
 
-      <!-- Nút 3: Rảnh tay luyện tai -->
-      <button onclick="toggleHandsFree()" id="navHandsFreeBtn" class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-emerald-300 active:scale-95 min-h-[50px]">
-        <div class="w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5" id="navHandsFreeIconBox">
-          <i data-lucide="headphones" id="navHandsFreeIcon" class="w-4 h-4"></i>
-        </div>
-        <span id="navHandsFreeText" class="text-[10px] tracking-tight">Rảnh tay</span>
-      </button>
+    <button type="button" id="navHandsFreeBtn" class="bnav-btn" aria-pressed="false">
+      <span class="bnav-icon-wrap">
+        <span data-icon="headphones" aria-hidden="true"></span>
+      </span>
+      <span id="navHandsFreeText" class="bnav-label">Rảnh tay</span>
+    </button>
 
-      <!-- Nút 4: Ẩn/Hiện Pinyin -->
-      <button onclick="toggleActiveRecall('pinyin')" id="navPinyinBtn" class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-sky-300 active:scale-95 min-h-[50px]">
-        <div class="w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5" id="navPinyinIconBox">
-          <i data-lucide="eye-off" id="navPinyinIcon" class="w-4 h-4"></i>
-        </div>
-        <span id="navPinyinText" class="text-[10px] tracking-tight">Pinyin</span>
-      </button>
+    <button type="button" id="navPinyinBtn" class="bnav-btn" aria-pressed="false" aria-label="Ẩn Pinyin">
+      <span class="bnav-icon-wrap">
+        <span id="navPinyinIcon" data-icon="eye" aria-hidden="true"></span>
+      </span>
+      <span id="navPinyinText" class="bnav-label">Pinyin</span>
+    </button>
 
-      <!-- Nút 5: Ẩn/Hiện Nghĩa -->
-      <button onclick="toggleActiveRecall('meaning')" id="navMeaningBtn" class="flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-sky-300 active:scale-95 min-h-[50px]">
-        <div class="w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5" id="navMeaningIconBox">
-          <i data-lucide="eye-off" id="navMeaningIcon" class="w-4 h-4"></i>
-        </div>
-        <span id="navMeaningText" class="text-[10px] tracking-tight">Nghĩa Việt</span>
-      </button>
-
-    </div>
+    <button type="button" id="navMeaningBtn" class="bnav-btn" aria-pressed="false" aria-label="Ẩn Nghĩa Việt">
+      <span class="bnav-icon-wrap">
+        <span id="navMeaningIcon" data-icon="eye" aria-hidden="true"></span>
+      </span>
+      <span id="navMeaningText" class="bnav-label">Nghĩa Việt</span>
+    </button>
   </nav>
 
-  <!-- BOTTOM SHEET: MENU DANH MỤC DI ĐỘNG (CUỘN DỌC TRƯỢT TỪ DƯỚI LÊN) -->
-  <div id="categorySheetOverlay" onclick="closeCategoryBottomSheet()" class="fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm transition-opacity duration-300 opacity-0 pointer-events-none md:hidden"></div>
-
-  <div id="categorySheetPanel" class="fixed bottom-0 left-0 right-0 z-50 max-h-[75vh] bg-slate-900/98 backdrop-blur-2xl border-t border-slate-700/80 rounded-t-3xl shadow-2xl flex flex-col transition-transform duration-300 translate-y-full safe-bottom md:hidden">
-    
-    <!-- Header của Bottom Sheet (Thanh kéo + Tiêu đề + Nút đóng) -->
-    <div class="px-5 pt-3 pb-3 border-b border-slate-800 flex-shrink-0">
-      <div class="w-12 h-1.5 rounded-full bg-slate-700/80 mx-auto mb-3"></div>
-      <div class="flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-xl bg-sky-500/20 text-sky-400 flex items-center justify-center font-bold">
-            <i data-lucide="layers" class="w-4 h-4"></i>
-          </div>
-          <div>
-            <h3 class="text-sm font-bold text-white">Chọn Danh Mục Bài Học</h3>
-            <p class="text-[11px] text-slate-400">12 phân xưởng & chuyên đề nhà máy</p>
-          </div>
+  <div id="categorySheetOverlay" class="sheet-overlay" hidden></div>
+  <aside id="categorySheetPanel" class="bottom-sheet" hidden aria-label="Chọn danh mục bài học">
+    <div class="sheet-header">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-title-row">
+        <div>
+          <h3>Chọn danh mục bài học</h3>
+          <p>Mục tiêu ôn tập & 12 phân xưởng chuyên ngành</p>
         </div>
-        <button onclick="closeCategoryBottomSheet()" class="w-9 h-9 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition active:scale-95" title="Đóng">
-          <i data-lucide="x" class="w-4 h-4"></i>
-        </button>
+        <button type="button" id="closeSheetBtn" class="icon-btn" aria-label="Đóng danh mục"></button>
       </div>
     </div>
+    <div id="categorySheetList" class="sheet-body"></div>
+  </aside>
 
-    <!-- Danh sách cuộn dọc các danh mục (Vertical Scroll) -->
-    <div class="overflow-y-auto px-4 py-3 space-y-4 custom-scrollbar flex-1" id="categorySheetList">
-      <!-- Injected by JS: Nhóm 1 (Ghim: Tất cả, Cần ôn, Đã thuộc) & Nhóm 2 (Chuyên ngành xưởng) -->
+  <div id="pwaModalOverlay" class="modal-overlay" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="pwaModalTitle">
+      <div class="modal-head">
+        <h3 id="pwaModalTitle">Cài ứng dụng về máy</h3>
+        <button type="button" id="closePwaModalBtn" class="icon-btn" aria-label="Đóng hướng dẫn"></button>
+      </div>
+      <div class="modal-body">
+        <p><strong>Trên iPhone / iPad (Safari):</strong></p>
+        <ol>
+          <li>Chạm nút <strong>Chia sẻ</strong> ở thanh dưới trình duyệt.</li>
+          <li>Chọn <strong>Thêm vào Màn hình chính</strong>.</li>
+          <li>Chạm <strong>Thêm</strong> để mở toàn màn hình, học ngoại tuyến trong xưởng.</li>
+        </ol>
+        <p><strong>Trên Android (Chrome / Cốc Cốc):</strong></p>
+        <ol>
+          <li>Chạm biểu tượng <strong>3 chấm</strong> góc trên bên phải.</li>
+          <li>Chọn <strong>Cài đặt ứng dụng</strong> hoặc <strong>Thêm vào màn hình chính</strong>.</li>
+        </ol>
+      </div>
+      <button type="button" id="confirmPwaModalBtn" class="btn-primary modal-ok">Đã hiểu</button>
     </div>
-
   </div>
 
-  <!-- FOOTER -->
-  <footer class="border-t border-slate-900 py-4 px-4 pb-24 md:pb-6 text-center text-xs text-slate-500">
-    Hệ thống học Tiếng Trung Công Xưởng Thông Minh · Tự động ghi nhớ phản xạ & Lưu tiến độ tự học
+  <footer class="site-footer container">
+    Giáo trình Tiếng Trung Công Xưởng (Quyển 5 · Lý Văn Bắc · NXB Dân Trí) · Tự động lưu tiến độ ngoại tuyến
   </footer>
 
-  <!-- DATA & APP LOGIC -->
   <script src="data/factory_data.js"></script>
-  <script>
-    // --- STATE MANAGEMENT ---
-    let currentCategory = "all";
-    let searchQuery = "";
-    let speechRate = 1.0;
-    
-    // Active Recall States
-    let hidePinyin = false;
-    let hideMeaning = false;
-
-    // LocalStorage Progress Tracker: { [itemId]: 'review' | 'mastered' }
-    let cardStatusMap = {};
-    const STORAGE_KEY = "HT_FACTORY_PROGRESS_STATUS";
-
-    // Hands-Free Audio State
-    let isHandsFreeActive = false;
-    let handsFreeIndex = 0;
-    let handsFreeTimer = null;
-    let handsFreeRepeatCount = 1; // 1x, 2x, 3x
-    let currentRepeatStep = 0;
-    let handsFreeBilingual = false; // false = Chỉ tiếng Trung + nghỉ 2s; true = Song ngữ Trung - Việt
-
-    // Quiz State
-    let isQuizActive = false;
-    let currentQuizItem = null;
-    let quizScore = 0;
-    let activeCardId = null;
-
-    // --- LOCAL STORAGE UTILS ---
-    function loadProgress() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          cardStatusMap = JSON.parse(raw);
-        }
-      } catch (e) {
-        cardStatusMap = {};
-      }
-    }
-
-    function saveProgress() {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(cardStatusMap));
-      } catch (e) {
-        console.error("Failed to save progress to localStorage", e);
-      }
-    }
-
-    function toggleCardStatus(itemId, statusType, event) {
-      if (event) event.stopPropagation();
-      
-      if (cardStatusMap[itemId] === statusType) {
-        // Untoggle if already set
-        delete cardStatusMap[itemId];
-      } else {
-        cardStatusMap[itemId] = statusType;
-      }
-
-      saveProgress();
-      renderCategoryTabs();
-      renderCards();
-    }
-
-    // --- MOBILE AUDIO UNLOCK & WEB SPEECH ENGINE ---
-    let isTTSAudioUnlocked = false;
-    function unlockMobileTTS() {
-      if (isTTSAudioUnlocked) return;
-      if ("speechSynthesis" in window) {
-        try {
-          const silentUtterance = new SpeechSynthesisUtterance(" ");
-          silentUtterance.volume = 0.01;
-          silentUtterance.rate = 10;
-          window.speechSynthesis.speak(silentUtterance);
-          window.speechSynthesis.resume();
-          isTTSAudioUnlocked = true;
-          console.log("[TTS] Đã mở khóa âm thanh di động qua cử chỉ người dùng.");
-        } catch (e) {}
-      }
-    }
-    // Lắng nghe cử chỉ chạm đầu tiên trên điện thoại để mở khóa âm thanh Web Speech
-    document.addEventListener("touchstart", unlockMobileTTS, { once: true, passive: true });
-    document.addEventListener("click", unlockMobileTTS, { once: true, passive: true });
-
-    function speakChinese(text, rateOverride, onEndCallback) {
-      if (!('speechSynthesis' in window)) {
-        alert("Trình duyệt không hỗ trợ Web Speech. Vui lòng mở bằng Chrome hoặc Safari.");
-        if (onEndCallback) onEndCallback();
-        return;
-      }
-
-      try {
-        if (window.speechSynthesis.paused) {
-          window.speechSynthesis.resume();
-        }
-        window.speechSynthesis.cancel(); // Hủy các âm thanh bị kẹt hàng đợi
-
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = 'zh-CN';
-        utterance.rate = rateOverride || speechRate;
-        utterance.pitch = 1.0;
-
-        // Ưu tiên chọn giọng Trung đã thiết lập hoặc quét giọng chuẩn
-        if (reflexVoice) {
-          utterance.voice = reflexVoice;
-        } else {
-          const voices = window.speechSynthesis.getVoices();
-          const zhVoice = voices.find(v => v.lang && (v.lang.startsWith('zh') || v.lang.includes('cmn')));
-          if (zhVoice) {
-            utterance.voice = zhVoice;
-          }
-        }
-
-        utterance.onend = () => { if (onEndCallback) onEndCallback(); };
-        utterance.onerror = (e) => { 
-          console.warn("TTS error:", e);
-          if (onEndCallback) onEndCallback(); 
-        };
-
-        window.speechSynthesis.speak(utterance);
-      } catch (e) {
-        console.warn("TTS speak exception:", e);
-        if (onEndCallback) onEndCallback();
-      }
-    }
-
-    function speakVietnamese(text, onEndCallback) {
-      if (!('speechSynthesis' in window)) {
-        if (onEndCallback) onEndCallback();
-        return;
-      }
-      try {
-        if (window.speechSynthesis.paused) {
-          window.speechSynthesis.resume();
-        }
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = 'vi-VN';
-        utterance.rate = 1.05;
-        utterance.onend = () => { if (onEndCallback) onEndCallback(); };
-        utterance.onerror = () => { if (onEndCallback) onEndCallback(); };
-        window.speechSynthesis.speak(utterance);
-      } catch (e) {
-        if (onEndCallback) onEndCallback();
-      }
-    }
-
-    // --- ACTIVE RECALL TOGGLES (ĐỒNG BỘ CẢ HEADER & BOTTOM NAV) ---
-    function toggleActiveRecall(type) {
-      if (type === 'pinyin') {
-        hidePinyin = !hidePinyin;
-        
-        // Header Button
-        const btn = document.getElementById("toggleHidePinyinBtn");
-        const icon = document.getElementById("iconHidePinyin");
-        if (btn && icon) {
-          if (hidePinyin) {
-            btn.classList.add("bg-sky-500", "text-slate-950", "font-bold");
-            btn.classList.remove("bg-slate-800/90", "text-slate-300");
-            icon.classList.remove("text-slate-400");
-            icon.classList.add("text-slate-950");
-          } else {
-            btn.classList.remove("bg-sky-500", "text-slate-950", "font-bold");
-            btn.classList.add("bg-slate-800/90", "text-slate-300");
-            icon.classList.add("text-slate-400");
-            icon.classList.remove("text-slate-950");
-          }
-        }
-
-        // Mobile Bottom Nav Button
-        const navBtn = document.getElementById("navPinyinBtn");
-        const navBox = document.getElementById("navPinyinIconBox");
-        const navText = document.getElementById("navPinyinText");
-        if (navBtn && navBox && navText) {
-          if (hidePinyin) {
-            navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-sky-400 font-bold active:scale-95 min-h-[50px]";
-            navBox.className = "w-6 h-6 rounded-lg bg-sky-500/20 flex items-center justify-center mb-0.5 shadow-sm shadow-sky-500/20";
-            navText.innerText = "Hiện Pinyin";
-          } else {
-            navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-sky-300 active:scale-95 min-h-[50px]";
-            navBox.className = "w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5";
-            navText.innerText = "Ẩn Pinyin";
-          }
-        }
-
-      } else if (type === 'meaning') {
-        hideMeaning = !hideMeaning;
-        
-        // Header Button
-        const btn = document.getElementById("toggleHideMeaningBtn");
-        const icon = document.getElementById("iconHideMeaning");
-        if (btn && icon) {
-          if (hideMeaning) {
-            btn.classList.add("bg-amber-500", "text-slate-950", "font-bold");
-            btn.classList.remove("bg-slate-800/90", "text-slate-300");
-            icon.classList.remove("text-slate-400");
-            icon.classList.add("text-slate-950");
-          } else {
-            btn.classList.remove("bg-amber-500", "text-slate-950", "font-bold");
-            btn.classList.add("bg-slate-800/90", "text-slate-300");
-            icon.classList.add("text-slate-400");
-            icon.classList.remove("text-slate-950");
-          }
-        }
-
-        // Mobile Bottom Nav Button
-        const navBtn = document.getElementById("navMeaningBtn");
-        const navBox = document.getElementById("navMeaningIconBox");
-        const navText = document.getElementById("navMeaningText");
-        if (navBtn && navBox && navText) {
-          if (hideMeaning) {
-            navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-amber-400 font-bold active:scale-95 min-h-[50px]";
-            navBox.className = "w-6 h-6 rounded-lg bg-amber-500/20 flex items-center justify-center mb-0.5 shadow-sm shadow-amber-500/20";
-            navText.innerText = "Hiện Nghĩa";
-          } else {
-            navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-sky-300 active:scale-95 min-h-[50px]";
-            navBox.className = "w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5";
-            navText.innerText = "Ẩn Nghĩa";
-          }
-        }
-      }
-      renderCards();
-      lucide.createIcons();
-    }
-
-    function revealElement(el) {
-      el.classList.toggle("revealed");
-    }
-
-    // --- KEYWORDS PARSING & HIGHLIGHT ---
-    function renderHanziWithKeywords(item) {
-      if (!item.keywords || item.keywords.length === 0) {
-        return item.hanzi;
-      }
-
-      let text = item.hanzi;
-      // Sort keywords by length descending to match longer phrases first
-      const sortedKw = [...item.keywords].sort((a, b) => b.word.length - a.word.length);
-
-      sortedKw.forEach(kw => {
-        const regex = new RegExp(`(${kw.word})`, 'g');
-        const tooltipHtml = `
-          <span class="keyword-node" onclick="toggleKwTooltip(this, event)">
-            $1
-            <span class="kw-tooltip">
-              <strong class="text-amber-400">${kw.word}</strong> [${kw.pinyin}]<br>
-              <span class="text-slate-200">${kw.meaning}</span>
-            </span>
-          </span>
-        `;
-        text = text.replace(regex, tooltipHtml);
-      });
-
-      return text;
-    }
-
-    function toggleKwTooltip(el, e) {
-      e.stopPropagation();
-      document.querySelectorAll('.keyword-node.touch-active').forEach(node => {
-        if (node !== el) node.classList.remove('touch-active');
-      });
-      el.classList.toggle('touch-active');
-    }
-
-    document.addEventListener('click', () => {
-      document.querySelectorAll('.keyword-node.touch-active').forEach(node => {
-        node.classList.remove('touch-active');
-      });
-    });
-
-    // --- RENDER CATEGORY & PROGRESS TABS (DESKTOP HORIZONTAL & MOBILE BOTTOM SHEET) ---
-    function renderCategoryTabs() {
-      const container = document.getElementById("categoryTabs");
-      const items = FACTORY_DATA.items;
-
-      // Count progress
-      const reviewCount = items.filter(i => cardStatusMap[i.id] === 'review').length;
-      const masteredCount = items.filter(i => cardStatusMap[i.id] === 'mastered').length;
-
-      // Prepend review and mastered tabs
-      const specialTabs = [
-        { id: "all", name: `Tất cả (${items.length})` },
-        { id: "filter_review", name: `★ Cần ôn (${reviewCount})`, specialClass: "text-amber-300 border-amber-500/40" },
-        { id: "filter_mastered", name: `✓ Đã thuộc (${masteredCount})`, specialClass: "text-emerald-300 border-emerald-500/40" }
-      ];
-
-      const standardCategories = FACTORY_DATA.categories.filter(c => c.id !== 'all').map(c => {
-        const count = items.filter(i => i.category === c.id).length;
-        return { id: c.id, name: `${c.name} (${count})` };
-      });
-
-      const allTabs = [...specialTabs, ...standardCategories];
-
-      if (container) {
-        container.innerHTML = allTabs.map(tab => {
-          const isActive = tab.id === currentCategory;
-          const activeClass = isActive 
-            ? "bg-sky-500 text-slate-950 font-bold shadow-md shadow-sky-500/20" 
-            : "bg-slate-800/80 hover:bg-slate-700 text-slate-300 font-medium border border-slate-700/60";
-          return `
-            <button onclick="selectCategory('${tab.id}')" class="px-3.5 py-2 sm:px-3 sm:py-1.5 min-h-[40px] rounded-xl whitespace-nowrap transition flex items-center gap-1.5 flex-shrink-0 active:scale-95 text-xs font-semibold ${activeClass} ${tab.specialClass || ''}">
-              <span>${tab.name}</span>
-            </button>
-          `;
-        }).join('');
-      }
-
-      // Cập nhật Bottom Sheet dành cho điện thoại
-      renderCategoryBottomSheet();
-      updateCategoryBadgeAndDot();
-    }
-
-    // --- RENDER BOTTOM SHEET MENU DANH MỤC CHO MOBILE ---
-    function renderCategoryBottomSheet() {
-      const listContainer = document.getElementById("categorySheetList");
-      if (!listContainer) return;
-
-      const items = FACTORY_DATA.items;
-      const reviewCount = items.filter(i => cardStatusMap[i.id] === 'review').length;
-      const masteredCount = items.filter(i => cardStatusMap[i.id] === 'mastered').length;
-
-      // Nhóm 1: Ghim nổi bật
-      const pinnedGroup = [
-        { id: "all", name: "Tất cả bài học", count: items.length, icon: "layers", color: "text-sky-400 bg-sky-500/20 border-sky-500/30" },
-        { id: "filter_review", name: "★ Thẻ cần ôn lại", count: reviewCount, icon: "star", color: "text-amber-400 bg-amber-500/20 border-amber-500/30" },
-        { id: "filter_mastered", name: "✓ Thẻ đã thuộc lòng", count: masteredCount, icon: "check-circle", color: "text-emerald-400 bg-emerald-500/20 border-emerald-500/30" }
-      ];
-
-      // Nhóm 2: Chuyên ngành nhà xưởng
-      const industryGroup = FACTORY_DATA.categories.filter(c => c.id !== 'all').map(c => {
-        const count = items.filter(i => i.category === c.id).length;
-        return {
-          id: c.id,
-          name: c.name,
-          count: count,
-          icon: c.icon || "folder",
-          color: c.badgeColor || "text-slate-300 bg-slate-800 border-slate-700"
-        };
-      });
-
-      const renderItem = (tab) => {
-        const isActive = tab.id === currentCategory;
-        const activeContainerClass = isActive
-          ? "bg-sky-500/20 border-sky-400/60 text-white font-bold shadow-md shadow-sky-500/15"
-          : "bg-slate-800/60 hover:bg-slate-800/90 border-slate-800 text-slate-200";
-
-        return `
-          <button 
-            onclick="selectCategory('${tab.id}', true)" 
-            class="w-full min-h-[50px] p-3 rounded-2xl border transition flex items-center justify-between gap-3 active:scale-[0.98] ${activeContainerClass}"
-          >
-            <div class="flex items-center gap-3 min-w-0">
-              <div class="w-8 h-8 rounded-xl flex items-center justify-center flex-shrink-0 ${tab.color}">
-                <i data-lucide="${tab.icon}" class="w-4 h-4"></i>
-              </div>
-              <span class="text-xs sm:text-sm font-semibold truncate text-left">${tab.name}</span>
-            </div>
-
-            <div class="flex items-center gap-2 flex-shrink-0">
-              <span class="text-[11px] font-mono px-2 py-0.5 rounded-full ${isActive ? 'bg-sky-400 text-slate-950 font-bold' : 'bg-slate-900 text-slate-400 border border-slate-800'}">
-                ${tab.count}
-              </span>
-              ${isActive ? `<i data-lucide="check" class="w-4 h-4 text-sky-400"></i>` : ''}
-            </div>
-          </button>
-        `;
-      };
-
-      listContainer.innerHTML = `
-        <!-- Nhóm ghim trên cùng -->
-        <div>
-          <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 px-1 mb-2 flex items-center gap-1.5">
-            <i data-lucide="pin" class="w-3 h-3 text-amber-400"></i>
-            <span>Mục tiêu học tập ưu tiên</span>
-          </div>
-          <div class="space-y-2">
-            ${pinnedGroup.map(renderItem).join('')}
-          </div>
-        </div>
-
-        <!-- Nhóm chuyên ngành nhà máy -->
-        <div class="pt-2">
-          <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 px-1 mb-2 flex items-center gap-1.5">
-            <i data-lucide="factory" class="w-3 h-3 text-sky-400"></i>
-            <span>12 Phân xưởng & Nghiệp vụ chuyên ngành</span>
-          </div>
-          <div class="space-y-2">
-            ${industryGroup.map(renderItem).join('')}
-          </div>
-        </div>
-      `;
-
-      lucide.createIcons();
-    }
-
-    // --- MỞ / ĐÓNG BOTTOM SHEET MENU DANH MỤC ---
-    let isCategorySheetOpen = false;
-
-    function toggleCategoryBottomSheet() {
-      if (isCategorySheetOpen) {
-        closeCategoryBottomSheet();
-      } else {
-        openCategoryBottomSheet();
-      }
-    }
-
-    function openCategoryBottomSheet() {
-      isCategorySheetOpen = true;
-      const overlay = document.getElementById("categorySheetOverlay");
-      const panel = document.getElementById("categorySheetPanel");
-      if (overlay && panel) {
-        overlay.classList.remove("opacity-0", "pointer-events-none");
-        overlay.classList.add("opacity-100", "pointer-events-auto");
-        panel.classList.remove("translate-y-full");
-        panel.classList.add("translate-y-0");
-        document.body.style.overflow = "hidden"; // Khóa cuộn trang nền
-      }
-      renderCategoryBottomSheet();
-      lucide.createIcons();
-    }
-
-    function closeCategoryBottomSheet() {
-      isCategorySheetOpen = false;
-      const overlay = document.getElementById("categorySheetOverlay");
-      const panel = document.getElementById("categorySheetPanel");
-      if (overlay && panel) {
-        overlay.classList.remove("opacity-100", "pointer-events-auto");
-        overlay.classList.add("opacity-0", "pointer-events-none");
-        panel.classList.remove("translate-y-0");
-        panel.classList.add("translate-y-full");
-        document.body.style.overflow = ""; // Khôi phục cuộn trang
-      }
-    }
-
-    // Cập nhật nhãn badge danh mục trên mobile và chấm thông báo ở thanh đáy
-    function updateCategoryBadgeAndDot() {
-      const badgeText = document.getElementById("currentCategoryBadgeText");
-      const badgeContainer = document.getElementById("currentCategoryBadgeMobile");
-      const dot = document.getElementById("navCategoryDot");
-      const navBtn = document.getElementById("navCategoryBtn");
-      const navIconBox = document.getElementById("navCategoryIconBox");
-
-      let categoryName = "Tất cả";
-      if (currentCategory === "filter_review") {
-        categoryName = "★ Cần ôn";
-      } else if (currentCategory === "filter_mastered") {
-        categoryName = "✓ Đã thuộc";
-      } else if (currentCategory !== "all") {
-        const cat = FACTORY_DATA.categories.find(c => c.id === currentCategory);
-        if (cat) categoryName = cat.name;
-      }
-
-      if (badgeText) badgeText.innerText = categoryName;
-
-      // Đang lọc danh mục khác Tất cả -> Bật chấm nổi bật báo hiệu
-      const isFiltered = currentCategory !== "all";
-      if (dot) {
-        if (isFiltered) {
-          dot.classList.remove("hidden");
-        } else {
-          dot.classList.add("hidden");
-        }
-      }
-
-      if (badgeContainer) {
-        if (isFiltered) {
-          badgeContainer.className = "md:hidden flex items-center gap-1 px-2.5 py-1 rounded-lg bg-amber-500/20 text-amber-300 border border-amber-500/40 text-[11px] font-bold active:scale-95 transition truncate max-w-[170px]";
-        } else {
-          badgeContainer.className = "md:hidden flex items-center gap-1 px-2.5 py-1 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/30 text-[11px] font-semibold active:scale-95 transition truncate max-w-[170px]";
-        }
-      }
-
-      if (navBtn && navIconBox) {
-        if (isFiltered) {
-          navBtn.classList.add("text-amber-400", "font-bold");
-          navBtn.classList.remove("text-slate-400");
-          navIconBox.className = "relative w-6 h-6 rounded-lg bg-amber-500/20 flex items-center justify-center mb-0.5 text-amber-400";
-        } else {
-          navBtn.classList.remove("text-amber-400", "font-bold");
-          navBtn.classList.add("text-slate-400");
-          navIconBox.className = "relative w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5 text-slate-400";
-        }
-      }
-    }
-
-    function selectCategory(catId, shouldScrollToTop = false) {
-      currentCategory = catId;
-      renderCategoryTabs();
-      renderCards();
-      closeCategoryBottomSheet();
-
-      if (shouldScrollToTop) {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      }
-    }
-
-    // --- RENDER CARDS ---
-    function renderCards() {
-      const grid = document.getElementById("cardsGrid");
-      const empty = document.getElementById("emptyState");
-      
-      let filtered = FACTORY_DATA.items;
-
-      // Category / Progress Filter
-      if (currentCategory === "filter_review") {
-        filtered = filtered.filter(item => cardStatusMap[item.id] === 'review');
-      } else if (currentCategory === "filter_mastered") {
-        filtered = filtered.filter(item => cardStatusMap[item.id] === 'mastered');
-      } else if (currentCategory !== "all") {
-        filtered = filtered.filter(item => item.category === currentCategory);
-      }
-
-      // Search Filter
-      if (searchQuery.trim() !== "") {
-        const q = searchQuery.toLowerCase().trim();
-        filtered = filtered.filter(item => 
-          (item.hanzi && item.hanzi.toLowerCase().includes(q)) ||
-          (item.pinyin && item.pinyin.toLowerCase().includes(q)) ||
-          ((item.meaning || item.vietnamese) && (item.meaning || item.vietnamese).toLowerCase().includes(q)) ||
-          (item.badge && item.badge.toLowerCase().includes(q)) ||
-          (item.lesson && item.lesson.toLowerCase().includes(q)) ||
-          (item.keywords && item.keywords.some(k => (k.word && k.word.includes(q)) || (k.meaning && k.meaning.toLowerCase().includes(q)) || (k.pinyin && k.pinyin.toLowerCase().includes(q)))) ||
-          ((item.situation || item.context) && (item.situation || item.context).toLowerCase().includes(q))
-        );
-      }
-
-      document.getElementById("itemCount").innerText = filtered.length;
-
-      if (filtered.length === 0) {
-        grid.innerHTML = "";
-        empty.classList.remove("hidden");
-        return;
-      }
-
-      empty.classList.add("hidden");
-
-      grid.innerHTML = filtered.map(item => {
-        const isActive = activeCardId === item.id;
-        const status = cardStatusMap[item.id];
-        const isReview = status === 'review';
-        const isMastered = status === 'mastered';
-
-        const pinyinBlurClass = hidePinyin ? "blur-recall" : "";
-        const meaningBlurClass = hideMeaning ? "blur-recall" : "";
-
-        return `
-          <div id="card-${item.id}" class="glass-panel rounded-2xl p-4 sm:p-5 border border-slate-800 hover:border-slate-700 transition flex flex-col justify-between group ${isActive ? 'active-card' : ''}">
-            
-            <!-- Card Header: Badges & Progress Markers -->
-            <div>
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <div class="flex items-center gap-1.5 flex-wrap">
-                  <span class="text-[10px] font-semibold text-slate-400 bg-slate-800/80 px-2 py-0.5 rounded-md border border-slate-700/50">
-                    ${item.lesson}
-                  </span>
-                  <span class="text-[10px] font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-md border border-amber-500/20">
-                    ${item.badge}
-                  </span>
-                </div>
-
-                <!-- 2 Action Icons: Review Star ★ & Mastered Check ✓ (Touch target >= 44x44px) -->
-                <div class="flex items-center gap-1.5">
-                  <!-- Star: Cần ôn lại -->
-                  <button 
-                    onclick="toggleCardStatus('${item.id}', 'review', event)" 
-                    title="${isReview ? 'Bỏ đánh dấu ôn lại' : 'Đánh dấu cần ôn lại'}"
-                    class="w-11 h-11 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl border transition active:scale-90 ${isReview ? 'bg-amber-500/20 border-amber-500/60 text-amber-400' : 'bg-slate-800/80 border-slate-700/60 text-slate-400 hover:text-amber-300'}"
-                  >
-                    <i data-lucide="star" class="w-4 h-4 ${isReview ? 'fill-amber-400' : ''}"></i>
-                  </button>
-
-                  <!-- Check: Đã thuộc -->
-                  <button 
-                    onclick="toggleCardStatus('${item.id}', 'mastered', event)" 
-                    title="${isMastered ? 'Bỏ đánh dấu đã thuộc' : 'Đánh dấu đã thuộc'}"
-                    class="w-11 h-11 min-w-[44px] min-h-[44px] flex items-center justify-center rounded-xl border transition active:scale-90 ${isMastered ? 'bg-emerald-500/20 border-emerald-500/60 text-emerald-400' : 'bg-slate-800/80 border-slate-700/60 text-slate-400 hover:text-emerald-300'}"
-                  >
-                    <i data-lucide="check" class="w-4 h-4"></i>
-                  </button>
-                </div>
-              </div>
-
-              <!-- Main Hanzi with Keywords & Tooltips (To rõ ràng trên mobile) -->
-              <div class="mb-2">
-                <div class="font-hanzi text-xl sm:text-2xl font-bold text-white group-hover:text-sky-300 transition leading-snug break-words">
-                  ${renderHanziWithKeywords(item)}
-                </div>
-
-                <!-- Pinyin with Active Recall Blur -->
-                <div 
-                  class="text-sm sm:text-base font-medium text-sky-400 mt-1.5 font-mono tracking-wide break-words ${pinyinBlurClass}" 
-                  onclick="revealElement(this)"
-                  title="${hidePinyin ? 'Chạm để hiện Pinyin' : ''}"
-                >
-                  ${item.pinyin}
-                </div>
-              </div>
-
-              <!-- Meaning with Active Recall Blur -->
-              <div 
-                class="text-sm sm:text-base font-semibold text-slate-200 bg-slate-900/70 p-3 sm:p-3.5 rounded-xl border border-slate-800/90 mb-2.5 relative break-words ${meaningBlurClass}"
-                onclick="revealElement(this)"
-                title="${hideMeaning ? 'Chạm để hiện nghĩa Việt' : ''}"
-              >
-                ${item.meaning}
-              </div>
-
-              <!-- Factory Context / Situation -->
-              ${item.situation ? `
-                <div class="text-[11px] sm:text-xs text-slate-400 flex items-start gap-1.5 mb-2">
-                  <i data-lucide="info" class="w-3.5 h-3.5 text-slate-500 flex-shrink-0 mt-0.5"></i>
-                  <span>${item.situation}</span>
-                </div>
-              ` : ''}
-            </div>
-
-            <!-- Card Bottom Actions (Vùng chạm >= 44px) -->
-            <div class="pt-2.5 border-t border-slate-800/60 flex items-center justify-between gap-2 mt-1">
-              <span class="text-[11px] sm:text-xs text-slate-500 flex items-center gap-1 truncate max-w-[130px]">
-                <i data-lucide="user-check" class="w-3.5 h-3.5 text-slate-500"></i>
-                ${item.role || 'Nhà xưởng'}
-              </span>
-
-              <div class="flex items-center gap-2">
-                <!-- Slow (0.7x) -->
-                <button onclick="playCardAudio('${item.id}', 0.7)" title="Phát âm chậm từng từ" class="min-w-[44px] min-h-[44px] px-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-sky-400 transition text-xs font-bold flex items-center justify-center active:scale-95 border border-slate-700/60">
-                  <span>0.7x</span>
-                </button>
-                
-                <!-- Main Listen Button -->
-                <button onclick="playCardAudio('${item.id}', 1.0)" title="Nghe phát âm chuẩn" class="h-11 min-h-[44px] px-4 rounded-xl bg-sky-500/20 hover:bg-sky-500 text-sky-300 hover:text-slate-950 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition border border-sky-500/40 active:scale-95">
-                  <i data-lucide="volume-2" class="w-4 h-4"></i>
-                  <span>Nghe</span>
-                </button>
-              </div>
-            </div>
-          </div>
-        `;
-      }).join('');
-
-      lucide.createIcons();
-    }
-
-    function playCardAudio(itemId, customRate) {
-      const item = FACTORY_DATA.items.find(i => i.id === itemId);
-      if (!item) return;
-
-      activeCardId = itemId;
-      renderCards();
-
-      const rateToUse = customRate || speechRate;
-      speakChinese(item.hanzi, rateToUse, () => {
-        // Callback
-      });
-    }
-
-    // --- SEARCH LOGIC ---
-    function handleSearch(val) {
-      searchQuery = val;
-      const clearBtn = document.getElementById("clearSearchBtn");
-      if (val.trim() !== "") {
-        clearBtn.classList.remove("hidden");
-      } else {
-        clearBtn.classList.add("hidden");
-      }
-      renderCards();
-    }
-
-    function clearSearch() {
-      document.getElementById("searchInput").value = "";
-      handleSearch("");
-    }
-
-    // --- SPEED TOGGLE ---
-    function toggleSpeed() {
-      if (speechRate === 1.0) {
-        speechRate = 0.75;
-      } else {
-        speechRate = 1.0;
-      }
-      document.getElementById("speedLabel").innerText = speechRate.toFixed(1) + "x";
-    }
-
-    // --- STICKY BOTTOM AUDIO BAR & HANDS-FREE PODCAST MODE ---
-    function toggleHandsFree() {
-      isHandsFreeActive = !isHandsFreeActive;
-      const bar = document.getElementById("stickyAudioBar");
-      const btn = document.getElementById("handsFreeHeaderBtn");
-      const text = document.getElementById("handsFreeHeaderText");
-      const main = document.getElementById("mainContainer");
-
-      // Mobile Bottom Nav Elements
-      const navBtn = document.getElementById("navHandsFreeBtn");
-      const navBox = document.getElementById("navHandsFreeIconBox");
-      const navText = document.getElementById("navHandsFreeText");
-
-      if (isHandsFreeActive) {
-        bar.classList.remove("hidden");
-        if (btn) btn.classList.add("bg-emerald-500", "text-slate-950");
-        if (text) text.innerText = "Đang phát rảnh tay";
-        main.classList.add("pb-48");
-
-        if (navBtn && navBox && navText) {
-          navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-emerald-400 font-bold active:scale-95 min-h-[50px]";
-          navBox.className = "w-6 h-6 rounded-lg bg-emerald-500/30 flex items-center justify-center mb-0.5 shadow-sm shadow-emerald-500/20";
-          navText.innerText = "Đang phát";
-        }
-
-        handsFreeIndex = 0;
-        currentRepeatStep = 0;
-        startHandsFreeLoop();
-      } else {
-        bar.classList.add("hidden");
-        if (btn) btn.classList.remove("bg-emerald-500", "text-slate-950");
-        if (text) text.innerText = "Rảnh tay luyện tai";
-        main.classList.remove("pb-48");
-
-        if (navBtn && navBox && navText) {
-          navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-slate-400 hover:text-emerald-300 active:scale-95 min-h-[50px]";
-          navBox.className = "w-6 h-6 rounded-lg bg-slate-800 flex items-center justify-center mb-0.5";
-          navText.innerText = "Rảnh tay";
-        }
-
-        stopHandsFreeLoop();
-      }
-      lucide.createIcons();
-    }
-
-    function setHandsFreeRepeat(count) {
-      handsFreeRepeatCount = count;
-      [1, 2, 3].forEach(n => {
-        const btn = document.getElementById(`repeatBtn${n}`);
-        if (n === count) {
-          btn.className = "px-2 py-0.5 rounded text-[11px] font-bold bg-sky-500 text-slate-950 transition";
-        } else {
-          btn.className = "px-2 py-0.5 rounded text-[11px] font-medium text-slate-300 hover:text-white transition";
-        }
-      });
-    }
-
-    function toggleHandsFreeBilingual() {
-      handsFreeBilingual = !handsFreeBilingual;
-      const label = document.getElementById("stickyModeLabel");
-      if (handsFreeBilingual) {
-        label.innerText = "Song ngữ Trung - Việt";
-      } else {
-        label.innerText = "Chỉ tiếng Trung (nghỉ 2s)";
-      }
-    }
-
-    function startHandsFreeLoop() {
-      if (!isHandsFreeActive) return;
-
-      const items = FACTORY_DATA.items;
-      if (handsFreeIndex >= items.length) handsFreeIndex = 0;
-      if (handsFreeIndex < 0) handsFreeIndex = items.length - 1;
-
-      const item = items[handsFreeIndex];
-      document.getElementById("stickyProgressText").innerText = `${handsFreeIndex + 1}/${items.length} (Lần ${currentRepeatStep + 1}/${handsFreeRepeatCount})`;
-      document.getElementById("stickyTitleText").innerText = `${item.hanzi} - ${item.meaning}`;
-
-      activeCardId = item.id;
-      renderCards();
-
-      // Step 1: Read Chinese
-      speakChinese(item.hanzi, speechRate, () => {
-        if (!isHandsFreeActive) return;
-
-        if (handsFreeBilingual) {
-          // Bilingual mode: pause 1.2s then read Vietnamese
-          handsFreeTimer = setTimeout(() => {
-            if (!isHandsFreeActive) return;
-            speakVietnamese(item.meaning, () => {
-              handleHandsFreeProgression();
-            });
-          }, 1200);
-        } else {
-          // Chinese only mode: pause 2.0s then advance
-          handleHandsFreeProgression();
-        }
-      });
-    }
-
-    function handleHandsFreeProgression() {
-      handsFreeTimer = setTimeout(() => {
-        if (!isHandsFreeActive) return;
-
-        currentRepeatStep++;
-        if (currentRepeatStep < handsFreeRepeatCount) {
-          // Repeat current item
-          startHandsFreeLoop();
-        } else {
-          // Reset repeat and move to next
-          currentRepeatStep = 0;
-          handsFreeIndex = (handsFreeIndex + 1) % FACTORY_DATA.items.length;
-          startHandsFreeLoop();
-        }
-      }, 2000); // 2 second pause as requested
-    }
-
-    function stopHandsFreeLoop() {
-      clearTimeout(handsFreeTimer);
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      activeCardId = null;
-      renderCards();
-    }
-
-    function handsFreeNext() {
-      clearTimeout(handsFreeTimer);
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      currentRepeatStep = 0;
-      handsFreeIndex = (handsFreeIndex + 1) % FACTORY_DATA.items.length;
-      startHandsFreeLoop();
-    }
-
-    function handsFreePrev() {
-      clearTimeout(handsFreeTimer);
-      if ('speechSynthesis' in window) window.speechSynthesis.cancel();
-      currentRepeatStep = 0;
-      handsFreeIndex = (handsFreeIndex - 1 + FACTORY_DATA.items.length) % FACTORY_DATA.items.length;
-      startHandsFreeLoop();
-    }
-
-    function handsFreeTogglePlay() {
-      const icon = document.getElementById("stickyPlayPauseIcon");
-      const label = document.getElementById("stickyPlayPauseLabel");
-
-      if (window.speechSynthesis && window.speechSynthesis.speaking) {
-        window.speechSynthesis.cancel();
-        clearTimeout(handsFreeTimer);
-        label.innerText = "Tiếp tục";
-        icon.setAttribute("data-lucide", "play");
-      } else {
-        label.innerText = "Tạm dừng";
-        icon.setAttribute("data-lucide", "pause");
-        startHandsFreeLoop();
-      }
-      lucide.createIcons();
-    }
-
-    // ========================================================
-    // --- CHẾ ĐỘ LUYỆN PHẢN XẠ VIỆT - TRUNG (THỰC CHIẾN XƯỞNG) ---
-    // ========================================================
-    let isReflexActive = false;
-    let reflexSessionItems = [];
-    let reflexCurrentIndex = 0;
-    let reflexCurrentItem = null;
-    let reflexExp = 0;
-    let reflexCombo = 0;
-    let reflexHintStep = 0; // 0: ẩn, 1: từ khóa/bắt đầu, 2: đáp án đầy đủ
-    let reflexVoice = null;
-    let reflexSpeechRate = 1.0;
-    let reflexState = "answering"; // 'answering' | 'answered_correct' | 'answered_incorrect'
-    const STORAGE_EXP_KEY = "HT_REFLEX_EXP";
-
-    function loadReflexExp() {
-      try {
-        const saved = localStorage.getItem(STORAGE_EXP_KEY);
-        reflexExp = saved ? parseInt(saved, 10) : 0;
-      } catch (e) {
-        reflexExp = 0;
-      }
-      updateReflexExpUI();
-    }
-
-    function saveReflexExp() {
-      try {
-        localStorage.setItem(STORAGE_EXP_KEY, reflexExp.toString());
-      } catch (e) {
-        console.error("Failed to save reflex EXP", e);
-      }
-      updateReflexExpUI();
-    }
-
-    function updateReflexExpUI() {
-      const el = document.getElementById("reflexExpDisplay");
-      if (el) el.innerText = `${reflexExp} Điểm`;
-    }
-
-    function updateReflexComboUI() {
-      const badge = document.getElementById("reflexComboBadge");
-      const text = document.getElementById("reflexComboText");
-      if (!badge || !text) return;
-
-      if (reflexCombo >= 2) {
-        text.innerText = `Chuỗi đúng x${reflexCombo}`;
-        badge.classList.remove("hidden");
-        badge.classList.add("flex");
-      } else {
-        badge.classList.add("hidden");
-        badge.classList.remove("flex");
-      }
-    }
-
-    function updateReflexRate(val) {
-      reflexSpeechRate = parseFloat(val) || 1.0;
-      const label = document.getElementById("reflexRateLabel");
-      if (label) label.innerText = `${reflexSpeechRate.toFixed(1)}x`;
-    }
-
-    function populateReflexVoices() {
-      if (!("speechSynthesis" in window)) return;
-      const select = document.getElementById("reflexVoiceSelect");
-      if (!select) return;
-
-      const voices = window.speechSynthesis.getVoices();
-      const zhVoices = voices.filter(v => v.lang && (v.lang.startsWith("zh") || v.lang.includes("cmn")));
-
-      select.innerHTML = "";
-      if (zhVoices.length === 0) {
-        select.innerHTML = '<option value="">Giọng Trung chuẩn (Mặc định)</option>';
-        return;
-      }
-
-      zhVoices.forEach((v, idx) => {
-        const opt = document.createElement("option");
-        opt.value = v.name;
-        opt.innerText = `${v.name} (${v.lang})`;
-        if (idx === 0) opt.selected = true;
-        select.appendChild(opt);
-      });
-
-      select.onchange = () => {
-        const chosen = zhVoices.find(v => v.name === select.value);
-        reflexVoice = chosen || null;
-      };
-
-      if (zhVoices.length > 0 && !reflexVoice) {
-        reflexVoice = zhVoices[0];
-      }
-    }
-
-    if ("speechSynthesis" in window) {
-      window.speechSynthesis.onvoiceschanged = populateReflexVoices;
-    }
-
-    function toggleReflexMode() {
-      isReflexActive = !isReflexActive;
-      const quiz = document.getElementById("quizContainer");
-      const btn = document.getElementById("quizModeBtn");
-      const navBtn = document.getElementById("navReflexBtn");
-
-      if (isReflexActive) {
-        quiz.classList.remove("hidden");
-        if (btn) {
-          btn.classList.add("bg-amber-500/20", "ring-2", "ring-amber-500/50");
-        }
-        if (navBtn) {
-          navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-amber-300 font-bold active:scale-95 min-h-[50px]";
-        }
-        startReflexSession();
-        quiz.scrollIntoView({ behavior: "smooth", block: "start" });
-      } else {
-        quiz.classList.add("hidden");
-        if (btn) {
-          btn.classList.remove("bg-amber-500/20", "ring-2", "ring-amber-500/50");
-        }
-        if (navBtn) {
-          navBtn.className = "flex flex-col items-center justify-center py-1.5 px-0.5 rounded-xl transition text-amber-400 hover:text-amber-300 active:scale-95 min-h-[50px]";
-        }
-        if (window.speechSynthesis) window.speechSynthesis.cancel();
-      }
-      lucide.createIcons();
-    }
-
-    // Alias for backward compatibility
-    function toggleQuizMode() {
-      toggleReflexMode();
-    }
-
-    function startReflexSession() {
-      loadReflexExp();
-      populateReflexVoices();
-      reflexCombo = 0;
-      updateReflexComboUI();
-
-      // Filter items according to current category
-      const allItems = FACTORY_DATA.items || [];
-      if (currentCategory && currentCategory !== "all" && currentCategory !== "review" && currentCategory !== "mastered") {
-        reflexSessionItems = allItems.filter(i => i.category === currentCategory);
-      } else if (currentCategory === "review") {
-        reflexSessionItems = allItems.filter(i => cardStatusMap[i.id] === "review");
-      } else if (currentCategory === "mastered") {
-        reflexSessionItems = allItems.filter(i => cardStatusMap[i.id] === "mastered");
-      } else {
-        reflexSessionItems = [...allItems];
-      }
-
-      if (reflexSessionItems.length === 0) {
-        reflexSessionItems = [...allItems];
-      }
-
-      // Shuffle items for natural reflex training
-      reflexSessionItems.sort(() => 0.5 - Math.random());
-
-      // Update badge label
-      const badge = document.getElementById("reflexLessonBadge");
-      if (badge) {
-        const cat = FACTORY_DATA.categories.find(c => c.id === currentCategory);
-        badge.innerText = cat ? cat.name : "Tất cả bài học";
-      }
-
-      loadReflexQuestion(0);
-    }
-
-    function loadReflexQuestion(index) {
-      if (!reflexSessionItems || reflexSessionItems.length === 0) return;
-      if (index < 0 || index >= reflexSessionItems.length) return;
-
-      reflexCurrentIndex = index;
-      reflexCurrentItem = reflexSessionItems[index];
-      reflexState = "answering";
-      reflexHintStep = 0;
-
-      // Update remaining count
-      const remEl = document.getElementById("reflexRemaining");
-      if (remEl) {
-        remEl.innerText = `Câu ${index + 1} / ${reflexSessionItems.length} (Còn lại: ${reflexSessionItems.length - index - 1})`;
-      }
-
-      // Update Situation Tag
-      const sitEl = document.getElementById("reflexSituationText");
-      const sitWrap = document.getElementById("reflexSituationContainer");
-      const sitText = reflexCurrentItem.context || reflexCurrentItem.situation || reflexCurrentItem.role || reflexCurrentItem.badge || "";
-      if (sitEl && sitWrap) {
-        if (sitText) {
-          sitEl.innerText = sitText;
-          sitWrap.classList.remove("hidden");
-        } else {
-          sitWrap.classList.add("hidden");
-        }
-      }
-
-      // Update Vietnamese Question text
-      const vietEl = document.getElementById("reflexVietnameseText");
-      if (vietEl) {
-        vietEl.innerText = reflexCurrentItem.vietnamese || reflexCurrentItem.meaning || "";
-      }
-
-      // Reset Hint Box
-      const hintBox = document.getElementById("reflexHintBox");
-      const hintBtnText = document.getElementById("reflexHintBtnText");
-      if (hintBox) hintBox.classList.add("hidden");
-      if (hintBtnText) hintBtnText.innerText = "Gợi ý / Hướng dẫn";
-
-      // Reset Input
-      const input = document.getElementById("reflexInput");
-      if (input) {
-        input.value = "";
-        input.disabled = false;
-        setTimeout(() => input.focus(), 50);
-      }
-
-      // Reset Feedback
-      const feedback = document.getElementById("reflexFeedbackBox");
-      if (feedback) {
-        feedback.classList.add("hidden");
-        feedback.innerHTML = "";
-      }
-
-      // Reset Action Main Button
-      const mainBtnText = document.getElementById("reflexActionMainText");
-      if (mainBtnText) mainBtnText.innerText = "Kiểm tra (Enter)";
-
-      // Update Prev Button
-      const prevBtn = document.getElementById("reflexPrevBtn");
-      if (prevBtn) {
-        prevBtn.disabled = (index === 0);
-      }
-
-      lucide.createIcons();
-    }
-
-    // --- SMART ANSWER MATCHING LOGIC ---
-    function stripPinyinTones(str) {
-      if (!str) return "";
-      return str
-        .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "")
-        .replace(/ü/g, "u")
-        .replace(/Ü/g, "U")
-        .toLowerCase()
-        .replace(/[^a-z0-9]/g, "");
-    }
-
-    function cleanHanziText(str) {
-      if (!str) return "";
-      return str
-        .replace(/[^\u4e00-\u9fa5a-zA-Z0-9]/g, "")
-        .toLowerCase();
-    }
-
-    function isReflexMatch(userInput, item) {
-      if (!userInput || !item) return false;
-      const cleanUserHanzi = cleanHanziText(userInput);
-      const cleanUserPinyin = stripPinyinTones(userInput);
-
-      const targetHanzi = cleanHanziText(item.hanzi);
-      const targetPinyin = stripPinyinTones(item.pinyin);
-
-      // 1. Direct match with Chinese Characters
-      if (cleanUserHanzi && cleanUserHanzi === targetHanzi) return true;
-
-      // 2. Direct match with Pinyin (tones or tone-free)
-      if (cleanUserPinyin && cleanUserPinyin === targetPinyin) return true;
-
-      // 3. Keyword-level match if item has keywords
-      if (item.keywords && Array.isArray(item.keywords)) {
-        for (const kw of item.keywords) {
-          if (cleanUserHanzi && cleanUserHanzi === cleanHanziText(kw.word)) return true;
-          if (cleanUserPinyin && cleanUserPinyin === stripPinyinTones(kw.pinyin)) return true;
-        }
-      }
-
-      return false;
-    }
-
-    function checkReflexAnswer() {
-      if (!reflexCurrentItem) return;
-
-      // If user already answered correctly, pressing Enter/Check proceeds to next question!
-      if (reflexState === "answered_correct") {
-        nextReflexQuestion();
-        return;
-      }
-
-      const input = document.getElementById("reflexInput");
-      const userInput = input ? input.value.trim() : "";
-
-      if (!userInput) {
-        if (input) {
-          input.focus();
-          input.classList.add("ring-2", "ring-rose-500");
-          setTimeout(() => input.classList.remove("ring-2", "ring-rose-500"), 600);
-        }
-        return;
-      }
-
-      const isCorrect = isReflexMatch(userInput, reflexCurrentItem);
-      const feedback = document.getElementById("reflexFeedbackBox");
-      const mainBtnText = document.getElementById("reflexActionMainText");
-
-      if (feedback) feedback.classList.remove("hidden");
-
-      if (isCorrect) {
-        reflexState = "answered_correct";
-        reflexExp += 10;
-        saveReflexExp();
-
-        reflexCombo += 1;
-        updateReflexComboUI();
-
-        // Speak the correct Chinese audio
-        playReflexAudio();
-
-        if (mainBtnText) mainBtnText.innerText = "Câu tiếp (Enter) →";
-
-        feedback.innerHTML = `
-          <div class="p-4 rounded-2xl bg-emerald-500/15 border border-emerald-500/40 text-left shadow-lg backdrop-blur-md">
-            <div class="flex items-center justify-between mb-2.5">
-              <div class="flex items-center gap-2 text-emerald-400 font-bold text-sm sm:text-base">
-                <i data-lucide="check-circle" class="w-5 h-5 text-emerald-400"></i>
-                <span>🎉 Chính xác 100%! (+10 Điểm)</span>
-              </div>
-              <span class="text-xs text-emerald-300 font-semibold bg-emerald-500/20 px-2.5 py-0.5 rounded-full border border-emerald-500/30">
-                Nhấn <strong>Enter ↵</strong> để qua câu
-              </span>
-            </div>
-            <div class="p-3.5 rounded-xl bg-slate-950/70 border border-emerald-500/20">
-              <div class="font-hanzi text-xl sm:text-2xl font-bold text-white mb-1 tracking-wide">${reflexCurrentItem.hanzi}</div>
-              <div class="text-xs sm:text-sm text-sky-400 font-mono font-medium">${reflexCurrentItem.pinyin}</div>
-            </div>
-          </div>
-        `;
-
-        if (input) input.focus();
-      } else {
-        reflexState = "answered_incorrect";
-        reflexCombo = 0;
-        updateReflexComboUI();
-
-        if (mainBtnText) mainBtnText.innerText = "Kiểm tra (Enter)";
-
-        feedback.innerHTML = `
-          <div class="p-4 rounded-2xl bg-rose-500/15 border border-rose-500/40 text-left shadow-lg backdrop-blur-md">
-            <div class="flex items-center justify-between mb-2.5">
-              <div class="flex items-center gap-2 text-rose-400 font-bold text-sm sm:text-base">
-                <i data-lucide="alert-circle" class="w-5 h-5 text-rose-400"></i>
-                <span>❌ Chưa chính xác (Chuỗi đúng về 0)</span>
-              </div>
-              <span class="text-xs text-rose-300">Đối chiếu và thử lại</span>
-            </div>
-
-            <div class="space-y-2 text-xs sm:text-sm">
-              <div class="p-2.5 rounded-xl bg-slate-950/60 border border-rose-500/20 flex flex-col sm:flex-row sm:items-center justify-between gap-1">
-                <span class="text-slate-400 text-xs font-medium">Bạn đã nhập:</span>
-                <span class="font-mono text-rose-300 font-semibold break-all bg-rose-500/10 px-2 py-0.5 rounded">${userInput}</span>
-              </div>
-
-              <div class="p-3 rounded-xl bg-slate-950/80 border border-slate-700/80">
-                <div class="text-[11px] text-slate-400 uppercase tracking-wider mb-1 font-semibold">Đáp án chuẩn:</div>
-                <div class="font-hanzi text-lg sm:text-xl font-bold text-white mb-0.5 tracking-wide">${reflexCurrentItem.hanzi}</div>
-                <div class="text-xs font-mono text-sky-400 font-medium">${reflexCurrentItem.pinyin}</div>
-              </div>
-            </div>
-
-            <div class="mt-3.5 flex items-center justify-end gap-2 text-xs">
-              <button onclick="retryReflexQuestion()" class="px-3.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition flex items-center gap-1.5 border border-slate-700 font-semibold">
-                <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
-                <span>Thử lại</span>
-              </button>
-              <button onclick="nextReflexQuestion()" class="px-3.5 py-1.5 rounded-lg bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold transition flex items-center gap-1.5 shadow">
-                <span>Câu tiếp theo</span>
-                <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-              </button>
-            </div>
-          </div>
-        `;
-      }
-
-      lucide.createIcons();
-    }
-
-    function retryReflexQuestion() {
-      reflexState = "answering";
-      const input = document.getElementById("reflexInput");
-      const feedback = document.getElementById("reflexFeedbackBox");
-      if (feedback) {
-        feedback.classList.add("hidden");
-        feedback.innerHTML = "";
-      }
-      if (input) {
-        input.value = "";
-        input.focus();
-      }
-      const mainBtnText = document.getElementById("reflexActionMainText");
-      if (mainBtnText) mainBtnText.innerText = "Kiểm tra (Enter)";
-    }
-
-    function handleReflexHint() {
-      if (!reflexCurrentItem) return;
-      const hintBox = document.getElementById("reflexHintBox");
-      const hintTitle = document.getElementById("reflexHintTitle");
-      const hintContent = document.getElementById("reflexHintContent");
-      const hintBtnText = document.getElementById("reflexHintBtnText");
-
-      if (reflexHintStep === 0) {
-        // Step 1: Keywords and prefix
-        reflexHintStep = 1;
-        hintBox.classList.remove("hidden");
-        hintTitle.innerText = "Gợi ý từ vựng / Bắt đầu câu:";
-
-        let hintHtml = "";
-        if (reflexCurrentItem.keywords && reflexCurrentItem.keywords.length > 0) {
-          const kwList = reflexCurrentItem.keywords.map(k => `<strong class="text-white">${k.word}</strong> (${k.pinyin}): <span class="text-slate-300">${k.meaning}</span>`).join(" · ");
-          hintHtml += `<div class="mb-1.5"><span class="text-amber-400 font-semibold">Từ khóa:</span> ${kwList}</div>`;
-        }
-
-        // Show first 2-3 characters
-        const prefixHanzi = reflexCurrentItem.hanzi.slice(0, 3);
-        const pinyinWords = reflexCurrentItem.pinyin.split(" ").slice(0, 3).join(" ");
-        hintHtml += `<div><span class="text-sky-400 font-semibold">Khởi đầu:</span> <span class="font-hanzi text-base font-bold text-white">${prefixHanzi}...</span> <span class="font-mono text-sky-300">(${pinyinWords}...)</span></div>`;
-
-        hintContent.innerHTML = hintHtml;
-        if (hintBtnText) hintBtnText.innerText = "Xem đáp án (Bấm lần 2)";
-      } else if (reflexHintStep === 1) {
-        // Step 2: Show full answer
-        reflexHintStep = 2;
-        hintBox.classList.remove("hidden");
-        hintTitle.innerText = "Đáp án đầy đủ:";
-        hintContent.innerHTML = `
-          <div class="font-hanzi text-base sm:text-lg font-bold text-white mb-0.5">${reflexCurrentItem.hanzi}</div>
-          <div class="font-mono text-xs text-sky-400">${reflexCurrentItem.pinyin}</div>
-        `;
-        if (hintBtnText) hintBtnText.innerText = "Ẩn gợi ý";
-      } else {
-        // Step 3: Hide hint
-        reflexHintStep = 0;
-        hintBox.classList.add("hidden");
-        if (hintBtnText) hintBtnText.innerText = "Gợi ý / Hướng dẫn";
-      }
-
-      lucide.createIcons();
-    }
-
-    function nextReflexQuestion() {
-      if (reflexCurrentIndex + 1 < reflexSessionItems.length) {
-        loadReflexQuestion(reflexCurrentIndex + 1);
-      } else {
-        // Completed all questions in the current session
-        const feedback = document.getElementById("reflexFeedbackBox");
-        if (feedback) {
-          feedback.classList.remove("hidden");
-          feedback.innerHTML = `
-            <div class="p-6 rounded-3xl bg-slate-900 border-2 border-amber-500/50 text-center shadow-2xl">
-              <span class="text-4xl">🏆</span>
-              <h3 class="text-xl font-bold text-white mt-2">Chúc mừng bạn đã hoàn thành bài luyện!</h3>
-              <p class="text-xs text-slate-400 mt-1">Tổng điểm tích lũy: <strong class="text-amber-400 text-sm">${reflexExp} Điểm</strong></p>
-              <div class="mt-4 flex items-center justify-center gap-3">
-                <button onclick="startReflexSession()" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs shadow">
-                  Luyện tập lại vòng mới
-                </button>
-                <button onclick="toggleReflexMode()" class="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs">
-                  Về danh sách bài học
-                </button>
-              </div>
-            </div>
-          `;
-          lucide.createIcons();
-        }
-      }
-    }
-
-    function prevReflexQuestion() {
-      if (reflexCurrentIndex > 0) {
-        loadReflexQuestion(reflexCurrentIndex - 1);
-      }
-    }
-
-    function playReflexAudio() {
-      if (!reflexCurrentItem) return;
-      if (!("speechSynthesis" in window)) {
-        alert("Trình duyệt không hỗ trợ Web Speech API.");
-        return;
-      }
-
-      try {
-        if (window.speechSynthesis.paused) {
-          window.speechSynthesis.resume();
-        }
-        window.speechSynthesis.cancel();
-        const utterance = new SpeechSynthesisUtterance(reflexCurrentItem.hanzi);
-        utterance.rate = reflexSpeechRate || 1.0;
-        if (reflexVoice) {
-          utterance.voice = reflexVoice;
-        } else {
-          const voices = window.speechSynthesis.getVoices();
-          const zhVoice = voices.find(v => v.lang && (v.lang.startsWith('zh') || v.lang.includes('cmn')));
-          if (zhVoice) {
-            utterance.voice = zhVoice;
-          } else {
-            utterance.lang = "zh-CN";
-          }
-        }
-        window.speechSynthesis.speak(utterance);
-      } catch (e) {
-        console.warn("Reflex TTS exception:", e);
-      }
-    }
-
-    // --- PWA INSTALLATION LOGIC ---
-    let deferredInstallPrompt = null;
-    window.addEventListener("beforeinstallprompt", (e) => {
-      e.preventDefault();
-      deferredInstallPrompt = e;
-      const btn = document.getElementById("pwaInstallBtn");
-      if (btn) {
-        btn.classList.add("ring-2", "ring-sky-400/50", "animate-pulse");
-      }
-    });
-
-    function installPWA() {
-      if (deferredInstallPrompt) {
-        deferredInstallPrompt.prompt();
-        deferredInstallPrompt.userChoice.then((choice) => {
-          if (choice.outcome === "accepted") {
-            console.log("Người dùng đã đồng ý cài đặt Tiếng Trung Xưởng PWA");
-          }
-          deferredInstallPrompt = null;
-          const btn = document.getElementById("pwaInstallBtn");
-          if (btn) btn.classList.remove("ring-2", "ring-sky-400/50", "animate-pulse");
-        });
-      } else {
-        alert("HƯỚNG DẪN CÀI ĐẶT RA MÀN HÌNH CHÍNH (PWA):\n\n• Trên iPhone/iPad (Safari):\n1. Bấm nút 'Chia sẻ' (biểu tượng mũi tên hướng lên ở thanh dưới).\n2. Cuộn xuống chọn 'Thêm vào MH chính' (Add to Home Screen).\n3. Bấm 'Thêm' ở góc trên bên phải.\n\n• Trên Android (Chrome / Cốc Cốc):\n1. Bấm nút 3 chấm góc trên trình duyệt.\n2. Chọn 'Cài đặt ứng dụng' hoặc 'Thêm vào Màn hình chính'.\n\nỨng dụng sẽ hoạt động toàn màn hình như App thật và dùng được cả khi vào xưởng mất mạng!");
-      }
-    }
-
-    // --- INITIALIZE ---
-    window.addEventListener("DOMContentLoaded", async () => {
-      // Đăng ký Service Worker cho PWA
-      if ("serviceWorker" in navigator) {
-        navigator.serviceWorker.register("sw.js").then((reg) => {
-          console.log("[PWA Service Worker] Đã kích hoạt thành công:", reg.scope);
-        }).catch((err) => {
-          console.warn("[PWA Service Worker] Không thể kích hoạt:", err);
-        });
-      }
-
-      // Tự động nạp sentences.json khi chạy qua Web Server (HTTP/HTTPS)
-      if (window.location.protocol.startsWith("http")) {
-        try {
-          const res = await fetch("data/sentences.json");
-          if (res.ok) {
-            const data = await res.json();
-            if (data && data.items && data.items.length) {
-              window.FACTORY_DATA = data;
-            }
-          }
-        } catch (e) {
-          console.log("Using embedded factory_data.js fallback:", e);
-        }
-      }
-
-      loadProgress();
-      loadReflexExp();
-      renderCategoryTabs();
-      renderCards();
-      lucide.createIcons();
-
-      // Tối ưu thao tác bàn phím ảo di động trong ô nhập liệu Luyện phản xạ
-      const reflexInput = document.getElementById("reflexInput");
-      if (reflexInput) {
-        // Tự động cuộn mượt khi chạm vào ô input để bàn phím không che mất đề bài và nút kiểm tra
-        reflexInput.addEventListener("focus", () => {
-          setTimeout(() => {
-            const quizBox = document.getElementById("quizContainer");
-            const sitTag = document.getElementById("reflexSituationContainer");
-            const targetEl = sitTag || quizBox;
-            if (targetEl) {
-              const rect = targetEl.getBoundingClientRect();
-              const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-              window.scrollTo({
-                top: Math.max(0, scrollTop + rect.top - 15),
-                behavior: "smooth"
-              });
-            }
-          }, 320);
-        });
-
-        // Hỗ trợ Visual Viewport khi bàn phím ảo xuất hiện trên iOS Safari / Android
-        if (window.visualViewport) {
-          window.visualViewport.addEventListener("resize", () => {
-            if (document.activeElement === reflexInput) {
-              reflexInput.scrollIntoView({ behavior: "smooth", block: "center" });
-            }
-          });
-        }
-
-        // Phím tắt Enter kiểm tra đáp án và chuyển câu tức thì
-        reflexInput.addEventListener("keydown", (e) => {
-          if (e.key === "Enter") {
-            e.preventDefault();
-            checkReflexAnswer();
-          }
-        });
-      }
-    });
-  </script>
+  <script src="app.js"></script>
 </body>
 </html>

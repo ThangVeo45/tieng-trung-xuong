@@ -1,9 +1,11 @@
 // Service Worker - Tiếng Trung Công Xưởng (PWA Offline First)
-const CACHE_NAME = "tieng-trung-xuong-v3";
+const CACHE_NAME = "tieng-trung-xuong-v4";
 
 const STATIC_ASSETS = [
   "./",
   "./index.html",
+  "./styles.css",
+  "./app.js",
   "./manifest.json",
   "./data/factory_data.js",
   "./data/sentences.json",
