@@ -1,5 +1,5 @@
 # GIÁO TRÌNH TIẾNG TRUNG CÔNG XƯỞNG TOÀN DIỆN (46 BÀI CHUYÊN NGÀNH)
-*Dựa trên bộ sách "Tiếng Trung Công Xưởng - Quyển 5 Cao Cấp" - Chủ biên: Thầy Lý Văn Bắc (NXB Dân Trí)*
+*Chuyên ngành Sản xuất - Điện tử - Cơ khí - SMT - QC - Quản lý xưởng*
 
 ---
 

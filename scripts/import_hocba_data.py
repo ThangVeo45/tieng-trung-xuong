@@ -184,7 +184,7 @@ def main():
     data["metadata"]["totalItems"] = total_count
     data["metadata"]["version"] = "6.0"
     data["metadata"]["updated_at"] = datetime.now().isoformat()
-    data["metadata"]["source"] = "Giáo trình Tiếng Trung Công Xưởng (Lý Văn Bắc) + Học Bá Education (Bổ sung từ vựng & hội thoại thực chiến)"
+    data["metadata"]["source"] = "Tiếng Trung Công Xưởng Thực Chiến"
 
     SENTENCES_JSON_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 

@@ -748,7 +748,7 @@ def export_all():
         "metadata": {
             "title": "Dữ liệu Tiếng Trung Công Xưởng Toàn Diện",
             "version": "4.0",
-            "source": "Giáo trình Tiếng Trung Công Xưởng (Thầy Lý Văn Bắc) - 100% Thuần Việt",
+            "source": "Tiếng Trung Công Xưởng Thực Chiến - 100% Thuần Việt",
             "total_items": len(items),
             "updated_at": "2026-11-20T00:10:00+07:00"
         },
@@ -765,7 +765,7 @@ def export_all():
     # Xuất ra factory_data.js
     js_path = DATA_DIR / "factory_data.js"
     js_content = "// DỮ LIỆU BÀI HỌC TIẾNG TRUNG CÔNG XƯỞNG TOÀN DIỆN (100% THUẦN VIỆT)\n"
-    js_content += "// Biên soạn từ bộ giáo trình Thầy Lý Văn Bắc\n\n"
+    js_content += "// Biên soạn dữ liệu tiếng Trung công xưởng thực chiến\n\n"
     js_content += "window.FACTORY_DATA = " + json.dumps(data, ensure_ascii=False, indent=2) + ";\n"
     with open(js_path, "w", encoding="utf-8") as f:
         f.write(js_content)
