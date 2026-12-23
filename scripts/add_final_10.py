@@ -1,8 +1,10 @@
 # -*- coding: utf-8 -*-
 import json
+from pathlib import Path
 
-path_json = r"C:\Users\V03031\.gemini\antigravity\scratch\hoctiengtrung\web\data\sentences.json"
-path_js = r"C:\Users\V03031\.gemini\antigravity\scratch\hoctiengtrung\web\data\factory_data.js"
+BASE_DIR = Path(__file__).resolve().parent.parent
+path_json = BASE_DIR / "web" / "data" / "sentences.json"
+path_js = BASE_DIR / "web" / "data" / "factory_data.js"
 
 with open(path_json, "r", encoding="utf-8") as f:
     data = json.load(f)

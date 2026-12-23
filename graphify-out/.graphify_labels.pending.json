@@ -8,7 +8,7 @@
   "6": "🏭 WEB HỌC TIẾNG TRUNG CÔNG XƯỞNG (PWA)",
   "7": "json",
   "8": "ĐẶC TẢ KIẾN TRÚC & THIẾT KẾ GIAO DIỆN V4 (UI/UX REDESIGN SPECIFICATION)",
-  "9": "startReflexSession",
+  "9": "app.js",
   "10": "manifest.json",
   "11": "run_pwa_server.py",
   "12": "bindEvents",
@@ -16,6 +16,6 @@
   "14": "getFilteredItems",
   "15": "getData",
   "16": "renderCards",
-  "17": "toggleCardStatus",
-  "18": "isReflexMatch"
+  "17": "syncGridVisibility",
+  "18": "recordStudyProgress"
 }

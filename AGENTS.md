@@ -13,8 +13,8 @@ Dự án chuyên biệt: Web tương tác học tiếng Trung chuyên ngành cô
 3. **Ponytail & Tận dụng tài nguyên sẵn có (No Bloat, Zero Waste):**
    - Tận dụng tối đa các thư viện, công cụ, repo và tài nguyên đã cài sẵn trong môi trường máy chủ (`node`, `vite`, `Flask`, `python`, `edge-tts`, `SpeechSynthesis`, `graphify`).
    - Viết code tinh gọn, hiệu năng cao, load tức thì, không tạo dependency rườm rà.
-4. **Tách biệt dự án hoàn toàn:**
-   - Dự án `hoctiengtrung/` hoạt động độc lập, không xáo trộn hay lưu đè file vào dự án YouTube `ai-company/`.
+4. **Dự án độc lập hoàn toàn:**
+   - Dự án `hoctiengtrung/` vận hành độc lập trong workspace và Git repo riêng (`tieng-trung-xuong`), sử dụng đường dẫn tương đối để chạy ổn định ở bất kỳ thư mục nào mà không phụ thuộc dự án khác.
 
 ## 2. PHÂN VAI TRÁCH NHIỆM (RACI)
 - **PM Quyết:** Quản lý dự án, tiếp nhận yêu cầu từ Bạn, duy trì bản đồ Graphify, kiểm soát tiến độ và nghiệm thu.

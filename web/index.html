@@ -80,6 +80,7 @@
       <div id="categoryTabs" class="category-tabs desktop-only" role="tablist" aria-label="Danh mục bài học"></div>
 
       <div class="subbar-status">
+        <span id="streakBadge" class="streak-pill" title="Chuỗi ngày học liên tiếp & số câu đã luyện hôm nay">🔥 <strong id="streakCount">0</strong> ngày · Hôm nay <strong id="todayCount">0</strong></span>
         <span class="count-label"><strong id="itemCount">0</strong> mục</span>
         <button type="button" id="currentCategoryBadgeMobile" class="mobile-cat-trigger mobile-only" aria-label="Chọn danh mục bài học">
           <span data-icon="layers" aria-hidden="true"></span>
@@ -97,6 +98,7 @@
           <div class="zen-meta-group">
             <span id="reflexLessonBadge" class="zen-badge">Tất cả bài học</span>
             <span id="reflexRemaining" class="zen-progress">Câu 1 / 1</span>
+            <button type="button" id="reflexModeToggleBtn" class="zen-mode-btn" title="Chuyển chế độ Việt → Trung hoặc Nghe viết">Việt → Trung</button>
           </div>
           <div class="zen-stats-group">
             <span id="reflexExpDisplay" class="zen-stat">0 Điểm</span>
@@ -126,8 +128,11 @@
         <div class="zen-body">
           <p id="reflexSituationContainer" class="zen-situation"><span id="reflexSituationText"></span></p>
           <h2 id="reflexVietnameseText" class="zen-prompt">Đang tải dữ liệu câu hỏi...</h2>
+          <div id="reflexWordSlots" class="zen-word-slots" aria-hidden="true"></div>
           <div class="zen-prompt-tools">
             <button type="button" id="reflexSpeakBtn" class="pill-btn"></button>
+            <button type="button" id="reflexSpeakSlowBtn" class="pill-btn" title="Nghe chậm 0.65x">◷ Nghe chậm</button>
+            <button type="button" id="reflexStarBtn" class="pill-btn" title="Lưu từ cần ôn">★ Lưu</button>
             <button type="button" id="reflexHintBtn" class="pill-btn pill-btn--amber"></button>
           </div>
           <div id="reflexHintBox" class="zen-hint" hidden>
@@ -281,10 +286,6 @@
       <button type="button" id="confirmPwaModalBtn" class="btn-primary modal-ok">Đã hiểu</button>
     </div>
   </div>
-
-  <footer class="site-footer container">
-    Giáo trình Tiếng Trung Công Xưởng (Quyển 5 · Lý Văn Bắc · NXB Dân Trí) · Tự động lưu tiến độ ngoại tuyến
-  </footer>
 
   <script src="data/factory_data.js"></script>
   <script src="app.js"></script>

@@ -947,7 +947,24 @@
     }
 
     const vietEl = $("reflexVietnameseText");
-    if (vietEl) vietEl.textContent = getMeaning(reflexCurrentItem);
+    if (vietEl) {
+      vietEl.textContent = reflexMode === "dictation"
+        ? "🎧 Nghe và gõ lại tiếng Trung (hoặc Pinyin không dấu)"
+        : getMeaning(reflexCurrentItem);
+    }
+
+    const slotsEl = $("reflexWordSlots");
+    if (slotsEl) {
+      const chars = Array.from(cleanHanziText(reflexCurrentItem.hanzi || ""));
+      slotsEl.innerHTML = chars.length
+        ? chars.map((_, idx) => `<span class="zen-slot">${idx + 1}</span>`).join("")
+        : "";
+    }
+
+    syncReflexStarButton();
+    if (reflexMode === "dictation") {
+      setTimeout(() => playReflexAudio(), 120);
+    }
 
     const hintBox = $("reflexHintBox");
     const hintBtn = $("reflexHintBtn");
@@ -994,9 +1011,62 @@
     return false;
   }
 
-  function playReflexAudio() {
+  let reflexMode = "vi_zh";
+
+  function getTodayKey() {
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+
+  function updateStreakUI() {
+    let data = { streak: 0, lastDate: "", todayCount: 0 };
+    try {
+      const raw = localStorage.getItem("ht_streak_v1");
+      if (raw) data = { ...data, ...JSON.parse(raw) };
+    } catch (_) {}
+    const today = getTodayKey();
+    if (data.lastDate !== today) {
+      data.todayCount = 0;
+    }
+    if ($("streakCount")) $("streakCount").textContent = String(data.streak || 0);
+    if ($("todayCount")) $("todayCount").textContent = String(data.todayCount || 0);
+  }
+
+  function recordStudyProgress() {
+    const today = getTodayKey();
+    let data = { streak: 0, lastDate: "", todayCount: 0 };
+    try {
+      const raw = localStorage.getItem("ht_streak_v1");
+      if (raw) data = { ...data, ...JSON.parse(raw) };
+    } catch (_) {}
+
+    if (data.lastDate !== today) {
+      const yesterday = new Date();
+      yesterday.setDate(yesterday.getDate() - 1);
+      const yKey = `${yesterday.getFullYear()}-${String(yesterday.getMonth() + 1).padStart(2, "0")}-${String(yesterday.getDate()).padStart(2, "0")}`;
+      data.streak = data.lastDate === yKey ? (data.streak || 0) + 1 : 1;
+      data.lastDate = today;
+      data.todayCount = 1;
+    } else {
+      data.todayCount = (data.todayCount || 0) + 1;
+    }
+    try {
+      localStorage.setItem("ht_streak_v1", JSON.stringify(data));
+    } catch (_) {}
+    updateStreakUI();
+  }
+
+  function syncReflexStarButton() {
+    const starBtn = $("reflexStarBtn");
+    if (!starBtn || !reflexCurrentItem) return;
+    const isStarred = cardStatusMap[reflexCurrentItem.id] === "review";
+    starBtn.classList.toggle("is-starred", isStarred);
+    starBtn.textContent = isStarred ? "★ Đã lưu" : "★ Lưu";
+  }
+
+  function playReflexAudio(rateOverride) {
     if (!reflexCurrentItem) return;
-    speakText(reflexCurrentItem.hanzi, "zh-CN", reflexSpeechRate || 1.0);
+    speakText(reflexCurrentItem.hanzi, "zh-CN", rateOverride || reflexSpeechRate || 1.0);
   }
 
   function checkReflexAnswer() {
@@ -1027,10 +1097,18 @@
       reflexState = "answered_correct";
       reflexExp += 10;
       saveReflexExp();
+      recordStudyProgress();
       reflexCombo += 1;
       updateReflexComboUI();
       playReflexAudio();
       if (mainBtnText) mainBtnText.textContent = "Câu tiếp (Enter) →";
+
+      const kwHtml = Array.isArray(reflexCurrentItem.keywords) && reflexCurrentItem.keywords.length
+        ? `<div class="fb-keywords">${reflexCurrentItem.keywords.map((kw) => `<span class="fb-kw-item"><strong>${escapeHtml(kw.word)}</strong> (${escapeHtml(kw.pinyin)}): ${escapeHtml(kw.meaning || "")}</span>`).join("")}</div>`
+        : "";
+      const meaningReveal = reflexMode === "dictation"
+        ? `<div class="fb-user-row">Nghĩa: <strong>${escapeHtml(getMeaning(reflexCurrentItem))}</strong></div>`
+        : "";
 
       feedback.innerHTML = `
         <div class="fb-box fb-box--ok">
@@ -1040,6 +1118,8 @@
           </div>
           <div class="fb-answer-hanzi">${escapeHtml(reflexCurrentItem.hanzi)}</div>
           <div class="fb-answer-pinyin">${escapeHtml(reflexCurrentItem.pinyin)}</div>
+          ${meaningReveal}
+          ${kwHtml}
         </div>
       `;
       input?.focus();
@@ -1303,8 +1383,22 @@
     // Reflex Zen Card controls
     $("reflexCloseBtn")?.addEventListener("click", toggleReflexMode);
     $("reflexBackLink")?.addEventListener("click", toggleReflexMode);
-    $("reflexSpeakBtn")?.addEventListener("click", playReflexAudio);
+    $("reflexSpeakBtn")?.addEventListener("click", () => playReflexAudio());
+    $("reflexSpeakSlowBtn")?.addEventListener("click", () => playReflexAudio(0.65));
+    $("reflexStarBtn")?.addEventListener("click", () => {
+      if (!reflexCurrentItem) return;
+      toggleCardStatus(reflexCurrentItem.id, "review");
+      syncReflexStarButton();
+    });
+    $("reflexModeToggleBtn")?.addEventListener("click", (e) => {
+      reflexMode = reflexMode === "vi_zh" ? "dictation" : "vi_zh";
+      const btn = e.currentTarget;
+      btn.textContent = reflexMode === "dictation" ? "Nghe viết" : "Việt → Trung";
+      btn.classList.toggle("is-dictation", reflexMode === "dictation");
+      loadReflexQuestion(reflexCurrentIndex);
+    });
     $("reflexHintBtn")?.addEventListener("click", handleReflexHint);
+    updateStreakUI();
     $("reflexSubmitBtn")?.addEventListener("click", checkReflexAnswer);
     $("reflexActionMainBtn")?.addEventListener("click", checkReflexAnswer);
     $("reflexPrevBtn")?.addEventListener("click", () => {
@@ -1350,6 +1444,14 @@
           }
         });
       }
+      reflexInput.addEventListener("input", () => {
+        if (reflexState !== "answering" || !reflexCurrentItem) return;
+        const val = reflexInput.value.trim();
+        if (val && isReflexMatch(val, reflexCurrentItem)) {
+          checkReflexAnswer();
+        }
+      });
+
       reflexInput.addEventListener("keydown", (e) => {
         if (e.key === "Enter") {
           e.preventDefault();

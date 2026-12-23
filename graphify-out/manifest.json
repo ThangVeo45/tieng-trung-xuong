@@ -1,14 +1,14 @@
 {
   "AGENTS.md": {
-    "mtime": 1795112493.7932744,
-    "seen": 1795112512.7757154,
-    "ast_hash": "b65a2b2064e7587170d66beb17adafa5",
+    "mtime": 1796960498.784087,
+    "seen": 1796960511.9770267,
+    "ast_hash": "562b833256abe4fc1c5d5afe4c427803",
     "semantic_hash": ""
   },
   "knowledge/01-executive-directives.md": {
-    "mtime": 1796958989.096586,
-    "seen": 1796959012.74493,
-    "ast_hash": "d3b697aa708f296e9ab9db9ce8f7fc5e",
+    "mtime": 1796960498.8117626,
+    "seen": 1796960511.9770353,
+    "ast_hash": "280a0a4b4af5355c75d734ef65b8112b",
     "semantic_hash": ""
   },
   "knowledge/02-curriculum-syllabus.md": {
@@ -36,9 +36,9 @@
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1796958909.3889153,
-    "seen": 1796959012.7449484,
-    "ast_hash": "8dd98549e7dcb43ed2817259f6ce5771",
+    "mtime": 1797859070.9483986,
+    "seen": 1797859099.3655107,
+    "ast_hash": "d213a84c211f98874376c0e7e1bf4ef9",
     "semantic_hash": ""
   },
   "README.md": {
@@ -60,9 +60,9 @@
     "semantic_hash": ""
   },
   "scripts/add_final_10.py": {
-    "mtime": 1795108784.6489186,
-    "seen": 1795108910.0513225,
-    "ast_hash": "711db9bd383e95432032377f114f001c",
+    "mtime": 1796960491.3426242,
+    "seen": 1796960511.9769592,
+    "ast_hash": "bb57edba979121b0db87ea4a2661a7fe",
     "semantic_hash": ""
   },
   "scripts/build_full_factory_dataset.py": {
@@ -150,15 +150,15 @@
     "semantic_hash": ""
   },
   "scripts/import_hocba_data.py": {
-    "mtime": 1796541742.0222566,
-    "seen": 1796541774.5284681,
-    "ast_hash": "50d18e1703bb681ac11960bd58791b0d",
+    "mtime": 1796960491.3834646,
+    "seen": 1796960511.9770052,
+    "ast_hash": "ca30b2d9abba90591c638ed3d8fdbd39",
     "semantic_hash": ""
   },
   "web/app.js": {
-    "mtime": 1796958909.591508,
-    "seen": 1796959012.7449076,
-    "ast_hash": "abdffe93c53ed5afd12398d83d631813",
+    "mtime": 1797859088.7140522,
+    "seen": 1797859099.365493,
+    "ast_hash": "abe5828572e6442960cb07fc83491663",
     "semantic_hash": ""
   },
   "knowledge/02-ui-redesign-spec.md": {

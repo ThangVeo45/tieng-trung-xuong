@@ -15,8 +15,8 @@
 3. **Tận dụng tối đa các Repo & Tài nguyên cài sẵn:**
    - Không cài cắm bừa bãi, không tốn tài nguyên vô ích.
    - Tận dụng `node`, `vite`, `python`, `edge-tts`, `SpeechSynthesis API`, các component UI để xây dựng ứng dụng siêu tốc, load nhẹ, chạy offline/online mượt mà.
-4. **Tách biệt độc lập thư mục `hoctiengtrung`:**
-   - Tuyệt đối không lẫn lộn với dự án sản xuất video YouTube `ai-company/`.
+4. **Vận hành độc lập thư mục `hoctiengtrung`:**
+   - Dự án hoạt động hoàn toàn độc lập trong thư mục và Git repo riêng, không dùng đường dẫn cứng hay lưu chéo dữ liệu với dự án khác.
 5. **Mục tiêu sản phẩm Web Tiếng Trung Công Xưởng:**
    - Dành cho Bạn bận rộn, ít thời gian đọc sách giấy dày 700 trang.
    - Tích hợp đồng thời: **Chữ Hán + Phiên âm Pinyin + Âm thanh phát âm bản xứ + Hình ảnh trực quan + Giải nghĩa tiếng Việt thực chiến**.
@@ -30,7 +30,7 @@
 | :--- | :--- | :--- | :--- |
 | **ERR-01** | Bắt Bạn làm thao tác thủ công | Quên nguyên tắc Executive Hands-Off, tự ý chuyển việc cho Lãnh đạo | 100% tự động hóa; Bạn chỉ cần mở trình duyệt là học được ngay; mọi build/run/test hệ thống tự lo. |
 | **ERR-02** | "Nước đổ đầu vịt" - Rút kinh nghiệm suông rồi tái phạm | Không có hệ thống lưu vết cứng, dựa vào trí nhớ ngữ cảnh ngắn hạn | Thiết lập file `01-executive-directives.md` và chạy `graphify` quét AST/Knowledge Graph trước mỗi lần bàn giao. |
-| **ERR-03** | Làm lẫn lộn giữa các dự án | Tổ chức thư mục cẩu thả | Tách riêng folder `hoctiengtrung` ngang hàng với `ai-company`, quản lý repo riêng. |
+| **ERR-03** | Làm lẫn lộn giữa các dự án | Tổ chức thư mục cẩu thả | Tách riêng hoàn toàn thư mục `hoctiengtrung` với repo Git và workspace độc lập, dùng đường dẫn tương đối. |
 | **ERR-04** | Lãng phí tài nguyên, cài đặt cồng kềnh | Vi phạm triết lý Ponytail | Tận dụng node/vite/python/SpeechSynthesis có sẵn trên máy; code ngắn nhất giải quyết triệt để vấn đề. |
 | **ERR-05** | Sản phẩm khô cứng, khó tiếp thu | Đơn thuần số hóa sách chữ | Thiết kế Web App đa giác quan: Nút nghe giọng chuẩn, thẻ flashcard màu sắc, phân loại theo đúng xưởng thực tế. |
 | **ERR-06** | Bắt Bạn xem bản đồ Graphify | Nhầm lẫn giữa công cụ nội bộ của Agent và tính năng của người dùng | Graphify là bản đồ để AGENT tự nắm quy trình, đúc kết bài học, giảm thời gian đọc lại code. Tuyệt đối KHÔNG đưa bản đồ code ra bắt Bạn xem; giao diện người dùng chỉ phục vụ 100% việc học. |
@@ -38,7 +38,7 @@
 ---
 
 ## 3. CHECKLIST KIỂM ĐỊNH TRƯỚC KHI BÀN GIAO (PRE-DELIVERY CHECKLIST)
-- [ ] 1. Thư mục nằm đúng trong `scratch/hoctiengtrung/`, không đụng chạm đến `ai-company`.
+- [x] 1. Toàn bộ mã nguồn, dữ liệu và tài liệu nằm độc lập trong thư mục `hoctiengtrung/`, không phụ thuộc hay lưu chéo với dự án khác.
 - [ ] 2. Bản đồ tri thức `graphify` đã được dựng và hiển thị đầy đủ các mối liên kết.
 - [ ] 3. Web App mở lên là chạy ngay (One-click launch), âm thanh phát to rõ chuẩn tiếng Phổ thông.
 - [ ] 4. Đầy đủ Pinyin có dấu thanh điệu, chữ Hán giản thể chuẩn và nghĩa tiếng Việt chuyên ngành công nghiệp.

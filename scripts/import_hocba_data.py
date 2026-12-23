@@ -4,8 +4,10 @@ import re
 from datetime import datetime
 from pathlib import Path
 
-TABLES_PATH = Path(r"C:\Users\V03031\.gemini\antigravity\brain\a1570103-1a38-40ff-a71b-dd8417f683fb\scratch\hocba_tables.json")
-PROJECT_DIR = Path(r"C:\Users\V03031\.gemini\antigravity\scratch\hoctiengtrung")
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DEFAULT_TABLES_PATH = PROJECT_DIR / "tailieu" / "hocba_tables.json"
+LEGACY_TABLES_PATH = Path(r"C:\Users\V03031\.gemini\antigravity\brain\a1570103-1a38-40ff-a71b-dd8417f683fb\scratch\hocba_tables.json")
+TABLES_PATH = DEFAULT_TABLES_PATH if DEFAULT_TABLES_PATH.exists() else LEGACY_TABLES_PATH
 SENTENCES_JSON_PATH = PROJECT_DIR / "web" / "data" / "sentences.json"
 FACTORY_DATA_JS_PATH = PROJECT_DIR / "web" / "data" / "factory_data.js"
 
