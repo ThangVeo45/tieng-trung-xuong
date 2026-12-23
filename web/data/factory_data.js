@@ -3,7 +3,7 @@ window.FACTORY_DATA = {
   "metadata": {
     "title": "Dữ liệu Tiếng Trung Công Xưởng Toàn Diện",
     "version": "6.0",
-    "source": "Giáo trình Tiếng Trung Công Xưởng (Lý Văn Bắc) + Học Bá Education (Bổ sung từ vựng & hội thoại thực chiến)",
+    "source": "Tiếng Trung Công Xưởng Thực Chiến",
     "total_items": 744,
     "updated_at": "2026-12-06T14:22:27.588070",
     "totalItems": 744
