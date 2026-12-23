@@ -1,6 +1,5 @@
 # 🏭 WEB HỌC TIẾNG TRUNG CÔNG XƯỞNG (PWA)
-*Chuyên ngành Sản xuất - Điện tử - Cơ khí - SMT - QC - Quản lý xưởng*  
-*Chủ biên giáo trình: Thầy Lý Văn Bắc (Quyển 5 Cao Cấp - NXB Dân Trí)*
+*Chuyên ngành Sản xuất - Điện tử - Cơ khí - SMT - QC - Quản lý xưởng*
 
 ---
 
